@@ -1,8 +1,8 @@
-Track status, song titles filed under FO (built Sat Nov 28, 2:05 PM PST (22:05 UTC)). Times in UTC.
+Track status, song titles filed under FO (built Sat Nov 28, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Foggy Mountain Breakdown — Lester Flatt, Earl Scruggs | last aired 2026-11-27 21:57 | normal pick from 2026-11-29 09:57 | request now
-WAIT Folk Song — The Sundays | last aired 2026-11-27 10:14 | normal pick from 2026-11-28 22:14 | request now
+OK   Folk Song — The Sundays | last aired 2026-11-27 10:14 | normal pick now | request now
 OK   Folsom Prison Blues — Johnny Cash | last aired 2026-11-17 09:24 | normal pick now | request now
 OK   Footloose (Album Version) — Kenny Loggins | last aired 2026-11-21 03:03 | normal pick now | request now
 OK   Footloose (From "Footloose" Soundtrack) — Kenny Loggins | last aired 2026-10-24 20:09 | normal pick now | request now
