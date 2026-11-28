@@ -1,4 +1,4 @@
-Track status, song titles filed under SA (built Sat Nov 28, 12:05 PM PST (20:05 UTC)). Times in UTC.
+Track status, song titles filed under SA (built Sat Nov 28, 12:15 PM PST (20:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabotage — Beastie Boys | last aired 2026-11-26 02:42 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Sad Eyed Lady Of The Low Life — Alabama 3 | last aired 2026-11-21 00:30 |
 OK   Sad Robot — Pornophonique | last aired 2026-11-19 09:18 | normal pick now | request now
 OK   Sailing — Benny Sings | last aired 2026-11-26 02:49 | normal pick now | request now
 WAIT Sailing — Christopher Cross | last aired 2026-11-28 16:58 | normal pick from 2026-11-30 16:58 | request from 2026-11-30 16:58
-OK   Sailor Song — Gigi Perez | last aired 2026-11-24 03:30 | normal pick now | request now
+WAIT Sailor Song — Gigi Perez | last aired 2026-11-28 20:04 | normal pick from 2026-11-30 08:04 | request from 2026-11-29 16:04
 OK   Saku — Susumu Yokota | last aired 2026-11-27 04:54 | normal pick now | request now
 OK   Salomila (Live) — Ledward Kaapana | last aired 2026-11-24 06:54 | normal pick now | request now
 OK   Saltwater — Geowulf | last aired 2026-11-22 00:58 | normal pick now | request now
