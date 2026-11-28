@@ -1,13 +1,13 @@
-Track status, artists filed under WE (built Sat Nov 28, 9:15 AM PST (17:15 UTC)). Times in UTC.
+Track status, artists filed under WE (built Sat Nov 28, 9:25 AM PST (17:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Weeknd — After Hours | last aired 2026-11-24 09:05 | normal pick now | request now
-OK   The Weeknd — Blinding Lights | last aired 2026-11-13 04:34 | normal pick now | request now
+WAIT The Weeknd — Blinding Lights | last aired 2026-11-28 17:13 | normal pick from 2026-11-30 05:13 | request from 2026-11-29 13:13
 OK   The Weeknd — Call Out My Name | last aired 2026-11-25 03:40 | normal pick now | request now
 OK   The Weeknd — Gasoline | last aired 2026-11-23 13:32 | normal pick now | request now
 OK   The Weeknd — Secrets | last aired 2026-10-02 04:10 | normal pick now | request now
 OK   The Weeknd — Starboy | last aired 2026-11-22 03:00 | normal pick now | request now
-OK   The Weepies — Gotta Have You | last aired 2026-11-25 03:44 | normal pick now | request now
+WAIT The Weepies — Gotta Have You | last aired 2026-11-28 17:16 | normal pick from 2026-11-30 05:16 | request from 2026-11-29 13:16
 OK   Weird Al Yankovic — Everything You Know Is Wrong | last aired 2026-11-22 23:34 | normal pick now | request now
 OK   Weird Al Yankovic — Ode to a Superhero (Parody of "Piano Man" by Billy Joel) | last aired 2026-10-18 01:24 | normal pick now | request now
 OK   Weird Al Yankovic — Perform This Way (Parody of "Born This Way" by Lady Gaga) | last aired 2026-11-09 21:52 | normal pick now | request now
