@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Sat Nov 28, 2:35 PM PST (22:35 UTC)). Times in UTC.
+Track status, artists filed under BE (built Sat Nov 28, 2:45 PM PST (22:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Beach House — Bluebird | last aired 2026-11-26 12:45 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-11-26
 OK   Ben Allison — D.A.V.E. | last aired 2026-11-26 02:56 | normal pick now | request now
 WAIT Ben E. King — Stand By Me | last aired 2026-11-26 22:47 | normal pick from 2026-11-28 22:47 | request from 2026-11-28 22:47
 WAIT Ben Harper — Yard Sale | last aired 2026-11-26 22:50 | normal pick from 2026-11-28 22:50 | request from 2026-11-28 22:50
-WAIT Ben Howard — Only Love | last aired 2026-11-26 22:43 | normal pick from 2026-11-28 22:43 | request from 2026-11-28 22:43
+OK   Ben Howard — Only Love | last aired 2026-11-26 22:43 | normal pick now | request now
 OK   Ben&Ben — Leaves | last aired 2026-11-26 03:27 | normal pick now | request now
 OK   Ben&Ben — Maybe The Night | last aired 2026-11-26 03:30 | normal pick now | request now
 OK   Benjamin Francis Leftwich — Ticket To Ride | last aired 2026-11-26 02:52 | normal pick now | request now
