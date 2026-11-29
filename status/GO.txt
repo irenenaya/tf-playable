@@ -1,8 +1,8 @@
-Track status, artists filed under GO (built Sat Nov 28, 6:35 PM PST (02:35 UTC Sun)). Times in UTC.
+Track status, artists filed under GO (built Sat Nov 28, 6:45 PM PST (02:45 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go_A — SHUM | last aired 2026-11-20 00:32 | normal pick now | request now
-OK   GoGo Penguin — Hopopono | last aired 2026-11-22 07:03 | normal pick now | request now
+WAIT GoGo Penguin — Hopopono | last aired 2026-11-29 02:40 | normal pick from 2026-11-30 14:40 | request from 2026-11-29 22:40
 OK   GoGo Penguin — Raven | last aired 2026-11-26 12:25 | normal pick now | request now
 OK   Golden Earring — Radar Love | last aired 2026-11-25 19:06 | normal pick now | request now
 OK   Goldmund — Threnody | last aired 2026-11-25 19:20 | normal pick now | request now
@@ -16,6 +16,6 @@ OK   Gorillaz — Pac-Man (feat. ScHoolboy Q) | last aired 2026-11-26 15:02 | no
 OK   Gorillaz — Rock the House | last aired 2026-11-18 01:19 | normal pick now | request now
 OK   Gorillaz — Souk Eye | last aired 2026-11-17 23:11 | normal pick now | request now
 OK   Gorillaz — The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired 2026-11-18 02:05 | normal pick now | request now
-OK   Gotan Project — Queremos paz | last aired 2026-11-23 17:34 | normal pick now | request now
+WAIT Gotan Project — Queremos paz | last aired 2026-11-29 02:35 | normal pick from 2026-11-30 14:35 | request from 2026-11-29 22:35
 OK   Gotan Project — Santa María (del Buen Ayre) | last aired 2026-11-25 18:45 | normal pick now | request now
 OK   The Good, The Bad & The Queen — History Song | last aired 2026-11-21 08:15 | normal pick now | request now
