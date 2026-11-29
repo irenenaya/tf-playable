@@ -1,10 +1,10 @@
-Track status, artists filed under NI (built Sun Nov 29, 4:15 AM PST (12:15 UTC)). Times in UTC.
+Track status, artists filed under NI (built Sun Nov 29, 4:25 AM PST (12:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Nick Cave & The Bad Seeds — (I'll Love You) Till The End Of The World | last aired 2026-11-25 16:27 | normal pick now | request now
 OK   Nick Cave & The Bad Seeds — Henry Lee (Remastered 2011) | last aired 2026-11-27 00:47 | normal pick now | request now
 OK   Nick Drake — Northern Sky | last aired 2026-11-23 18:23 | normal pick now | request now
-OK   Nick Drake — Pink Moon | last aired 2026-11-23 05:10 | normal pick now | request now
+WAIT Nick Drake — Pink Moon | last aired 2026-11-29 12:16 | normal pick from 2026-12-01 12:16 | request from 2026-12-01 12:16
 OK   Nickelback — How You Remind Me (- LP Mix) | last aired 2026-11-25 21:08 | normal pick now | request now
 WAIT Nightmares On Wax — Les Nuits | last aired 2026-11-27 17:47 | normal pick from 2026-11-29 17:47 | request from 2026-11-29 17:47
 OK   Nightwish — Wishmaster | last aired 2026-11-25 17:50 | normal pick now | request now
