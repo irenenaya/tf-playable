@@ -1,4 +1,4 @@
-Track status, song titles filed under SA (built Sat Nov 28, 11:05 PM PST (07:05 UTC Sun)). Times in UTC.
+Track status, song titles filed under SA (built Sat Nov 28, 11:15 PM PST (07:15 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabotage — Beastie Boys | last aired 2026-11-26 02:42 | normal pick now | request now
@@ -26,5 +26,5 @@ WAIT Saudade — Love and Rockets | last aired 2026-11-28 20:48 | normal pick fr
 OK   Save The Children — Marvin Gaye | last aired 2026-11-26 05:11 | normal pick now | request now
 OK   Saving All My Love for You — Whitney Houston | last aired 2026-11-22 05:37 | normal pick now | request now
 OK   Say My Name (feat. Zyra) — ODESZA | last aired 2026-11-21 11:48 | normal pick now | request now
-WAIT Says — Nils Frahm | last aired 2026-11-27 07:10 | normal pick from 2026-11-29 07:10 | request from 2026-11-29 07:10
+OK   Says — Nils Frahm | last aired 2026-11-27 07:10 | normal pick now | request now
 WAIT The Saturday Disco — Tom Robinson | last aired 2026-11-28 00:01 | normal pick from 2026-11-29 12:01 | request now
