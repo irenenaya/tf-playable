@@ -1,4 +1,4 @@
-Track status, artists filed under CO (built Sat Nov 28, 4:15 PM PST (00:15 UTC Sun)). Times in UTC.
+Track status, artists filed under CO (built Sat Nov 28, 4:25 PM PST (00:25 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cocteau Twins — Cherry-coloured Funk | last aired 2026-11-23 23:11 | normal pick now | request now
@@ -6,9 +6,9 @@ OK   Cocteau Twins — Ivo | last aired 2026-11-18 12:14 | normal pick now | req
 OK   Cocteau Twins — Whales Tails | last aired 2026-11-24 09:44 | normal pick now | request now
 OK   Cognitron — Low Frequency Thunderstorm Shield | last aired 2026-11-24 16:37 | normal pick now | request now
 OK   Colbie Caillat — Try | last aired 2026-11-18 12:18 | normal pick now | request now
-OK   Coldplay — Talk | last aired 2026-11-17 08:52 | normal pick now | request now
+WAIT Coldplay — Talk | last aired 2026-11-29 00:20 | normal pick from 2026-11-30 12:20 | request from 2026-11-29 20:20
 OK   Coldplay — Yellow | last aired 2026-11-26 14:45 | normal pick now | request now
-OK   Coleman Hawkins & His Orchestra — Body and Soul | last aired 2026-11-22 09:34 | normal pick now | request now
+WAIT Coleman Hawkins & His Orchestra — Body and Soul | last aired 2026-11-29 00:17 | normal pick from 2026-11-30 12:17 | request from 2026-11-29 20:17
 OK   Colin Currie — Music for 18 Musicians - Pulses | last aired 2026-11-21 23:36 | normal pick now | request now
 OK   Conchita Wurst — Rise Like a Phoenix | last aired 2026-11-18 13:45 | normal pick now | request now
 OK   Confetti — People Suck [Explicit] | last aired 2026-11-10 16:32 | normal pick now | request now
