@@ -1,4 +1,4 @@
-Track status, song titles filed under WA (built Sun Nov 29, 12:35 PM PST (20:35 UTC)). Times in UTC.
+Track status, song titles filed under WA (built Sun Nov 29, 12:45 PM PST (20:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Way You Look Tonight — Tony Bennett & Faith Hill | last aired 2026-11-27 04:03 | normal pick now | request now
@@ -17,7 +17,7 @@ OK   Was soll das (Remastered 2016) — Herbert Grönemeyer | last aired 2026-11
 OK   Wasteland, Baby! — Hozier | last aired 2026-11-25 22:26 | normal pick now | request now
 OK   watashi igai watashi ja naino — gesunokiwamiotome | last aired 2026-11-20 22:19 | normal pick now | request now
 WAIT Watching The Detectives (Single Version) — Elvis Costello | last aired 2026-11-28 12:18 | normal pick from 2026-11-30 00:18 | request now
-WAIT Watching The Wheels (Remastered 2010) — John Lennon | last aired 2026-11-28 08:44 | normal pick from 2026-11-29 20:44 | request now
+OK   Watching The Wheels (Remastered 2010) — John Lennon | last aired 2026-11-28 08:44 | normal pick now | request now
 WAIT Water From An Ancient Well — Abdullah Ibrahim | last aired 2026-11-28 20:21 | normal pick from 2026-11-30 08:21 | request now
 WAIT Water No Get Enemy — Fela Kuti | last aired 2026-11-28 13:11 | normal pick from 2026-11-30 13:11 | request from 2026-11-30 13:11
 WAIT Water — Tyla | last aired 2026-11-28 20:12 | normal pick from 2026-11-30 08:12 | request now

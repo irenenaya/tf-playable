@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Sun Nov 29, 12:35 PM PST (20:35 UTC)). Times in UTC.
+Track status, artists filed under JO (built Sun Nov 29, 12:45 PM PST (20:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-11-28 09:32 | normal pick from 2026-11-29 21:32 | request now
@@ -29,7 +29,7 @@ OK   John Lee Hooker — I Cover the Waterfront | last aired 2026-11-27 12:08 | 
 OK   John Lennon — Give Peace A Chance (Remastered 2010) | last aired 2026-11-24 15:18 | normal pick now | request now
 OK   John Lennon — Imagine (Remastered 2010) | last aired 2026-11-23 20:50 | normal pick now | request now
 OK   John Lennon — Instant Karma! (We All Shine On) (Ultimate Mix) | last aired 2026-11-23 10:21 | normal pick now | request now
-WAIT John Lennon — Watching The Wheels (Remastered 2010) | last aired 2026-11-28 08:44 | normal pick from 2026-11-29 20:44 | request now
+OK   John Lennon — Watching The Wheels (Remastered 2010) | last aired 2026-11-28 08:44 | normal pick now | request now
 WAIT John Mayer — New Light | last aired 2026-11-28 08:48 | normal pick from 2026-11-29 20:48 | request now
 OK   John McLaughlin — You Know, You Know (Album Version) | last aired 2026-11-26 15:56 | normal pick now | request now
 OK   John Prine — Your Flag Decal Won't Get You into Heaven Anymore | last aired 2026-11-27 11:53 | normal pick now | request now
