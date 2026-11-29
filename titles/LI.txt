@@ -1,4 +1,4 @@
-Track status, song titles filed under LI (built Sun Nov 29, 7:45 AM PST (15:45 UTC)). Times in UTC.
+Track status, song titles filed under LI (built Sun Nov 29, 7:55 AM PST (15:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Li Beirut (after Joaquín Rodrigo) — Karim Sulayman | last aired 2026-11-27 13:24 | normal pick now | request now
@@ -25,6 +25,6 @@ OK   Little Dark Age — MGMT | last aired 2026-11-17 09:30 | normal pick now | 
 WAIT Little Rhymes — Mercury Rev | last aired 2026-11-29 06:25 | normal pick from 2026-11-30 18:25 | request from 2026-11-30 02:25
 OK   Live For You — Thee Sacred Souls | last aired 2026-11-25 14:11 | normal pick now | request now
 OK   Live Forever — Oasis | last aired 2026-11-27 16:18 | normal pick now | request now
-WAIT Livin' On A Prayer — Bon Jovi | last aired 2026-11-27 15:52 | normal pick from 2026-11-29 15:52 | request from 2026-11-29 15:52
+OK   Livin' On A Prayer — Bon Jovi | last aired 2026-11-27 15:52 | normal pick now | request now
 OK   Living For The City (Album Version) — Stevie Wonder | last aired 2026-11-22 13:46 | normal pick now | request now
 OK   Living the Dream — Steve Roach | last aired 2026-11-27 05:00 | normal pick now | request now
