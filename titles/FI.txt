@@ -1,4 +1,4 @@
-Track status, song titles filed under FI (built Sun Nov 29, 8:25 AM PST (16:25 UTC)). Times in UTC.
+Track status, song titles filed under FI (built Sun Nov 29, 8:35 AM PST (16:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Fickt-Euch-Allee — Grossstadtgeflüster | last aired 2026-09-18 10:29 | normal pick now | request now
@@ -9,6 +9,6 @@ WAIT First Dream Called Ocean — Helios | last aired 2026-11-28 11:09 | normal 
 OK   First Love — Hikaru Utada | last aired 2026-11-24 05:25 | normal pick now | request now
 OK   The Final Countdown (Album Version) — Europe | last aired 2026-11-22 02:24 | normal pick now | request now
 OK   The Fire Bird: IV. Infernal Dance of King Kastchei — Pierre Monteux | last aired 2026-11-26 12:48 | normal pick now | request now
-OK   The First Cut Is The Deepest — Sheryl Crow | last aired 2026-11-22 02:11 | normal pick now | request now
+WAIT The First Cut Is The Deepest — Sheryl Crow | last aired 2026-11-29 16:29 | normal pick from 2026-12-01 04:29 | request from 2026-11-30 12:29
 WAIT The First Time Ever I Saw Your Face (2020 Remaster) — Roberta Flack | last aired 2026-11-29 11:49 | normal pick from 2026-12-01 11:49 | request from 2026-12-01 11:49
 OK   The First Time Ever I Saw Your Face — Ewan Maccoll | last aired 2026-11-21 01:37 | normal pick now | request now
