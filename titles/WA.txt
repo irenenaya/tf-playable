@@ -1,4 +1,4 @@
-Track status, song titles filed under WA (built Sun Nov 29, 8:05 AM PST (16:05 UTC)). Times in UTC.
+Track status, song titles filed under WA (built Sun Nov 29, 8:15 AM PST (16:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Way You Look Tonight — Tony Bennett & Faith Hill | last aired 2026-11-27 04:03 | normal pick now | request now
@@ -20,7 +20,7 @@ WAIT Watching The Detectives (Single Version) — Elvis Costello | last aired 20
 WAIT Watching The Wheels (Remastered 2010) — John Lennon | last aired 2026-11-28 08:44 | normal pick from 2026-11-29 20:44 | request now
 WAIT Water From An Ancient Well — Abdullah Ibrahim | last aired 2026-11-28 20:21 | normal pick from 2026-11-30 08:21 | request from 2026-11-29 16:21
 WAIT Water No Get Enemy — Fela Kuti | last aired 2026-11-28 13:11 | normal pick from 2026-11-30 13:11 | request from 2026-11-30 13:11
-WAIT Water — Tyla | last aired 2026-11-28 20:12 | normal pick from 2026-11-30 08:12 | request from 2026-11-29 16:12
-WAIT Waterloo (English Version) — ABBA | last aired 2026-11-28 20:08 | normal pick from 2026-11-30 08:08 | request from 2026-11-29 16:08
+WAIT Water — Tyla | last aired 2026-11-28 20:12 | normal pick from 2026-11-30 08:12 | request now
+WAIT Waterloo (English Version) — ABBA | last aired 2026-11-28 20:08 | normal pick from 2026-11-30 08:08 | request now
 OK   Watermelon Sugar — Harry Styles | last aired 2026-11-24 19:10 | normal pick now | request now
 WAIT Wave — Antonio Carlos Jobim | last aired 2026-11-28 19:27 | normal pick from 2026-11-30 19:27 | request from 2026-11-30 19:27
