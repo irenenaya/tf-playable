@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Sat Nov 28, 7:35 PM PST (03:35 UTC Sun)). Times in UTC.
+Track status, song titles filed under CO (built Sat Nov 28, 7:45 PM PST (03:45 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Coat of Many Colors — Dolly Parton | last aired 2026-11-27 03:36 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Computer Love (2009 Remaster) — Kraftwerk | last aired 2026-11-23 15:32 |
 OK   Computerlove — Erik Wøllo | last aired 2026-11-27 11:03 | normal pick now | request now
 WAIT Concrete Over Water — Jockstrap | last aired 2026-11-28 09:48 | normal pick from 2026-11-30 09:48 | request from 2026-11-30 09:48
 WAIT Construção — Chico Buarque | last aired 2026-11-28 15:36 | normal pick from 2026-11-30 03:36 | request from 2026-11-29 11:36
-OK   Cool Change — Little River Band | last aired 2026-11-23 20:00 | normal pick now | request now
+WAIT Cool Change — Little River Band | last aired 2026-11-29 03:40 | normal pick from 2026-11-30 15:40 | request from 2026-11-29 23:40
 OK   Cool Down — Bernard Purdie | last aired 2026-11-26 03:02 | normal pick now | request now
 OK   Corcovado (Quiet Nights Of Quiet Stars) — Stan Getz | last aired 2026-11-26 08:47 | normal pick now | request now
 WAIT Cornfield Chase — Hans Zimmer | last aired 2026-11-27 06:58 | normal pick from 2026-11-29 06:58 | request from 2026-11-29 06:58

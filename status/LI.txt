@@ -1,4 +1,4 @@
-Track status, artists filed under LI (built Sat Nov 28, 7:35 PM PST (03:35 UTC Sun)). Times in UTC.
+Track status, artists filed under LI (built Sat Nov 28, 7:45 PM PST (03:45 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Impératrice — Sonate Pacifique | last aired 2026-11-23 01:24 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Lianne La Havas — Sour Flower | last aired 2026-11-25 06:32 | normal pick
 WAIT Lianne La Havas — Unstoppable | last aired 2026-11-29 03:31 | normal pick from 2026-11-30 15:31 | request from 2026-11-29 23:31
 OK   Lil Jon — Get Low [Explicit] | last aired 2026-10-21 16:43 | normal pick now | request now
 OK   Limp Bizkit — Rollin' (Air Raid Vehicle) | last aired 2026-10-29 19:59 | normal pick now | request now
-OK   Lindsey Buckingham — Trouble | last aired 2026-11-25 06:39 | normal pick now | request now
+WAIT Lindsey Buckingham — Trouble | last aired 2026-11-29 03:36 | normal pick from 2026-11-30 15:36 | request from 2026-11-29 23:36
 OK   Linkin Park — In the End | last aired 2026-11-20 18:08 | normal pick now | request now
 OK   Linkin Park — Numb | last aired 2026-11-15 23:09 | normal pick now | request now
 OK   Lionel Richie — You Are | last aired 2026-11-25 06:47 | normal pick now | request now
@@ -16,5 +16,5 @@ OK   Lisa Gerrard — Until We Meet Again | last aired 2026-11-26 07:53 | normal
 OK   Lita Ford & Ozzy Osborne — Close My Eyes Forever | last aired 2026-11-21 19:40 | normal pick now | request now
 OK   Little Axe — Ride On (Fight On) | last aired 2026-11-24 22:43 | normal pick now | request now
 OK   Little People — Start Shootin' | last aired 2026-10-29 21:58 | normal pick now | request now
-OK   Little River Band — Cool Change | last aired 2026-11-23 20:00 | normal pick now | request now
+WAIT Little River Band — Cool Change | last aired 2026-11-29 03:40 | normal pick from 2026-11-30 15:40 | request from 2026-11-29 23:40
 WAIT Little River Band — Reminiscing (2002 Digital Remaster) | last aired 2026-11-27 18:29 | normal pick from 2026-11-29 06:29 | request now
