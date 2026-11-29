@@ -1,4 +1,4 @@
-Track status, artists filed under ST (built Sun Nov 29, 9:55 AM PST (17:55 UTC)). Times in UTC.
+Track status, artists filed under ST (built Sun Nov 29, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-11-27 01:57 | normal pick now | request now
@@ -45,7 +45,7 @@ OK   Studio Group — Love Me Tender / Can't Help Falling In Love / Always On My
 OK   Styx — Mr. Roboto | last aired 2026-11-27 08:14 | normal pick now | request now
 OK   The Staple Singers — I'll Take You There | last aired 2026-11-27 01:46 | normal pick now | request now
 OK   The Stone Roses — I Wanna Be Adored | last aired 2026-11-27 18:37 | normal pick now | request now
-WAIT The Strokes — Last Nite | last aired 2026-11-28 05:56 | normal pick from 2026-11-29 17:56 | request now
+OK   The Strokes — Last Nite | last aired 2026-11-28 05:56 | normal pick now | request now
 OK   The Strokes — Lonely in the Future | last aired 2026-11-17 21:07 | normal pick now | request now
 OK   The Strokes — Ode To The Mets | last aired 2026-11-27 01:51 | normal pick now | request now
 OK   The Style Council — Iwasadoledadstoyboy | last aired 2026-11-15 14:53 | normal pick now | request now
