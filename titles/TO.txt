@@ -1,4 +1,4 @@
-Track status, song titles filed under TO (built Sun Nov 29, 12:25 AM PST (08:25 UTC)). Times in UTC.
+Track status, song titles filed under TO (built Sun Nov 29, 12:35 AM PST (08:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT The Touch — Stan Bush | last aired 2026-11-28 06:25 | normal pick from 2026-11-30 06:25 | request from 2026-11-30 06:25
@@ -8,7 +8,7 @@ OK   Together We're Strong — Mireille Mathieu | last aired 2026-11-21 18:22 | 
 WAIT Tom Sawyer — Rush | last aired 2026-11-28 13:33 | normal pick from 2026-11-30 01:33 | request from 2026-11-29 09:33
 OK   Torn — Ednaswap | last aired 2026-11-27 08:04 | normal pick now | request now
 WAIT Torn — Natalie Imbruglia | last aired 2026-11-27 20:40 | normal pick from 2026-11-29 20:40 | request from 2026-11-29 20:40
-OK   Torna a casa — Måneskin | last aired 2026-11-26 05:30 | normal pick now | request now
+WAIT Torna a casa — Måneskin | last aired 2026-11-29 08:31 | normal pick from 2026-11-30 20:31 | request from 2026-11-30 04:31
 OK   Total Eclipse of the Heart — Bonnie Tyler | last aired 2026-11-27 15:45 | normal pick now | request now
 OK   Touch It / Technologic — Daft Punk | last aired 2026-11-22 15:51 | normal pick now | request now
 OK   Touch The Hem Of His Garment — The Soul Stirrers | last aired 2026-11-08 12:14 | normal pick now | request now
