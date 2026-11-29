@@ -1,4 +1,4 @@
-Track status, song titles filed under NI (built Sat Nov 28, 5:25 PM PST (01:25 UTC Sun)). Times in UTC.
+Track status, song titles filed under NI (built Sat Nov 28, 5:35 PM PST (01:35 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Nie vergessen — Glasperlenspiel | last aired 2026-11-21 13:42 | normal pick now | request now
@@ -6,5 +6,5 @@ WAIT Night Birds — Shakatak | last aired 2026-11-28 18:24 | normal pick from 2
 OK   Night Fever (From "Saturday Night Fever" Soundtrack) — Bee Gees | last aired 2026-11-27 00:14 | normal pick now | request now
 OK   Night Shift — Lucy Dacus | last aired 2026-11-24 08:13 | normal pick now | request now
 OK   Nightcall — Kavinsky | last aired 2026-11-27 13:03 | normal pick now | request now
-WAIT Ninja Rap — Vanilla Ice | last aired 2026-11-27 13:32 | normal pick from 2026-11-29 01:32 | request now
+OK   Ninja Rap — Vanilla Ice | last aired 2026-11-27 13:32 | normal pick now | request now
 OK   The Nightfly — Donald Fagen | last aired 2026-11-27 03:43 | normal pick now | request now
