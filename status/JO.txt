@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Sun Nov 29, 12:25 PM PST (20:25 UTC)). Times in UTC.
+Track status, artists filed under JO (built Sun Nov 29, 12:35 PM PST (20:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-11-28 09:32 | normal pick from 2026-11-29 21:32 | request now
@@ -22,7 +22,7 @@ OK   Joel Pott — Chances | last aired 2026-10-26 11:28 | normal pick now | req
 OK   Johann Johannsson — Flight From The City - Jóhannsson: Flight from the City | last aired 2026-11-27 11:22 | normal pick now | request now
 OK   John Carpenter — Halloween Theme | last aired 2026-11-21 20:25 | normal pick now | request now
 WAIT John Coltrane — Lush Life | last aired 2026-11-29 14:08 | normal pick from 2026-12-01 14:08 | request from 2026-12-01 14:08
-WAIT John Coltrane — My Favorite Things | last aired 2026-11-28 08:30 | normal pick from 2026-11-29 20:30 | request now
+OK   John Coltrane — My Favorite Things | last aired 2026-11-28 08:30 | normal pick now | request now
 OK   John Denver — Take Me Home, Country Roads | last aired 2026-11-27 12:14 | normal pick now | request now
 WAIT John Lee Hooker — Boom Boom | last aired 2026-11-28 09:21 | normal pick from 2026-11-29 21:21 | request now
 OK   John Lee Hooker — I Cover the Waterfront | last aired 2026-11-27 12:08 | normal pick now | request now
@@ -57,4 +57,4 @@ WAIT Journey — Lights (Album Version) | last aired 2026-11-29 20:16 | normal p
 OK   Joywave — In Clover | last aired 2026-11-27 12:17 | normal pick now | request now
 OK   Joywave — Rumors | last aired 2026-11-27 12:33 | normal pick now | request now
 OK   João Gilberto — Chega de Saudade | last aired 2026-11-27 12:01 | normal pick now | request now
-WAIT João Gilberto — Garota de Ipanema (Live) | last aired 2026-11-28 08:26 | normal pick from 2026-11-29 20:26 | request now
+OK   João Gilberto — Garota de Ipanema (Live) | last aired 2026-11-28 08:26 | normal pick now | request now
