@@ -1,4 +1,4 @@
-Track status, song titles filed under WH (built Sun Nov 29, 10:25 AM PST (18:25 UTC)). Times in UTC.
+Track status, song titles filed under WH (built Sun Nov 29, 10:35 AM PST (18:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Whistleblowers — Laibach | last aired 2026-11-22 19:12 | normal pick now | request now
@@ -16,7 +16,7 @@ OK   When Did Love Become A Test — Tom Konkle | last aired 2026-11-21 02:36 | 
 OK   When I Met You — Apo Hiking Society | last aired 2026-11-21 08:18 | normal pick now | request now
 OK   When I'm Gone — Albert Hammond | last aired 2026-11-26 21:42 | normal pick now | request now
 OK   When Love Comes To Town (Album Version) — U2 | last aired 2026-10-30 11:07 | normal pick now | request now
-WAIT when the party's over — Billie Eilish | last aired 2026-11-28 06:32 | normal pick from 2026-11-29 18:32 | request now
+OK   when the party's over — Billie Eilish | last aired 2026-11-28 06:32 | normal pick now | request now
 OK   When the Sun Goes Down — The Jetzons | last aired 2026-11-21 09:30 | normal pick now | request now
 OK   When You Go (That's When You'll Know) — The Altons | last aired 2026-11-22 22:27 | normal pick now | request now
 WAIT Whenever Wherever Whatever (Remastered 2021) (Album Version) — Maxwell | last aired 2026-11-29 09:13 | normal pick from 2026-11-30 21:13 | request from 2026-11-30 05:13
@@ -33,7 +33,7 @@ OK   Who Knew (Main Version) — P!nk | last aired 2026-09-12 18:53 | normal pic
 OK   Who Knows Where The Time Goes? — Fairport Convention | last aired 2026-11-27 07:50 | normal pick now | request now
 OK   Who's That What's That — Niko B | last aired 2026-11-25 16:16 | normal pick now | request now
 OK   Whole Lotta Love (Remaster) — Led Zeppelin | last aired 2026-11-17 18:28 | normal pick now | request now
-OK   Wholy Holy — Aretha Franklin | last aired 2026-11-19 11:08 | normal pick now | request now
+WAIT Wholy Holy — Aretha Franklin | last aired 2026-11-29 18:24 | normal pick from 2026-12-01 06:24 | request from 2026-11-30 14:24
 OK   Wholy Holy — Marvin Gaye | last aired 2026-11-26 17:18 | normal pick now | request now
 OK   Why Me? — Big Bad Voodoo Daddy | last aired 2026-11-25 15:10 | normal pick now | request now
 WAIT Why Worry (Album Version) — Chet Atkins | last aired 2026-11-28 15:54 | normal pick from 2026-11-30 03:54 | request now
