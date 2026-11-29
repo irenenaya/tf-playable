@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Sun Nov 29, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, artists filed under JO (built Sun Nov 29, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-11-28 09:32 | normal pick from 2026-11-29 21:32 | request now
@@ -9,7 +9,7 @@ WAIT Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service')
 OK   Joe Hisaishi — a Wish to the Moon | last aired 2026-11-18 06:27 | normal pick now | request now
 OK   Joe Hisaishi — Asian Dream Song | last aired 2026-11-21 00:50 | normal pick now | request now
 OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-11-15 07:47 | normal pick now | request now
-WAIT Joe Hisaishi — Departures (from 'Departures') | last aired 2026-11-28 08:14 | normal pick from 2026-11-30 08:14 | request from 2026-11-30 08:14
+WAIT Joe Hisaishi — Departures (from 'Departures') | last aired 2026-11-28 08:14 | normal pick from 2026-11-29 20:14 | request now
 OK   Joe Hisaishi — Innocent (from 'Castle in the Sky') | last aired 2026-11-24 11:50 | normal pick now | request now
 OK   Joe Hisaishi — Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired 2026-11-22 16:49 | normal pick now | request now
 OK   Joe Hisaishi — One Summer's Day (from 'Spirited Away') | last aired 2026-11-26 07:43 | normal pick now | request now
@@ -36,7 +36,7 @@ OK   John Prine — Your Flag Decal Won't Get You into Heaven Anymore | last air
 OK   John T. Williams — Anything Goes | last aired 2026-10-16 05:14 | normal pick now | request now
 OK   John Williams — Theme From Superman (Concert Version) | last aired 2026-11-21 02:27 | normal pick now | request now
 OK   Johnny Cash — Folsom Prison Blues | last aired 2026-11-17 09:24 | normal pick now | request now
-WAIT Johnny Cash — Hurt (Album Version) | last aired 2026-11-27 12:04 | normal pick from 2026-11-29 12:04 | request from 2026-11-29 12:04
+OK   Johnny Cash — Hurt (Album Version) | last aired 2026-11-27 12:04 | normal pick now | request now
 WAIT Johnny Cash — Redemption Day (Album Version) | last aired 2026-11-28 09:12 | normal pick from 2026-11-29 21:12 | request now
 OK   Johnny Cash — Ring of Fire | last aired 2026-11-25 13:06 | normal pick now | request now
 OK   Johnny Flynn — Detectorists (Original Soundtrack from the TV Series) | last aired 2026-11-27 11:40 | normal pick now | request now
