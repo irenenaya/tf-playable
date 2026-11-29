@@ -1,9 +1,9 @@
-Track status, artists filed under JO (built Sun Nov 29, 1:15 PM PST (21:15 UTC)). Times in UTC.
+Track status, artists filed under JO (built Sun Nov 29, 1:25 PM PST (21:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-11-28 09:32 | normal pick from 2026-11-29 21:32 | request now
 WAIT Jockstrap — Concrete Over Water | last aired 2026-11-28 09:48 | normal pick from 2026-11-30 09:48 | request from 2026-11-30 09:48
-WAIT Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-11-28 09:16 | normal pick from 2026-11-29 21:16 | request now
+OK   Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-11-28 09:16 | normal pick now | request now
 OK   Joe Cocker — With A Little Help From My Friends | last aired 2026-11-27 11:56 | normal pick now | request now
 OK   Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired 2026-11-27 11:18 | normal pick now | request now
 WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-11-29 17:06 | normal pick from 2026-12-01 05:06 | request from 2026-11-30 13:06
@@ -24,7 +24,7 @@ OK   John Carpenter — Halloween Theme | last aired 2026-11-21 20:25 | normal p
 WAIT John Coltrane — Lush Life | last aired 2026-11-29 14:08 | normal pick from 2026-12-01 14:08 | request from 2026-12-01 14:08
 OK   John Coltrane — My Favorite Things | last aired 2026-11-28 08:30 | normal pick now | request now
 OK   John Denver — Take Me Home, Country Roads | last aired 2026-11-27 12:14 | normal pick now | request now
-WAIT John Lee Hooker — Boom Boom | last aired 2026-11-28 09:21 | normal pick from 2026-11-29 21:21 | request now
+OK   John Lee Hooker — Boom Boom | last aired 2026-11-28 09:21 | normal pick now | request now
 OK   John Lee Hooker — I Cover the Waterfront | last aired 2026-11-27 12:08 | normal pick now | request now
 OK   John Lennon — Give Peace A Chance (Remastered 2010) | last aired 2026-11-24 15:18 | normal pick now | request now
 OK   John Lennon — Imagine (Remastered 2010) | last aired 2026-11-23 20:50 | normal pick now | request now
@@ -52,7 +52,7 @@ OK   Jorge Ben Jor — Mas, Que Nada! | last aired 2026-11-27 11:50 | normal pic
 OK   Josh Rouse — 1972 | last aired 2026-11-28 08:22 | normal pick now | request now
 WAIT Josh Rouse — Street Lights | last aired 2026-11-29 13:52 | normal pick from 2026-12-01 01:52 | request from 2026-11-30 09:52
 WAIT José González — Heartbeats | last aired 2026-11-29 13:49 | normal pick from 2026-12-01 13:49 | request from 2026-12-01 13:49
-WAIT Journey — Don't Stop Believin' (Album Version) | last aired 2026-11-28 09:24 | normal pick from 2026-11-29 21:24 | request now
+OK   Journey — Don't Stop Believin' (Album Version) | last aired 2026-11-28 09:24 | normal pick now | request now
 WAIT Journey — Lights (Album Version) | last aired 2026-11-29 20:16 | normal pick from 2026-12-01 08:16 | request from 2026-11-30 16:16
 OK   Joywave — In Clover | last aired 2026-11-27 12:17 | normal pick now | request now
 OK   Joywave — Rumors | last aired 2026-11-27 12:33 | normal pick now | request now
