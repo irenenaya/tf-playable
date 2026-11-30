@@ -1,4 +1,4 @@
-Track status, song titles filed under TH (built Mon Nov 30, 7:45 AM PST (15:45 UTC)). Times in UTC.
+Track status, song titles filed under TH (built Mon Nov 30, 7:55 AM PST (15:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (They Long To Be) Close To You — The Carpenters | last aired 2026-11-28 14:48 | normal pick now | request now
@@ -13,7 +13,7 @@ WAIT Theme From Harry's Game — Clannad | last aired 2026-11-29 05:47 | normal 
 OK   Theme From Superman (Concert Version) — John Williams | last aired 2026-11-21 02:27 | normal pick now | request now
 OK   There She Goes — The La's | last aired 2026-11-27 16:15 | normal pick now | request now
 OK   They Took My Love Away — Djivan Gasparyan | last aired 2026-10-30 23:54 | normal pick now | request now
-OK   Thick Skull — Paramore | last aired 2026-11-26 20:45 | normal pick now | request now
+WAIT Thick Skull — Paramore | last aired 2026-11-30 15:45 | normal pick from 2026-12-02 03:45 | request from 2026-12-01 11:45
 OK   This Boy (Remastered) — The Beatles | last aired 2026-11-05 06:40 | normal pick now | request now
 OK   This Foolish Heart Could Love You — Melody Gardot | last aired 2026-11-22 08:14 | normal pick now | request now
 OK   This Is It — Kenny Loggins | last aired 2026-11-20 15:54 | normal pick now | request now
