@@ -1,9 +1,9 @@
-Track status, artists filed under AL (built Mon Nov 30, 8:25 AM PST (16:25 UTC)). Times in UTC.
+Track status, artists filed under AL (built Mon Nov 30, 8:35 AM PST (16:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-11-09 02:17 | normal pick now | request now
 OK   Al Di Meola — Libertango | last aired 2026-11-26 10:20 | normal pick now | request now
-OK   Al Di Meola — Passion, Grace & Fire (Album Version) | last aired 2026-11-26 22:03 | normal pick now | request now
+WAIT Al Di Meola — Passion, Grace & Fire (Album Version) | last aired 2026-11-30 16:26 | normal pick from 2026-12-02 04:26 | request from 2026-12-01 12:26
 WAIT Al Di Meola — Red Moon | last aired 2026-11-29 20:44 | normal pick from 2026-12-01 20:44 | request from 2026-12-01 20:44
 WAIT Al Green — Let's Stay Together | last aired 2026-11-29 20:30 | normal pick from 2026-12-01 20:30 | request from 2026-12-01 20:30
 WAIT Al Green — Love and Happiness | last aired 2026-11-29 10:00 | normal pick from 2026-12-01 10:00 | request from 2026-12-01 10:00
