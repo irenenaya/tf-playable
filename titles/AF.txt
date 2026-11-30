@@ -1,4 +1,4 @@
-Track status, song titles filed under AF (built Mon Nov 30, 2:15 PM PST (22:15 UTC)). Times in UTC.
+Track status, song titles filed under AF (built Mon Nov 30, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Forest — The Cure | last aired 2026-11-20 19:46 | normal pick now | request now
@@ -8,5 +8,5 @@ OK   Africa — Perpetuum Jazzile | last aired 2026-11-28 04:19 | normal pick no
 WAIT Africa — Toto | last aired 2026-11-29 15:11 | normal pick from 2026-12-01 03:11 | request now
 OK   After Dark — Mr.Kitty | last aired 2026-11-24 11:20 | normal pick now | request now
 OK   After Hours — The Weeknd | last aired 2026-11-24 09:05 | normal pick now | request now
-WAIT After The Flood — Talk Talk | last aired 2026-11-29 10:22 | normal pick from 2026-11-30 22:22 | request now
+OK   After The Flood — Talk Talk | last aired 2026-11-29 10:22 | normal pick now | request now
 WAIT Afuera — Caifanes | last aired 2026-11-29 14:39 | normal pick from 2026-12-01 02:39 | request now
