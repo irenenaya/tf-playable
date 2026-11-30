@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Mon Nov 30, 8:45 AM PST (16:45 UTC)). Times in UTC.
+Track status, artists filed under AL (built Mon Nov 30, 8:55 AM PST (16:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-11-09 02:17 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT Al Green — Simply Beautiful | last aired 2026-11-30 15:53 | normal pick f
 WAIT Al Green — The Lord Will Make a Way | last aired 2026-11-30 16:35 | normal pick from 2026-12-02 16:35 | request from 2026-12-02 16:35
 WAIT Al Stewart — Year of the Cat | last aired 2026-11-29 09:50 | normal pick from 2026-12-01 09:50 | request from 2026-12-01 09:50
 OK   Alabama 3 — Sad Eyed Lady Of The Low Life | last aired 2026-11-21 00:30 | normal pick now | request now
-WAIT Alabama 3 — Thank you | last aired 2026-11-29 20:53 | normal pick from 2026-12-01 08:53 | request from 2026-11-30 16:53
+WAIT Alabama 3 — Thank you | last aired 2026-11-29 20:53 | normal pick from 2026-12-01 08:53 | request now
 WAIT Alabama 3 — Woke Up This Morning | last aired 2026-11-30 16:04 | normal pick from 2026-12-02 16:04 | request from 2026-12-02 16:04
 WAIT Albert Hammond — When I'm Gone | last aired 2026-11-29 20:40 | normal pick from 2026-12-01 20:40 | request from 2026-12-01 20:40
 WAIT Albert King — Born Under A Bad Sign | last aired 2026-11-29 20:33 | normal pick from 2026-12-01 20:33 | request from 2026-12-01 20:33
@@ -19,7 +19,7 @@ WAIT Alestorm — Captain Morgan`s Revenge | last aired 2026-11-30 16:19 | norma
 OK   Alestorm — Drink | last aired 2026-11-22 06:02 | normal pick now | request now
 WAIT Alestorm — Keelhauled | last aired 2026-11-29 21:02 | normal pick from 2026-12-01 09:02 | request from 2026-11-30 17:02
 OK   Alex Andre — thanks, my day is ruined | last aired 2026-11-21 23:56 | normal pick now | request now
-OK   Alexander Malter — Pärt: Für Alina | last aired 2026-11-20 11:11 | normal pick now | request now
+WAIT Alexander Malter — Pärt: Für Alina | last aired 2026-11-30 16:48 | normal pick from 2026-12-02 04:48 | request from 2026-12-01 12:48
 WAIT Alexander Rybak — Fairytale | last aired 2026-11-30 15:57 | normal pick from 2026-12-02 03:57 | request from 2026-12-01 11:57
 WAIT Alexandre Tharaud — Gnossienne No.1 - Gnossienne: No. 1 | last aired 2026-11-30 16:11 | normal pick from 2026-12-02 16:11 | request from 2026-12-02 16:11
 WAIT Alexi Murdoch — Orange Sky | last aired 2026-11-29 09:37 | normal pick from 2026-12-01 09:37 | request from 2026-12-01 09:37
@@ -33,4 +33,4 @@ WAIT Almendra — Plegaria para un Niño Dormido | last aired 2026-11-30 16:15 |
 OK   Alvin Lucier — I Am Sitting in a Room | last aired 2026-11-10 07:37 | normal pick now | request now
 WAIT Alvvays — Belinda Says | last aired 2026-11-29 09:57 | normal pick from 2026-12-01 09:57 | request from 2026-12-01 09:57
 WAIT Alèmayèhu Eshèté — Tashamanaletch | last aired 2026-11-29 20:49 | normal pick from 2026-12-01 20:49 | request from 2026-12-01 20:49
-OK   The Altons — When You Go (That's When You'll Know) | last aired 2026-11-22 22:27 | normal pick now | request now
+WAIT The Altons — When You Go (That's When You'll Know) | last aired 2026-11-30 16:44 | normal pick from 2026-12-02 04:44 | request from 2026-12-01 12:44
