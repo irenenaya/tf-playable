@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Sun Nov 29, 9:45 PM PST (05:45 UTC Mon)). Times in UTC.
+Track status, artists filed under BE (built Sun Nov 29, 9:55 PM PST (05:55 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-11-30 05:25 | normal pick from 2026-12-02 05:25 | request from 2026-12-02 05:25
@@ -15,7 +15,7 @@ OK   Becky Levi and the Nightjars — Wake Me Up | last aired 2026-10-22 06:23 |
 OK   Bee Gees — Night Fever (From "Saturday Night Fever" Soundtrack) | last aired 2026-11-27 00:14 | normal pick now | request now
 OK   Beenie Man — Feel It Boy | last aired 2026-11-20 19:30 | normal pick now | request now
 WAIT Belcea Quartet — Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato | last aired 2026-11-29 17:50 | normal pick from 2026-12-01 05:50 | request from 2026-11-30 13:50
-OK   Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-11-26 02:29 | normal pick now | request now
+WAIT Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-11-30 05:47 | normal pick from 2026-12-01 17:47 | request from 2026-12-01 01:47
 OK   Ben Allison — D.A.V.E. | last aired 2026-11-26 02:56 | normal pick now | request now
 WAIT Ben E. King — Stand By Me | last aired 2026-11-29 14:17 | normal pick from 2026-12-01 14:17 | request from 2026-12-01 14:17
 WAIT Ben Harper — Yard Sale | last aired 2026-11-30 05:11 | normal pick from 2026-12-02 05:11 | request from 2026-12-02 05:11
@@ -50,4 +50,4 @@ OK   The Beatles — Revolution 9 (Remastered 2009) | last aired 2026-11-09 21:0
 OK   The Beatles — Strawberry Fields Forever | last aired 2026-11-21 12:53 | normal pick now | request now
 OK   The Beatles — This Boy (Remastered) | last aired 2026-11-05 06:40 | normal pick now | request now
 WAIT The Beatles — With A Little Help From My Friends (2017 Mix) | last aired 2026-11-29 15:00 | normal pick from 2026-12-01 03:00 | request from 2026-11-30 11:00
-OK   The Beatles — Yesterday (Remastered) | last aired 2026-11-26 02:27 | normal pick now | request now
+WAIT The Beatles — Yesterday (Remastered) | last aired 2026-11-30 05:45 | normal pick from 2026-12-01 17:45 | request from 2026-12-01 01:45
