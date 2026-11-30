@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Mon Nov 30, 12:55 PM PST (20:55 UTC)). Times in UTC.
+Track status, artists filed under AL (built Mon Nov 30, 1:05 PM PST (21:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-11-09 02:17 | normal pick now | request now
@@ -19,7 +19,7 @@ WAIT Alestorm — Captain Morgan`s Revenge | last aired 2026-11-30 16:19 | norma
 OK   Alestorm — Drink | last aired 2026-11-22 06:02 | normal pick now | request now
 WAIT Alestorm — Keelhauled | last aired 2026-11-29 21:02 | normal pick from 2026-12-01 09:02 | request now
 OK   Alex Andre — thanks, my day is ruined | last aired 2026-11-21 23:56 | normal pick now | request now
-WAIT Alexander Malter — Pärt: Für Alina | last aired 2026-11-30 16:48 | normal pick from 2026-12-02 04:48 | request from 2026-12-01 12:48
+WAIT Alexander Malter — Pärt: Für Alina | last aired 2026-11-30 16:49 | normal pick from 2026-12-02 04:49 | request from 2026-12-01 12:49
 WAIT Alexander Rybak — Fairytale | last aired 2026-11-30 15:57 | normal pick from 2026-12-02 15:57 | request from 2026-12-02 15:57
 WAIT Alexandre Tharaud — Gnossienne No.1 - Gnossienne: No. 1 | last aired 2026-11-30 16:12 | normal pick from 2026-12-02 16:12 | request from 2026-12-02 16:12
 WAIT Alexi Murdoch — Orange Sky | last aired 2026-11-29 09:37 | normal pick from 2026-12-01 09:37 | request from 2026-12-01 09:37
@@ -33,4 +33,4 @@ WAIT Almendra — Plegaria para un Niño Dormido | last aired 2026-11-30 16:15 |
 OK   Alvin Lucier — I Am Sitting in a Room | last aired 2026-11-10 07:37 | normal pick now | request now
 WAIT Alvvays — Belinda Says | last aired 2026-11-29 09:57 | normal pick from 2026-12-01 09:57 | request from 2026-12-01 09:57
 WAIT Alèmayèhu Eshèté — Tashamanaletch | last aired 2026-11-29 20:49 | normal pick from 2026-12-01 20:49 | request from 2026-12-01 20:49
-WAIT The Altons — When You Go (That's When You'll Know) | last aired 2026-11-30 16:44 | normal pick from 2026-12-02 04:44 | request from 2026-12-01 12:44
+WAIT The Altons — When You Go (That's When You'll Know) | last aired 2026-11-30 16:45 | normal pick from 2026-12-02 04:45 | request from 2026-12-01 12:45
