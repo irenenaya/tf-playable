@@ -1,4 +1,4 @@
-Track status, song titles filed under LA (built Mon Nov 30, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, song titles filed under LA (built Mon Nov 30, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Amour Looks Something Like You (2018 Remaster) — Kate Bush | last aired 2026-11-16 19:32 | normal pick now | request now
@@ -15,9 +15,9 @@ WAIT La petite fille de la mer — Vangelis | last aired 2026-11-29 17:44 | norm
 OK   La Revacholiere — Sea Power | last aired 2026-11-19 06:34 | normal pick now | request now
 OK   La Serena — Azam Ali | last aired 2026-11-22 13:10 | normal pick now | request now
 OK   La valse d'Amélie — Yann Tiersen | last aired 2026-11-24 06:25 | normal pick now | request now
-WAIT La Vie en rose — Edith Piaf | last aired 2026-11-30 12:19 | normal pick from 2026-12-02 00:19 | request from 2026-12-01 08:19
+WAIT La Vie en rose — Edith Piaf | last aired 2026-11-30 12:20 | normal pick from 2026-12-02 00:20 | request from 2026-12-01 08:20
 OK   Labios Rotos (Live 8.11.14) — Zoé | last aired 2026-11-26 08:07 | normal pick now | request now
-WAIT lagunas — Ed Maverick | last aired 2026-11-30 12:40 | normal pick from 2026-12-02 00:40 | request from 2026-12-01 08:40
+WAIT lagunas — Ed Maverick | last aired 2026-11-30 12:41 | normal pick from 2026-12-02 00:41 | request from 2026-12-01 08:41
 OK   Laisser Lucie faire — Guts | last aired 2026-10-23 06:39 | normal pick now | request now
 OK   Lamento Boliviano — Los Enanitos Verdes | last aired 2026-11-24 12:49 | normal pick now | request now
 WAIT Last Bloom — Floating Points | last aired 2026-11-29 14:25 | normal pick from 2026-12-01 14:25 | request from 2026-12-01 14:25
@@ -33,4 +33,4 @@ OK   Layla (40th Anniversary Version / 2010 Remastered) — Derek & The Dominos 
 OK   Layla — Derek & The Dominos | last aired 2026-10-29 09:21 | normal pick now | request now
 OK   Lazing On a Sunday Afternoon — The Czech Philharmonic and Theatre | last aired 2026-11-23 02:44 | normal pick now | request now
 OK   The Last Day Of Summer — The Cure | last aired 2026-11-21 02:52 | normal pick now | request now
-WAIT The Last Stand — Sabaton | last aired 2026-11-30 16:31 | normal pick from 2026-12-02 16:31 | request from 2026-12-02 16:31
+WAIT The Last Stand — Sabaton | last aired 2026-11-30 16:32 | normal pick from 2026-12-02 16:32 | request from 2026-12-02 16:32
