@@ -1,10 +1,10 @@
-Track status, song titles filed under SU (built Mon Nov 30, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, song titles filed under SU (built Mon Nov 30, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Subterraneans (2017 Remaster) — David Bowie | last aired 2026-11-16 18:43 | normal pick now | request now
 OK   Such a Shame (1997 Remaster) — Talk Talk | last aired 2026-11-19 20:54 | normal pick now | request now
 OK   Such Great Heights (Remastered) — The Postal Service | last aired 2026-11-23 16:06 | normal pick now | request now
-WAIT Such Great Heights — Iron & Wine | last aired 2026-11-30 07:27 | normal pick from 2026-12-01 19:27 | request from 2026-12-01 03:27
+WAIT Such Great Heights — Iron & Wine | last aired 2026-11-30 07:28 | normal pick from 2026-12-01 19:28 | request from 2026-12-01 03:28
 OK   Sugar Water (Album Version) — Cibo Matto | last aired 2026-11-24 18:49 | normal pick now | request now
 WAIT Suite bergamasque, CD 82, L. 75: III. Clair de lune — Simon Trpčeski | last aired 2026-11-29 06:05 | normal pick from 2026-11-30 18:05 | request now
 OK   Sultans of Swing — Dire Straits | last aired 2026-11-24 19:53 | normal pick now | request now
@@ -13,7 +13,7 @@ WAIT Summer 91 (Looking Back) (Acoustic) — Noizu | last aired 2026-11-29 03:19
 OK   Summer 91 (Looking Back) — Noizu | last aired 2026-11-27 21:07 | normal pick now | request now
 OK   Summer Moved On (2019 Remaster) — A-Ha | last aired 2026-11-21 13:02 | normal pick now | request now
 OK   Summer Soft — Stevie Wonder | last aired 2026-11-27 01:42 | normal pick now | request now
-WAIT Summertime Blue — Norah Jones | last aired 2026-11-30 03:47 | normal pick from 2026-12-02 03:47 | request from 2026-12-02 03:47
+WAIT Summertime Blue — Norah Jones | last aired 2026-11-30 03:48 | normal pick from 2026-12-02 03:48 | request from 2026-12-02 03:48
 WAIT Summertime — Ella Fitzgerald | last aired 2026-11-28 10:36 | normal pick from 2026-11-30 10:36 | request from 2026-11-30 10:36
 OK   Sunny — Boney M. | last aired 2026-11-27 15:41 | normal pick now | request now
 WAIT Sunny — James Brown | last aired 2026-11-29 22:04 | normal pick from 2026-12-01 22:04 | request from 2026-12-01 22:04
