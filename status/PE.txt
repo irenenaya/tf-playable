@@ -1,4 +1,4 @@
-Track status, artists filed under PE (built Mon Nov 30, 12:45 PM PST (20:45 UTC)). Times in UTC.
+Track status, artists filed under PE (built Mon Nov 30, 12:55 PM PST (20:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Pearl Jam — Yellow Ledbetter | last aired 2026-11-27 09:40 | normal pick now | request now
@@ -24,7 +24,7 @@ OK   Peter Gabriel — Don't Give Up (2012 Remaster) | last aired 2026-11-27 19:
 WAIT Peter Gabriel — Sky Blue | last aired 2026-11-30 19:38 | normal pick from 2026-12-02 07:38 | request from 2026-12-01 15:38
 OK   Peter Gabriel — Sledgehammer | last aired 2026-11-28 23:46 | normal pick now | request now
 OK   Peter Gabriel — The Feeling Begins (Remastered 2002) | last aired 2026-11-22 05:08 | normal pick now | request now
-OK   Peter Jablonski — Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired 2026-11-16 06:48 | normal pick now | request now
+WAIT Peter Jablonski — Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired 2026-11-30 20:51 | normal pick from 2026-12-02 08:51 | request from 2026-12-01 16:51
 OK   Petit Biscuit — Sunset Lover | last aired 2026-11-28 03:59 | normal pick now | request now
 OK   Petra Haden — Moon River | last aired 2026-11-29 00:00 | normal pick now | request now
 OK   Petra — This Means War | last aired 2026-11-11 22:27 | normal pick now | request now
