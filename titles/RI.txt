@@ -1,4 +1,4 @@
-Track status, song titles filed under RI (built Mon Nov 30, 4:45 AM PST (12:45 UTC)). Times in UTC.
+Track status, song titles filed under RI (built Mon Nov 30, 4:55 AM PST (12:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Richter: Shadow Journal — Tilda Swinton | last aired 2026-11-20 11:03 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Right Down the Line — Gerry Rafferty | last aired 2026-11-22 21:46 | norm
 OK   Right In Front Of Me — Tiny Habits | last aired 2026-11-07 18:24 | normal pick now | request now
 OK   Ring of Fire — Johnny Cash | last aired 2026-11-25 13:06 | normal pick now | request now
 OK   Ring Ring Ring — Tyler, The Creator | last aired 2026-11-25 23:31 | normal pick now | request now
-WAIT Rise Like a Phoenix — Conchita Wurst | last aired 2026-11-29 00:49 | normal pick from 2026-11-30 12:49 | request now
+OK   Rise Like a Phoenix — Conchita Wurst | last aired 2026-11-29 00:49 | normal pick now | request now
 OK   risk — Lace | last aired 2026-11-21 14:57 | normal pick now | request now
 WAIT River — Joni Mitchell | last aired 2026-11-29 13:41 | normal pick from 2026-12-01 13:41 | request from 2026-12-01 13:41
 OK   Riviera Paradise — Stevie Ray Vaughan & Double Trouble | last aired 2026-11-28 05:09 | normal pick now | request now
