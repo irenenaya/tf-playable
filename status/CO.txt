@@ -1,4 +1,4 @@
-Track status, artists filed under CO (built Mon Nov 30, 2:45 PM PST (22:45 UTC)). Times in UTC.
+Track status, artists filed under CO (built Mon Nov 30, 2:55 PM PST (22:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cocteau Twins — Cherry-coloured Funk | last aired 2026-11-23 23:11 | normal pick now | request now
@@ -12,6 +12,6 @@ WAIT Coleman Hawkins & His Orchestra — Body and Soul | last aired 2026-11-29 0
 OK   Colin Currie — Music for 18 Musicians - Pulses | last aired 2026-11-21 23:36 | normal pick now | request now
 OK   Conchita Wurst — Rise Like a Phoenix | last aired 2026-11-29 00:49 | normal pick now | request now
 OK   Confetti — People Suck [Explicit] | last aired 2026-11-10 16:32 | normal pick now | request now
-OK   Cornelius — New Music Machine (Buffalo Daughter Remix) | last aired 2026-11-09 18:43 | normal pick now | request now
+WAIT Cornelius — New Music Machine (Buffalo Daughter Remix) | last aired 2026-11-30 22:45 | normal pick from 2026-12-02 10:45 | request from 2026-12-01 18:45
 OK   Cornelius — Star Fruit Surf Rider (Damon Albarn Remix) | last aired 2026-11-24 22:32 | normal pick now | request now
 OK   Cover Vocals BPM 122 Acapellas — This Is Your Life (Originally Performed by Banderas) | last aired 2026-09-21 02:20 | normal pick now | request now
