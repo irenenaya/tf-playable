@@ -1,4 +1,4 @@
-Track status, song titles filed under EN (built Sun Nov 29, 10:35 PM PST (06:35 UTC Mon)). Times in UTC.
+Track status, song titles filed under EN (built Sun Nov 29, 10:45 PM PST (06:45 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   En La Ciudad De La Furia (MTV Unplugged) — Soda Stereo | last aired 2026-11-24 17:08 | normal pick now | request now
@@ -13,4 +13,4 @@ OK   Enter Galactic (Love Connection Part I) (Album Version (Explicit)) — Kid 
 OK   Enter Sandman — Metallica | last aired 2026-11-17 19:58 | normal pick now | request now
 OK   Enthralldom — Iron Mountain | last aired 2026-10-23 21:44 | normal pick now | request now
 OK   Entre Dos Aguas — Paco de Lucía | last aired 2026-11-27 14:51 | normal pick now | request now
-WAIT The End of Radio — Shellac | last aired 2026-11-28 18:42 | normal pick from 2026-11-30 06:42 | request now
+OK   The End of Radio — Shellac | last aired 2026-11-28 18:42 | normal pick now | request now
