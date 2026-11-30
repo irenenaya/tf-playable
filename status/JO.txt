@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Mon Nov 30, 3:05 AM PST (11:05 UTC)). Times in UTC.
+Track status, artists filed under JO (built Mon Nov 30, 3:15 AM PST (11:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-11-28 09:32 | normal pick now | request now
@@ -9,7 +9,7 @@ WAIT Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service')
 WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-11-29 17:06 | normal pick from 2026-12-01 05:06 | request from 2026-11-30 13:06
 OK   Joe Hisaishi — Asian Dream Song | last aired 2026-11-21 00:50 | normal pick now | request now
 OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-11-15 07:47 | normal pick now | request now
-OK   Joe Hisaishi — Departures (from 'Departures') | last aired 2026-11-28 08:14 | normal pick now | request now
+WAIT Joe Hisaishi — Departures (from 'Departures') | last aired 2026-11-30 11:08 | normal pick from 2026-12-01 23:08 | request from 2026-12-01 07:08
 OK   Joe Hisaishi — Innocent (from 'Castle in the Sky') | last aired 2026-11-24 11:50 | normal pick now | request now
 WAIT Joe Hisaishi — Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired 2026-11-29 17:55 | normal pick from 2026-12-01 05:55 | request from 2026-11-30 13:55
 WAIT Joe Hisaishi — One Summer's Day (from 'Spirited Away') | last aired 2026-11-29 17:39 | normal pick from 2026-12-01 17:39 | request from 2026-12-01 17:39
@@ -43,13 +43,13 @@ OK   Johnny Flynn — Detectorists (Original Soundtrack from the TV Series) | la
 OK   Johnny Mathis — Wonderful! Wonderful! | last aired 2026-11-27 11:47 | normal pick now | request now
 OK   Joker Out — Novi Val | last aired 2026-11-28 09:28 | normal pick now | request now
 OK   Jon Hopkins — Open Eye Signal (Remaster 2023) | last aired 2026-11-28 09:40 | normal pick now | request now
-OK   Jon Hopkins — Small Memory | last aired 2026-11-27 11:34 | normal pick now | request now
+WAIT Jon Hopkins — Small Memory | last aired 2026-11-30 11:03 | normal pick from 2026-12-01 23:03 | request from 2026-12-01 07:03
 OK   Jonathan Parecki — Senbonzakura (Hatsune Miku) | last aired 2026-09-02 17:36 | normal pick now | request now
 WAIT Joni Mitchell — A Case of You | last aired 2026-11-30 03:26 | normal pick from 2026-12-02 03:26 | request from 2026-12-02 03:26
 OK   Joni Mitchell — At Last (LP Version) | last aired 2026-11-27 11:42 | normal pick now | request now
 WAIT Joni Mitchell — River | last aired 2026-11-29 13:41 | normal pick from 2026-12-01 13:41 | request from 2026-12-01 13:41
 OK   Jorge Ben Jor — Mas, Que Nada! | last aired 2026-11-27 11:50 | normal pick now | request now
-OK   Josh Rouse — 1972 | last aired 2026-11-28 08:22 | normal pick now | request now
+WAIT Josh Rouse — 1972 | last aired 2026-11-30 11:05 | normal pick from 2026-12-01 23:05 | request from 2026-12-01 07:05
 WAIT Josh Rouse — Street Lights | last aired 2026-11-29 13:52 | normal pick from 2026-12-01 01:52 | request now
 WAIT José González — Heartbeats | last aired 2026-11-29 13:49 | normal pick from 2026-12-01 13:49 | request from 2026-12-01 13:49
 OK   Journey — Don't Stop Believin' (Album Version) | last aired 2026-11-28 09:24 | normal pick now | request now
