@@ -1,4 +1,4 @@
-Track status, song titles filed under WH (built Sun Nov 29, 7:45 PM PST (03:45 UTC Mon)). Times in UTC.
+Track status, song titles filed under WH (built Sun Nov 29, 7:55 PM PST (03:55 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Whistleblowers — Laibach | last aired 2026-11-22 19:12 | normal pick now | request now
@@ -36,4 +36,4 @@ OK   Whole Lotta Love (Remaster) — Led Zeppelin | last aired 2026-11-17 18:28 
 WAIT Wholy Holy — Aretha Franklin | last aired 2026-11-29 18:24 | normal pick from 2026-12-01 06:24 | request from 2026-11-30 14:24
 OK   Wholy Holy — Marvin Gaye | last aired 2026-11-26 17:18 | normal pick now | request now
 OK   Why Me? — Big Bad Voodoo Daddy | last aired 2026-11-25 15:10 | normal pick now | request now
-WAIT Why Worry (Album Version) — Chet Atkins | last aired 2026-11-28 15:54 | normal pick from 2026-11-30 03:54 | request now
+OK   Why Worry (Album Version) — Chet Atkins | last aired 2026-11-28 15:54 | normal pick now | request now
