@@ -1,11 +1,11 @@
-Track status, artists filed under BA (built Tue Dec 1, 6:35 AM PST (14:35 UTC)). Times in UTC.
+Track status, artists filed under BA (built Tue Dec 1, 6:45 AM PST (14:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Baby Face Willette — At Last | last aired 2026-11-22 07:36 | normal pick now | request now
 OK   BABYMETAL — Gimme Chocolate!! | last aired 2026-11-29 01:10 | normal pick now | request now
 OK   BABYMETAL — Megitsune | last aired 2026-11-21 18:41 | normal pick now | request now
 OK   Bachman-Turner Overdrive — Takin' Care Of Business | last aired 2026-11-28 22:07 | normal pick now | request now
-OK   Backstreet Boys — I Want It That Way | last aired 2026-11-28 22:37 | normal pick now | request now
+WAIT Backstreet Boys — I Want It That Way | last aired 2026-12-01 14:38 | normal pick from 2026-12-03 02:38 | request from 2026-12-02 10:38
 OK   Backyard Babies — Minus Celsius | last aired 2026-11-19 12:18 | normal pick now | request now
 OK   Bad Religion — 21st Century (Digital Boy) | last aired 2026-11-19 12:15 | normal pick now | request now
 OK   Ballaké Sissoko — Regret - À Kader Barry | last aired 2026-10-20 17:20 | normal pick now | request now
