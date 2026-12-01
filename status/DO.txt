@@ -1,4 +1,4 @@
-Track status, artists filed under DO (built Tue Dec 1, 7:55 AM PST (15:55 UTC)). Times in UTC.
+Track status, artists filed under DO (built Tue Dec 1, 8:05 AM PST (16:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Dolly Parton — 9 to 5 | last aired 2026-11-25 13:03 | normal pick now | request now
@@ -19,5 +19,5 @@ OK   Dorian Electra — Hella Good | last aired 2026-11-23 00:06 | normal pick n
 OK   Dot Allison — Bleached By The Sun | last aired 2026-11-29 20:07 | normal pick now | request now
 OK   The Doobie Brothers — What a Fool Believes | last aired 2026-11-27 18:17 | normal pick now | request now
 OK   The Doobie Brothers — You Belong to Me (2016 Remaster) | last aired 2026-11-14 02:11 | normal pick now | request now
-WAIT The Doors — Riders on the Storm | last aired 2026-11-30 20:00 | normal pick from 2026-12-02 08:00 | request from 2026-12-01 16:00
+WAIT The Doors — Riders on the Storm | last aired 2026-11-30 20:00 | normal pick from 2026-12-02 08:00 | request now
 OK   The Doors — Spanish Caravan | last aired 2026-11-29 19:34 | normal pick now | request now
