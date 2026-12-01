@@ -1,4 +1,4 @@
-Track status, song titles filed under WH (built Mon Nov 30, 9:55 PM PST (05:55 UTC Tue)). Times in UTC.
+Track status, song titles filed under WH (built Mon Nov 30, 10:05 PM PST (06:05 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Whistleblowers — Laibach | last aired 2026-11-22 19:12 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   What Is Love (Lynx & Pico Remix) — Haddaway | last aired 2026-11-18 21:43
 OK   What Was I Made For? [From The Motion Picture "Barbie"] — Billie Eilish | last aired 2026-11-20 22:36 | normal pick now | request now
 WAIT What You Won't Do for Love — Bobby Caldwell | last aired 2026-11-30 02:42 | normal pick from 2026-12-02 02:42 | request from 2026-12-02 02:42
 WAIT What's Going On — Marvin Gaye | last aired 2026-11-29 09:33 | normal pick from 2026-12-01 09:33 | request from 2026-12-01 09:33
-OK   When Did Love Become A Test — Tom Konkle | last aired 2026-11-21 02:36 | normal pick now | request now
+WAIT When Did Love Become A Test — Tom Konkle | last aired 2026-12-01 05:53 | normal pick from 2026-12-02 17:53 | request from 2026-12-02 01:53
 WAIT When I Met You — Apo Hiking Society | last aired 2026-11-30 22:10 | normal pick from 2026-12-02 10:10 | request from 2026-12-01 18:10
 WAIT When I'm Gone — Albert Hammond | last aired 2026-11-29 20:40 | normal pick from 2026-12-01 20:40 | request from 2026-12-01 20:40
 OK   When Love Comes To Town (Album Version) — U2 | last aired 2026-10-30 11:07 | normal pick now | request now
@@ -31,7 +31,7 @@ WAIT White Winter Hymnal — Fleet Foxes | last aired 2026-11-29 14:57 | normal 
 OK   Who Is It — Michael Jackson | last aired 2026-11-18 23:59 | normal pick now | request now
 WAIT Who Knew (Main Version) — P!nk | last aired 2026-11-29 19:02 | normal pick from 2026-12-01 07:02 | request now
 OK   Who Knows Where The Time Goes? — Fairport Convention | last aired 2026-11-27 07:50 | normal pick now | request now
-WAIT Who's That What's That — Niko B | last aired 2026-12-01 04:16 | normal pick from 2026-12-02 16:16 | request from 2026-12-02 00:16
+WAIT Who's That What's That — Niko B | last aired 2026-12-01 04:17 | normal pick from 2026-12-03 04:17 | request from 2026-12-03 04:17
 OK   Whole Lotta Love (Remaster) — Led Zeppelin | last aired 2026-11-17 18:28 | normal pick now | request now
 WAIT Wholy Holy — Aretha Franklin | last aired 2026-11-29 18:24 | normal pick from 2026-12-01 06:24 | request now
 WAIT Wholy Holy — Marvin Gaye | last aired 2026-11-30 23:46 | normal pick from 2026-12-02 11:46 | request from 2026-12-01 19:46
