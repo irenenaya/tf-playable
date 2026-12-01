@@ -1,4 +1,4 @@
-Track status, song titles filed under PE (built Tue Dec 1, 4:15 AM PST (12:15 UTC)). Times in UTC.
+Track status, song titles filed under PE (built Tue Dec 1, 4:25 AM PST (12:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   pe$o$ — Evan Fong | last aired 2026-11-23 14:28 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT Peace Piece (Album Version) — Bill Evans | last aired 2026-12-01 02:26 | 
 WAIT Peg — Steely Dan | last aired 2026-11-29 22:07 | normal pick from 2026-12-01 22:07 | request from 2026-12-01 22:07
 OK   Penelope's Song The Odyssey — Celtic Siren Noreen | last aired 2026-10-19 17:28 | normal pick now | request now
 OK   People Everywhere ii — Khruangbin | last aired 2026-11-17 01:05 | normal pick now | request now
-OK   People Get Ready (Single Version) — The Impressions | last aired 2026-11-19 01:56 | normal pick now | request now
+WAIT People Get Ready (Single Version) — The Impressions | last aired 2026-12-01 12:21 | normal pick from 2026-12-03 00:21 | request from 2026-12-02 08:21
 OK   People Have the Power — Patti Smith | last aired 2026-11-27 14:57 | normal pick now | request now
 OK   People Suck [Explicit] — Confetti | last aired 2026-11-10 16:32 | normal pick now | request now
 OK   Perfect Day — Lou Reed | last aired 2026-11-21 15:37 | normal pick now | request now
