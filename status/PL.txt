@@ -1,6 +1,6 @@
-Track status, artists filed under PL (built Tue Dec 1, 5:45 AM PST (13:45 UTC)). Times in UTC.
+Track status, artists filed under PL (built Tue Dec 1, 5:55 AM PST (13:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Player — Baby Come Back | last aired 2026-11-21 04:47 | normal pick now | request now
 OK   Playroom — Patient | last aired 2026-11-22 12:14 | normal pick now | request now
-OK   The Platters — The Great Pretender (Single Version) | last aired 2026-11-23 06:01 | normal pick now | request now
+WAIT The Platters — The Great Pretender (Single Version) | last aired 2026-12-01 13:43 | normal pick from 2026-12-03 01:43 | request from 2026-12-02 09:43
