@@ -1,8 +1,8 @@
-Track status, song titles filed under FE (built Mon Nov 30, 4:55 PM PST (00:55 UTC Tue)). Times in UTC.
+Track status, song titles filed under FE (built Mon Nov 30, 5:05 PM PST (01:05 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Fearless — Pink Floyd | last aired 2026-11-26 00:51 | normal pick now | request now
-WAIT Feathered Indians — Tyler Childers | last aired 2026-12-01 00:06 | normal pick from 2026-12-02 12:06 | request from 2026-12-01 20:06
+WAIT Feathered Indians — Tyler Childers | last aired 2026-12-01 00:07 | normal pick from 2026-12-02 12:07 | request from 2026-12-01 20:07
 OK   Feel Good Inc. — Dorian Electra | last aired 2026-11-10 18:27 | normal pick now | request now
 WAIT Feel — Hiroshi Yoshimura | last aired 2026-11-29 08:03 | normal pick from 2026-12-01 08:03 | request from 2026-12-01 08:03
 OK   Feel It Boy — Beenie Man | last aired 2026-11-20 19:30 | normal pick now | request now
