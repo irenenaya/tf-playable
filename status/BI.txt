@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Tue Dec 1, 3:15 PM PST (23:15 UTC)). Times in UTC.
+Track status, artists filed under BI (built Tue Dec 1, 3:25 PM PST (23:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Bicep — Apricots | last aired 2026-11-30 00:01 | normal pick from 2026-12-02 00:01 | request from 2026-12-02 00:01
@@ -12,7 +12,7 @@ OK   Bill Callahan — Riding For The Feeling | last aired 2026-11-28 06:47 | no
 WAIT Bill Evans — Peace Piece (Album Version) | last aired 2026-12-01 02:26 | normal pick from 2026-12-03 02:26 | request from 2026-12-03 02:26
 WAIT Bill Monroe & His Blue Grass Boys — Blue Moon Of Kentucky | last aired 2026-11-29 23:55 | normal pick from 2026-12-01 23:55 | request from 2026-12-01 23:55
 WAIT Bill Withers — Ain't No Sunshine (Album Version) | last aired 2026-11-30 03:43 | normal pick from 2026-12-02 03:43 | request from 2026-12-02 03:43
-WAIT Bill Withers — Lovely Day | last aired 2026-11-29 23:25 | normal pick from 2026-12-01 23:25 | request from 2026-12-01 23:25
+OK   Bill Withers — Lovely Day | last aired 2026-11-29 23:25 | normal pick now | request now
 WAIT Billie Eilish — BIRDS OF A FEATHER | last aired 2026-11-29 23:57 | normal pick from 2026-12-01 23:57 | request from 2026-12-01 23:57
 OK   Billie Eilish — Lo Vas A Olvidar | last aired 2026-11-23 10:06 | normal pick now | request now
 OK   Billie Eilish — What Was I Made For? [From The Motion Picture "Barbie"] | last aired 2026-11-20 22:36 | normal pick now | request now
