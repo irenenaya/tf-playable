@@ -1,4 +1,4 @@
-Track status, artists filed under JA (built Tue Dec 1, 8:45 AM PST (16:45 UTC)). Times in UTC.
+Track status, artists filed under JA (built Tue Dec 1, 8:55 AM PST (16:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Jack Johnson — Better Together | last aired 2026-11-28 14:37 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT James Taylor — Fire and Rain (2019 Remaster) | last aired 2026-11-29 21:5
 WAIT Jamie xx — Gosh | last aired 2026-11-29 21:59 | normal pick from 2026-12-01 21:59 | request from 2026-12-01 21:59
 WAIT Jamiroquai — Cosmic Girl (Remastered 2013) | last aired 2026-11-29 21:48 | normal pick from 2026-12-01 21:48 | request from 2026-12-01 21:48
 WAIT Jan Hammer — Crockett's Theme | last aired 2026-12-01 16:35 | normal pick from 2026-12-03 16:35 | request from 2026-12-03 16:35
-OK   Janelle Monáe — Make Me Feel | last aired 2026-11-27 21:29 | normal pick now | request now
+WAIT Janelle Monáe — Make Me Feel | last aired 2026-12-01 16:42 | normal pick from 2026-12-03 16:42 | request from 2026-12-03 16:42
 OK   Janet Jackson — Any Time, Any Place | last aired 2026-11-27 21:32 | normal pick now | request now
 OK   Janis Joplin — Me and Bobby McGee | last aired 2026-11-27 19:06 | normal pick now | request now
 OK   Jars Of Clay — Flood | last aired 2026-11-27 21:42 | normal pick now | request now
