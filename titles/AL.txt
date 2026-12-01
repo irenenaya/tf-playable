@@ -1,4 +1,4 @@
-Track status, song titles filed under AL (built Tue Dec 1, 6:45 AM PST (14:45 UTC)). Times in UTC.
+Track status, song titles filed under AL (built Tue Dec 1, 6:55 AM PST (14:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT A Life (1895 - 1915) — Mark Hollis | last aired 2026-11-30 00:28 | normal pick from 2026-12-02 00:28 | request from 2026-12-02 00:28
@@ -6,7 +6,7 @@ OK   A Little Lost — Peter Broderick | last aired 2026-11-28 04:13 | normal pi
 WAIT Albatross — Fleetwood Mac | last aired 2026-11-29 21:32 | normal pick from 2026-12-01 21:32 | request from 2026-12-01 21:32
 OK   Algorithm — Heejin | last aired 2026-11-28 12:15 | normal pick now | request now
 WAIT Alien Observer — Grouper | last aired 2026-12-01 07:15 | normal pick from 2026-12-02 19:15 | request from 2026-12-02 03:15
-WAIT Alison — Slowdive | last aired 2026-11-30 02:51 | normal pick from 2026-12-01 14:51 | request now
+OK   Alison — Slowdive | last aired 2026-11-30 02:51 | normal pick now | request now
 OK   Alive And Kicking (Remastered 2002) — Simple Minds | last aired 2026-11-28 14:51 | normal pick now | request now
 OK   All Along The Watchtower (Live - Rattle & Hum Version) — U2 | last aired 2026-10-31 22:46 | normal pick now | request now
 OK   All I Wanna Do — Sheryl Crow | last aired 2026-11-28 18:15 | normal pick now | request now

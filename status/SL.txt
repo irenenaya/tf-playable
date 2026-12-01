@@ -1,6 +1,6 @@
-Track status, artists filed under SL (built Tue Dec 1, 6:45 AM PST (14:45 UTC)). Times in UTC.
+Track status, artists filed under SL (built Tue Dec 1, 6:55 AM PST (14:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Sleeping At Last — Saturn | last aired 2026-11-30 10:45 | normal pick from 2026-12-02 10:45 | request from 2026-12-02 10:45
-WAIT Slowdive — Alison | last aired 2026-11-30 02:51 | normal pick from 2026-12-01 14:51 | request now
+OK   Slowdive — Alison | last aired 2026-11-30 02:51 | normal pick now | request now
 OK   Slowdive — Erik's Song (Album Version) | last aired 2026-11-30 01:17 | normal pick now | request now

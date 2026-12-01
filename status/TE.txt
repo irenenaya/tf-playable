@@ -1,7 +1,7 @@
-Track status, artists filed under TE (built Tue Dec 1, 6:45 AM PST (14:45 UTC)). Times in UTC.
+Track status, artists filed under TE (built Tue Dec 1, 6:55 AM PST (14:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Tears For Fears — Everybody Wants To Rule The World | last aired 2026-11-27 18:04 | normal pick now | request now
+WAIT Tears For Fears — Everybody Wants To Rule The World | last aired 2026-12-01 14:42 | normal pick from 2026-12-03 02:42 | request from 2026-12-02 10:42
 OK   Tears For Fears — Mad World | last aired 2026-11-28 13:29 | normal pick now | request now
 OK   Teddy Swims — The Door | last aired 2026-11-19 21:52 | normal pick now | request now
 WAIT Tenacious D — ...Baby One More Time (from Kung Fu Panda 4) | last aired 2026-12-01 01:02 | normal pick from 2026-12-02 13:02 | request from 2026-12-01 21:02
