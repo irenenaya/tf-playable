@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Tue Dec 1, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, song titles filed under HO (built Tue Dec 1, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Holding — Grouper | last aired 2026-11-27 07:28 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Honesty (Album Version) — Billy Joel | last aired 2026-11-28 06:43 | norm
 WAIT Honey Bones — Dope Lemon | last aired 2026-12-01 08:56 | normal pick from 2026-12-02 20:56 | request from 2026-12-02 04:56
 OK   Hong Kong — Gorillaz | last aired 2026-11-29 03:05 | normal pick now | request now
 OK   Hope Road (A-Z Route) — Anne Clark | last aired 2026-11-24 22:49 | normal pick now | request now
-WAIT Hopopono — GoGo Penguin | last aired 2026-12-01 06:17 | normal pick from 2026-12-03 06:17 | request from 2026-12-03 06:17
+WAIT Hopopono — GoGo Penguin | last aired 2026-12-01 06:18 | normal pick from 2026-12-03 06:18 | request from 2026-12-03 06:18
 WAIT Hoppípolla — Sigur Rós | last aired 2026-11-30 08:06 | normal pick from 2026-12-02 08:06 | request from 2026-12-02 08:06
 OK   HOT TO GO! — Chappell Roan | last aired 2026-11-19 10:23 | normal pick now | request now
 OK   Hotel California (2013 Remaster) — Eagles | last aired 2026-11-29 08:59 | normal pick now | request now
