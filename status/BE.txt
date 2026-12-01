@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Mon Nov 30, 8:45 PM PST (04:45 UTC Tue)). Times in UTC.
+Track status, artists filed under BE (built Mon Nov 30, 8:55 PM PST (04:55 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-11-30 05:25 | normal pick from 2026-12-02 05:25 | request from 2026-12-02 05:25
@@ -41,7 +41,7 @@ WAIT The Beach Boys — Good Vibrations (Stereo/Remastered 2012) | last aired 20
 OK   The Beatles — A Day In The Life (2017 Mix) | last aired 2026-11-22 15:23 | normal pick now | request now
 WAIT The Beatles — Get Back (2021 Mix) | last aired 2026-11-30 09:23 | normal pick from 2026-12-01 21:23 | request from 2026-12-01 05:23
 WAIT The Beatles — Girl (Remastered) | last aired 2026-11-30 06:51 | normal pick from 2026-12-01 18:51 | request now
-WAIT The Beatles — Golden Slumbers (Remastered) | last aired 2026-11-29 16:55 | normal pick from 2026-12-01 04:55 | request now
+OK   The Beatles — Golden Slumbers (Remastered) | last aired 2026-11-29 16:55 | normal pick now | request now
 OK   The Beatles — Here Comes The Sun (2019 Mix) | last aired 2026-11-29 15:46 | normal pick now | request now
 WAIT The Beatles — Lucy In The Sky With Diamonds (Remastered 2009) | last aired 2026-12-01 01:53 | normal pick from 2026-12-02 13:53 | request from 2026-12-01 21:53
 WAIT The Beatles — Octopus's Garden (Remastered) | last aired 2026-11-30 06:53 | normal pick from 2026-12-01 18:53 | request now
