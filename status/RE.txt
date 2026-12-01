@@ -1,8 +1,8 @@
-Track status, artists filed under RE (built Tue Dec 1, 11:35 AM PST (19:35 UTC)). Times in UTC.
+Track status, artists filed under RE (built Tue Dec 1, 11:45 AM PST (19:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   R.E.M. — Endgame | last aired 2026-11-21 09:49 | normal pick now | request now
-OK   R.E.M. — Orange Crush (Remastered) | last aired 2026-11-28 17:51 | normal pick now | request now
+WAIT R.E.M. — Orange Crush (Remastered) | last aired 2026-12-01 19:36 | normal pick from 2026-12-03 07:36 | request from 2026-12-02 15:36
 OK   Reba McEntire — Fancy | last aired 2026-11-28 18:11 | normal pick now | request now
 OK   Red Hot Chili Peppers — Californication | last aired 2026-11-28 17:46 | normal pick now | request now
 WAIT Red Hot Chili Peppers — Higher Ground (2014 Remaster) | last aired 2026-12-01 12:36 | normal pick from 2026-12-03 00:36 | request from 2026-12-02 08:36
