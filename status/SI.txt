@@ -1,4 +1,4 @@
-Track status, artists filed under SI (built Tue Dec 1, 12:25 PM PST (20:25 UTC)). Times in UTC.
+Track status, artists filed under SI (built Tue Dec 1, 12:35 PM PST (20:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Siddhartha — 00:00 | last aired 2026-11-18 20:10 | normal pick now | request now
@@ -8,13 +8,13 @@ WAIT Sigur Rós — Starálfur | last aired 2026-11-30 09:43 | normal pick from 
 WAIT Sigur Rós — Sé Lest | last aired 2026-12-01 09:22 | normal pick from 2026-12-03 09:22 | request from 2026-12-03 09:22
 WAIT Sigur Rós — Untitled #3 (Samskeyti) | last aired 2026-11-30 08:45 | normal pick from 2026-12-02 08:45 | request from 2026-12-02 08:45
 OK   Silverchair — Ana's Song (Open Fire) | last aired 2026-11-26 20:49 | normal pick now | request now
-OK   Silverchair — Anthem for the Year 2000 (Album Version) | last aired 2026-11-21 08:42 | normal pick now | request now
+WAIT Silverchair — Anthem for the Year 2000 (Album Version) | last aired 2026-12-01 20:27 | normal pick from 2026-12-03 08:27 | request from 2026-12-02 16:27
 WAIT Simon & Garfunkel — Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired 2026-11-30 08:20 | normal pick from 2026-12-02 08:20 | request from 2026-12-02 08:20
 WAIT Simon & Garfunkel — The Boxer | last aired 2026-11-30 08:10 | normal pick from 2026-12-02 08:10 | request from 2026-12-02 08:10
 WAIT Simon & Garfunkel — The Sound of Silence (Acoustic Version) | last aired 2026-12-01 11:26 | normal pick from 2026-12-03 11:26 | request from 2026-12-03 11:26
 OK   Simon Trpčeski — Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired 2026-11-29 06:05 | normal pick now | request now
 OK   Simple Minds — Alive And Kicking (Remastered 2002) | last aired 2026-11-28 14:51 | normal pick now | request now
-WAIT Simple Minds — Don't You (Forget About Me) | last aired 2026-12-01 00:33 | normal pick from 2026-12-02 12:33 | request from 2026-12-01 20:33
+WAIT Simple Minds — Don't You (Forget About Me) | last aired 2026-12-01 00:33 | normal pick from 2026-12-02 12:33 | request now
 WAIT Simple Minds — Someone Somewhere (In Summertime) | last aired 2026-11-30 08:15 | normal pick from 2026-12-02 08:15 | request from 2026-12-02 08:15
 WAIT Sinéad O'Connor — Nothing Compares 2 U (2009 Remaster) | last aired 2026-11-30 08:51 | normal pick from 2026-12-01 20:51 | request now
 OK   Siouxsie & The Banshees — Cities In Dust (Single Version) | last aired 2026-11-26 20:53 | normal pick now | request now
