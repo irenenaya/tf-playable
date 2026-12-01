@@ -1,4 +1,4 @@
-Track status, artists filed under JA (built Mon Nov 30, 4:45 PM PST (00:45 UTC Tue)). Times in UTC.
+Track status, artists filed under JA (built Mon Nov 30, 4:55 PM PST (00:55 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Jack Johnson — Better Together | last aired 2026-11-28 14:37 | normal pick now | request now
@@ -17,5 +17,5 @@ OK   Janis Joplin — Me and Bobby McGee | last aired 2026-11-27 19:06 | normal 
 OK   Jars Of Clay — Flood | last aired 2026-11-27 21:42 | normal pick now | request now
 OK   JAWNY — true | last aired 2026-11-27 21:46 | normal pick now | request now
 OK   JAY1 — Your Mrs | last aired 2026-11-19 08:48 | normal pick now | request now
-OK   Jazz Liberatorz — Always something | last aired 2026-11-26 13:40 | normal pick now | request now
+WAIT Jazz Liberatorz — Always something | last aired 2026-12-01 00:49 | normal pick from 2026-12-03 00:49 | request from 2026-12-03 00:49
 OK   Jazzy — No Bad Vibes | last aired 2026-11-27 21:26 | normal pick now | request now

@@ -1,4 +1,4 @@
-Track status, artists filed under PO (built Mon Nov 30, 4:45 PM PST (00:45 UTC Tue)). Times in UTC.
+Track status, artists filed under PO (built Mon Nov 30, 4:55 PM PST (00:55 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Polar Sun — Caribou | last aired 2026-11-21 09:00 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT Portishead — Glory Box (Album Version) | last aired 2026-11-30 09:07 | no
 OK   Portishead — It Could Be Sweet | last aired 2026-11-21 08:22 | normal pick now | request now
 WAIT Portishead — Roads | last aired 2026-11-30 09:37 | normal pick from 2026-12-02 09:37 | request from 2026-12-02 09:37
 WAIT Portishead — Sour Times | last aired 2026-11-30 09:49 | normal pick from 2026-12-01 21:49 | request from 2026-12-01 05:49
-WAIT Portishead — Wandering Star | last aired 2026-11-29 12:51 | normal pick from 2026-12-01 00:51 | request now
+OK   Portishead — Wandering Star | last aired 2026-11-29 12:51 | normal pick now | request now
 OK   Post Malone — Chemical | last aired 2026-11-12 03:06 | normal pick now | request now
 OK   Powerwolf — Demons Are a Girl's Best Friend | last aired 2026-11-16 20:57 | normal pick now | request now
 WAIT The Police — Message In A Bottle (Remastered 2003) | last aired 2026-11-29 14:52 | normal pick from 2026-12-01 02:52 | request now
