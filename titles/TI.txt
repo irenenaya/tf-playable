@@ -1,4 +1,4 @@
-Track status, song titles filed under TI (built Tue Dec 1, 10:55 AM PST (18:55 UTC)). Times in UTC.
+Track status, song titles filed under TI (built Tue Dec 1, 11:05 AM PST (19:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT The Time Is Now — Moloko | last aired 2026-11-30 17:57 | normal pick from 2026-12-02 05:57 | request now
@@ -8,7 +8,7 @@ OK   Timber — Pitbull | last aired 2026-10-09 11:28 | normal pick now | reques
 OK   Time (You and I) — Khruangbin | last aired 2026-11-16 15:45 | normal pick now | request now
 WAIT Time After Time — Cyndi Lauper | last aired 2026-12-01 12:46 | normal pick from 2026-12-03 00:46 | request from 2026-12-02 08:46
 OK   Time Is Tight (Live) — Booker T. & The M.G.'s | last aired 2026-11-28 00:24 | normal pick now | request now
-OK   Time Out Of Mind — Steely Dan | last aired 2026-11-21 04:09 | normal pick now | request now
+WAIT Time Out Of Mind — Steely Dan | last aired 2026-12-01 19:01 | normal pick from 2026-12-03 07:01 | request from 2026-12-02 15:01
 WAIT Time to Pretend (Album Version) — MGMT | last aired 2026-12-01 01:43 | normal pick from 2026-12-02 13:43 | request from 2026-12-01 21:43
 OK   Tip Toe Thru' the Tulips with Me (Single Version) — Tiny Tim | last aired 2026-11-09 21:32 | normal pick now | request now
 OK   Tipping Point — Megadeth | last aired 2026-11-21 15:16 | normal pick now | request now
