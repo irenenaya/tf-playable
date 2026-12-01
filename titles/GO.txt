@@ -1,4 +1,4 @@
-Track status, song titles filed under GO (built Tue Dec 1, 7:25 AM PST (15:25 UTC)). Times in UTC.
+Track status, song titles filed under GO (built Tue Dec 1, 7:35 AM PST (15:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go Home — Stevie Wonder | last aired 2026-11-15 01:55 | normal pick now | request now
@@ -10,7 +10,7 @@ OK   Going Down — Freddie King | last aired 2026-11-29 01:49 | normal pick now
 WAIT Going to California (Remaster) — Led Zeppelin | last aired 2026-12-01 07:54 | normal pick from 2026-12-03 07:54 | request from 2026-12-03 07:54
 OK   Gold (2003 Remaster) — Spandau Ballet | last aired 2026-11-28 19:00 | normal pick now | request now
 OK   Golden Air — Sun's Signature | last aired 2026-11-29 22:22 | normal pick now | request now
-OK   golden hour — Jvke | last aired 2026-11-24 23:36 | normal pick now | request now
+WAIT golden hour — Jvke | last aired 2026-12-01 15:28 | normal pick from 2026-12-03 03:28 | request from 2026-12-02 11:28
 OK   Golden — Jill Scott | last aired 2026-11-27 20:24 | normal pick now | request now
 OK   Golden Lady — Stevie Wonder | last aired 2026-11-27 20:04 | normal pick now | request now
 OK   Golden Slumbers (Remastered) — The Beatles | last aired 2026-11-29 16:55 | normal pick now | request now
