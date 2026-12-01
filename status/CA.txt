@@ -1,4 +1,4 @@
-Track status, artists filed under CA (built Tue Dec 1, 3:05 PM PST (23:05 UTC)). Times in UTC.
+Track status, artists filed under CA (built Tue Dec 1, 3:15 PM PST (23:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Caetano Veloso — O Leãozinho (Ao Vivo) | last aired 2026-11-30 12:48 | normal pick from 2026-12-02 12:48 | request from 2026-12-02 12:48
@@ -15,7 +15,7 @@ WAIT Cardiacs — Big Ship | last aired 2026-11-30 14:35 | normal pick from 2026
 OK   Carlos Gardel — Por una Cabeza | last aired 2026-11-29 21:14 | normal pick now | request now
 OK   Carole King — It's Too Late | last aired 2026-11-29 22:11 | normal pick now | request now
 OK   Carole King — So Far Away | last aired 2026-11-29 21:05 | normal pick now | request now
-OK   Caroline Polachek — Bunny Is A Rider | last aired 2026-11-29 21:20 | normal pick now | request now
+WAIT Caroline Polachek — Bunny Is A Rider | last aired 2026-12-01 23:04 | normal pick from 2026-12-03 23:04 | request from 2026-12-03 23:04
 OK   Carter Vail — Ants In My Room | last aired 2026-11-26 16:32 | normal pick now | request now
 OK   Cartola — As Rosas Não Falam | last aired 2026-11-28 14:45 | normal pick now | request now
 WAIT Cascada — Everytime We Touch | last aired 2026-11-30 14:41 | normal pick from 2026-12-02 02:41 | request now
