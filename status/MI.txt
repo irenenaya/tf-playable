@@ -1,4 +1,4 @@
-Track status, artists filed under MI (built Mon Nov 30, 8:25 PM PST (04:25 UTC Tue)). Times in UTC.
+Track status, artists filed under MI (built Mon Nov 30, 8:35 PM PST (04:35 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mica Levi — Love | last aired 2026-11-29 11:21 | normal pick now | request now
@@ -34,4 +34,4 @@ OK   Mireille Mathieu — Together We're Strong | last aired 2026-11-21 18:22 | 
 OK   Miriam Makeba — Pata Pata | last aired 2026-11-29 15:58 | normal pick now | request now
 OK   Missio — I See You | last aired 2026-11-24 08:50 | normal pick now | request now
 OK   Mitski — My Love Mine All Mine | last aired 2026-11-29 11:05 | normal pick now | request now
-OK   Mizuki Tomoda — Marunouchi sadistic (Cover) | last aired 2026-11-17 16:07 | normal pick now | request now
+WAIT Mizuki Tomoda — Marunouchi sadistic (Cover) | last aired 2026-12-01 04:32 | normal pick from 2026-12-02 16:32 | request from 2026-12-02 00:32
