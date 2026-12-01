@@ -1,4 +1,4 @@
-Track status, artists filed under DO (built Tue Dec 1, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, artists filed under DO (built Tue Dec 1, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Dolly Parton — 9 to 5 | last aired 2026-11-25 13:03 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Donna De Lory — Praying For Love | last aired 2026-11-21 13:10 | normal p
 OK   Donna Summer — I Feel Love | last aired 2026-11-24 16:54 | normal pick now | request now
 OK   Donny Hathaway — A Song for You | last aired 2026-11-27 02:10 | normal pick now | request now
 OK   Donny Hathaway — Jealous Guy (Live) | last aired 2026-11-21 10:25 | normal pick now | request now
-OK   Dope Lemon — Honey Bones | last aired 2026-11-24 19:21 | normal pick now | request now
+WAIT Dope Lemon — Honey Bones | last aired 2026-12-01 08:56 | normal pick from 2026-12-02 20:56 | request from 2026-12-02 04:56
 OK   Dorian Electra — Bizarre Love Triangle | last aired 2026-11-22 16:07 | normal pick now | request now
 OK   Dorian Electra — Feel Good Inc. | last aired 2026-11-10 18:27 | normal pick now | request now
 OK   Dorian Electra — Hella Good | last aired 2026-11-23 00:06 | normal pick now | request now
