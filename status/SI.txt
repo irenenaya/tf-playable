@@ -1,4 +1,4 @@
-Track status, artists filed under SI (built Tue Dec 1, 1:55 PM PST (21:55 UTC)). Times in UTC.
+Track status, artists filed under SI (built Tue Dec 1, 2:05 PM PST (22:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Siddhartha — 00:00 | last aired 2026-11-18 20:10 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT Sigur Rós — Starálfur | last aired 2026-11-30 09:43 | normal pick from 
 WAIT Sigur Rós — Sé Lest | last aired 2026-12-01 09:22 | normal pick from 2026-12-03 09:22 | request from 2026-12-03 09:22
 WAIT Sigur Rós — Untitled #3 (Samskeyti) | last aired 2026-11-30 08:45 | normal pick from 2026-12-02 08:45 | request from 2026-12-02 08:45
 OK   Silverchair — Ana's Song (Open Fire) | last aired 2026-11-26 20:49 | normal pick now | request now
-WAIT Silverchair — Anthem for the Year 2000 (Album Version) | last aired 2026-12-01 20:27 | normal pick from 2026-12-03 08:27 | request from 2026-12-02 16:27
+WAIT Silverchair — Anthem for the Year 2000 (Album Version) | last aired 2026-12-01 20:28 | normal pick from 2026-12-03 08:28 | request from 2026-12-02 16:28
 WAIT Simon & Garfunkel — Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired 2026-11-30 08:20 | normal pick from 2026-12-02 08:20 | request from 2026-12-02 08:20
 WAIT Simon & Garfunkel — The Boxer | last aired 2026-11-30 08:10 | normal pick from 2026-12-02 08:10 | request from 2026-12-02 08:10
 WAIT Simon & Garfunkel — The Sound of Silence (Acoustic Version) | last aired 2026-12-01 11:26 | normal pick from 2026-12-03 11:26 | request from 2026-12-03 11:26
