@@ -1,11 +1,11 @@
-Track status, song titles filed under ST (built Tue Dec 1, 6:15 AM PST (14:15 UTC)). Times in UTC.
+Track status, song titles filed under ST (built Tue Dec 1, 6:25 AM PST (14:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   S.T.A.Y. — Hans Zimmer | last aired 2026-11-27 06:07 | normal pick now | request now
 OK   St. James Infirmary — Jim James | last aired 2026-11-20 22:40 | normal pick now | request now
 OK   Stacy's Mom — Fountains Of Wayne | last aired 2026-11-19 00:47 | normal pick now | request now
 OK   Stairway to Heaven (Remaster) — Led Zeppelin | last aired 2026-11-17 20:55 | normal pick now | request now
-WAIT Stand By Me — Ben E. King | last aired 2026-11-29 14:17 | normal pick from 2026-12-01 14:17 | request from 2026-12-01 14:17
+OK   Stand By Me — Ben E. King | last aired 2026-11-29 14:17 | normal pick now | request now
 OK   Stand By Your Man (Album Version) — Tammy Wynette | last aired 2026-11-23 05:58 | normal pick now | request now
 OK   Star Fruit Surf Rider (Damon Albarn Remix) — Cornelius | last aired 2026-11-24 22:32 | normal pick now | request now
 OK   Starboy — The Weeknd | last aired 2026-11-22 03:00 | normal pick now | request now

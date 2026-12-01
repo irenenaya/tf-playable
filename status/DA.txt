@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Tue Dec 1, 6:15 AM PST (14:15 UTC)). Times in UTC.
+Track status, artists filed under DA (built Tue Dec 1, 6:25 AM PST (14:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D'Angelo — Untitled (How Does It Feel) | last aired 2026-11-28 01:50 | normal pick now | request now
@@ -24,7 +24,7 @@ OK   Dasha — Austin (Boots Stop Workin') | last aired 2026-11-26 15:31 | norma
 OK   Database — Vice II | last aired 2026-11-17 14:55 | normal pick now | request now
 WAIT David Bowie — "Heroes" (2017 Remaster) | last aired 2026-12-01 09:02 | normal pick from 2026-12-02 21:02 | request from 2026-12-02 05:02
 OK   David Bowie — Breaking Glass (2017 Remaster) | last aired 2026-11-26 14:53 | normal pick now | request now
-OK   David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-11-23 01:54 | normal pick now | request now
+WAIT David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-01 14:14 | normal pick from 2026-12-03 02:14 | request from 2026-12-02 10:14
 OK   David Bowie — Dollar Days | last aired 2026-11-18 00:25 | normal pick now | request now
 OK   David Bowie — Let's Dance (2018 Remaster) | last aired 2026-11-23 10:13 | normal pick now | request now
 OK   David Bowie — Moonage Daydream (2012 Remaster) | last aired 2026-11-16 18:15 | normal pick now | request now
