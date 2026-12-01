@@ -1,8 +1,8 @@
-Track status, artists filed under DO (built Tue Dec 1, 12:05 PM PST (20:05 UTC)). Times in UTC.
+Track status, artists filed under DO (built Tue Dec 1, 12:15 PM PST (20:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Dolly Parton — 9 to 5 | last aired 2026-11-25 13:03 | normal pick now | request now
-WAIT Dolly Parton — Coat of Many Colors | last aired 2026-12-01 00:11 | normal pick from 2026-12-02 12:11 | request from 2026-12-01 20:11
+WAIT Dolly Parton — Coat of Many Colors | last aired 2026-12-01 00:11 | normal pick from 2026-12-02 12:11 | request now
 OK   Dolly Parton — I Dreamed About Elvis | last aired 2026-11-20 09:37 | normal pick now | request now
 OK   Dolly Parton — I Will Always Love You | last aired 2026-11-16 21:27 | normal pick now | request now
 OK   Dolly Parton — Jolene | last aired 2026-11-22 18:13 | normal pick now | request now
