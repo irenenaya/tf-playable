@@ -1,4 +1,4 @@
-Track status, artists filed under KE (built Tue Dec 1, 5:15 AM PST (13:15 UTC)). Times in UTC.
+Track status, artists filed under KE (built Tue Dec 1, 5:25 AM PST (13:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ken Thomson And Slow/Fast — We Are Not All in This Together | last aired 2026-10-26 05:41 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Kenny G — Songbird | last aired 2026-10-11 11:23 | normal pick now | requ
 OK   Kenny Loggins — Danger Zone (From "Top Gun" Original Soundtrack) | last aired 2026-10-23 13:19 | normal pick now | request now
 OK   Kenny Loggins — Footloose (Album Version) | last aired 2026-11-21 03:03 | normal pick now | request now
 OK   Kenny Loggins — Footloose (From "Footloose" Soundtrack) | last aired 2026-10-24 20:09 | normal pick now | request now
-OK   Kenny Loggins — This Is It | last aired 2026-11-20 15:54 | normal pick now | request now
+WAIT Kenny Loggins — This Is It | last aired 2026-12-01 13:18 | normal pick from 2026-12-03 01:18 | request from 2026-12-02 09:18
 OK   Kenny Rogers — The Gambler | last aired 2026-11-25 04:20 | normal pick now | request now
 OK   Kenshi Yonezu — Lemon | last aired 2026-11-24 19:13 | normal pick now | request now
 WAIT Kent DuChaine — Trouble in Mind (Live) | last aired 2026-12-01 02:33 | normal pick from 2026-12-02 14:33 | request from 2026-12-01 22:33
