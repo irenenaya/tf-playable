@@ -1,4 +1,4 @@
-Track status, artists filed under HA (built Tue Dec 1, 12:15 PM PST (20:15 UTC)). Times in UTC.
+Track status, artists filed under HA (built Tue Dec 1, 12:25 PM PST (20:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Haddaway — What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired 2026-11-21 00:11 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Haddaway — What Is Love (Lynx & Pico Remix) | last aired 2026-11-18 21:43
 OK   Hailu Mergia — Tezeta | last aired 2026-11-29 13:28 | normal pick now | request now
 OK   Halestorm — Do Not Disturb | last aired 2026-11-27 01:26 | normal pick now | request now
 OK   Halo — Halo Theme Mjolnir Mix | last aired 2026-11-19 16:01 | normal pick now | request now
-OK   Hammerfall — Hearts On Fire | last aired 2026-11-18 13:58 | normal pick now | request now
+WAIT Hammerfall — Hearts On Fire | last aired 2026-12-01 20:12 | normal pick from 2026-12-03 08:12 | request from 2026-12-02 16:12
 OK   Hammock — Maybe They Will Sing for Us Tomorrow | last aired 2026-11-29 07:28 | normal pick now | request now
 OK   Hammock — Tape Recorder | last aired 2026-11-27 09:59 | normal pick now | request now
 WAIT Hania Rani — Eden | last aired 2026-11-30 07:18 | normal pick from 2026-12-02 07:18 | request from 2026-12-02 07:18
