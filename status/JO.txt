@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Tue Dec 1, 12:05 AM PST (08:05 UTC)). Times in UTC.
+Track status, artists filed under JO (built Tue Dec 1, 12:15 AM PST (08:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-11-28 09:32 | normal pick now | request now
@@ -54,7 +54,7 @@ OK   Josh Rouse — Street Lights | last aired 2026-11-29 13:52 | normal pick no
 WAIT José González — Heartbeats | last aired 2026-11-29 13:49 | normal pick from 2026-12-01 13:49 | request from 2026-12-01 13:49
 OK   Journey — Don't Stop Believin' (Album Version) | last aired 2026-11-28 09:24 | normal pick now | request now
 WAIT Journey — Lights (Album Version) | last aired 2026-11-29 20:17 | normal pick from 2026-12-01 08:17 | request now
-WAIT Joywave — In Clover | last aired 2026-11-30 12:07 | normal pick from 2026-12-02 00:07 | request from 2026-12-01 08:07
+WAIT Joywave — In Clover | last aired 2026-11-30 12:07 | normal pick from 2026-12-02 00:07 | request now
 WAIT Joywave — Rumors | last aired 2026-11-30 13:59 | normal pick from 2026-12-02 01:59 | request from 2026-12-01 09:59
 WAIT João Gilberto — Chega de Saudade | last aired 2026-11-30 11:17 | normal pick from 2026-12-01 23:17 | request now
 WAIT João Gilberto — Garota de Ipanema (Live) | last aired 2026-11-30 11:53 | normal pick from 2026-12-01 23:53 | request now
