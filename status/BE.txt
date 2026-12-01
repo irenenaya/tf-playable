@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Mon Nov 30, 6:25 PM PST (02:25 UTC Tue)). Times in UTC.
+Track status, artists filed under BE (built Mon Nov 30, 6:35 PM PST (02:35 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-11-30 05:25 | normal pick from 2026-12-02 05:25 | request from 2026-12-02 05:25
@@ -16,7 +16,7 @@ WAIT Bee Gees — Night Fever (From "Saturday Night Fever" Soundtrack) | last ai
 OK   Beenie Man — Feel It Boy | last aired 2026-11-20 19:30 | normal pick now | request now
 WAIT Belcea Quartet — Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato | last aired 2026-11-29 17:50 | normal pick from 2026-12-01 05:50 | request now
 WAIT Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-11-30 09:26 | normal pick from 2026-12-02 09:26 | request from 2026-12-02 09:26
-WAIT Ben Allison — D.A.V.E. | last aired 2026-11-30 06:26 | normal pick from 2026-12-01 18:26 | request from 2026-12-01 02:26
+WAIT Ben Allison — D.A.V.E. | last aired 2026-11-30 06:26 | normal pick from 2026-12-01 18:26 | request now
 WAIT Ben E. King — Stand By Me | last aired 2026-11-29 14:17 | normal pick from 2026-12-01 14:17 | request from 2026-12-01 14:17
 WAIT Ben Harper — Yard Sale | last aired 2026-11-30 05:12 | normal pick from 2026-12-02 05:12 | request from 2026-12-02 05:12
 WAIT Ben Howard — Only Love | last aired 2026-11-30 05:16 | normal pick from 2026-12-02 05:16 | request from 2026-12-02 05:16
@@ -28,7 +28,7 @@ WAIT Benny Sings — Rolled Up | last aired 2026-11-30 05:29 | normal pick from 
 OK   Benny Sings — Sailing | last aired 2026-11-28 20:18 | normal pick now | request now
 OK   Benson Boone — Beautiful Things | last aired 2026-11-26 03:24 | normal pick now | request now
 WAIT Berlin — Take My Breath Away | last aired 2026-11-30 05:53 | normal pick from 2026-12-01 17:53 | request now
-WAIT Berliner Philharmoniker — Boléro, M. 81 | last aired 2026-11-30 06:32 | normal pick from 2026-12-01 18:32 | request from 2026-12-01 02:32
+WAIT Berliner Philharmoniker — Boléro, M. 81 | last aired 2026-11-30 06:32 | normal pick from 2026-12-01 18:32 | request now
 WAIT Bernard Purdie — Cool Down | last aired 2026-11-30 05:57 | normal pick from 2026-12-01 17:57 | request now
 WAIT Bert Kaempfert — A Swingin' Safari | last aired 2026-11-30 06:02 | normal pick from 2026-12-01 18:02 | request now
 WAIT Betty Carter — Moonlight in Vermont | last aired 2026-11-29 20:03 | normal pick from 2026-12-01 08:03 | request now
