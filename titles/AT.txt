@@ -1,4 +1,4 @@
-Track status, song titles filed under AT (built Tue Dec 1, 2:35 PM PST (22:35 UTC)). Times in UTC.
+Track status, song titles filed under AT (built Tue Dec 1, 2:55 PM PST (22:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Taste of Honey — Herb Alpert's Tijuana Brass | last aired 2026-11-28 11:37 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT At Last (Album Version) — Cyndi Lauper | last aired 2026-11-30 23:29 | no
 WAIT At Last (Album Version) — The Temptations | last aired 2026-12-01 08:02 | normal pick from 2026-12-02 20:02 | request from 2026-12-02 04:02
 WAIT At Last (LP Version) — Joni Mitchell | last aired 2026-11-30 11:20 | normal pick from 2026-12-01 23:20 | request now
 OK   At Last — Baby Face Willette | last aired 2026-11-22 07:36 | normal pick now | request now
-OK   At Last — Etta James | last aired 2026-11-24 18:14 | normal pick now | request now
+WAIT At Last — Etta James | last aired 2026-12-01 22:51 | normal pick from 2026-12-03 10:51 | request from 2026-12-02 18:51
 OK   At Last — Gene Watson | last aired 2026-11-22 02:07 | normal pick now | request now
 OK   At Last — Geraint Watkins | last aired 2026-11-11 16:57 | normal pick now | request now
 OK   At Last — Glenn Miller & His Orchestra | last aired 2026-11-20 23:44 | normal pick now | request now
