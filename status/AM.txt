@@ -1,8 +1,8 @@
-Track status, artists filed under AM (built Tue Dec 1, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, artists filed under AM (built Tue Dec 1, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Amadou & Mariam — M' Bife | last aired 2026-11-29 04:41 | normal pick now | request now
 OK   Ambrosia — Biggest Part of Me (Album Version) | last aired 2026-11-29 04:32 | normal pick now | request now
-OK   Amy Macdonald — This Is The Life | last aired 2026-11-29 04:38 | normal pick now | request now
+WAIT Amy Macdonald — This Is The Life | last aired 2026-12-01 11:58 | normal pick from 2026-12-03 11:58 | request from 2026-12-03 11:58
 WAIT Amy Winehouse — Rehab | last aired 2026-12-01 05:33 | normal pick from 2026-12-03 05:33 | request from 2026-12-03 05:33
 OK   Amália Rodrigues — Barco negro | last aired 2026-11-29 04:28 | normal pick now | request now
