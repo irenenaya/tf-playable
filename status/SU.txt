@@ -1,4 +1,4 @@
-Track status, artists filed under SU (built Tue Dec 1, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, artists filed under SU (built Tue Dec 1, 2:35 AM PST (10:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Suburban Kids With Biblical Names — Rent A Wreck | last aired 2026-11-28 04:53 | normal pick now | request now
@@ -25,5 +25,5 @@ WAIT Susumu Yokota — Saku | last aired 2026-11-29 22:44 | normal pick from 202
 WAIT Suzanne Ciani — Improvisation On Four Sequences Pt.1 | last aired 2026-11-29 22:50 | normal pick from 2026-12-01 10:50 | request now
 OK   Suzanne Ciani — Oceanium | last aired 2026-11-28 19:56 | normal pick now | request now
 WAIT The Sundays — Folk Song | last aired 2026-11-29 22:41 | normal pick from 2026-12-01 10:41 | request now
-WAIT The Sundays — Wild Horses | last aired 2026-11-29 22:28 | normal pick from 2026-12-01 10:28 | request now
+OK   The Sundays — Wild Horses | last aired 2026-11-29 22:28 | normal pick now | request now
 WAIT The Supremes — Automatically Sunshine | last aired 2026-11-29 22:38 | normal pick from 2026-12-01 10:38 | request now

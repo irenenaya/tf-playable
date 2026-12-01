@@ -1,9 +1,9 @@
-Track status, artists filed under BO (built Tue Dec 1, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, artists filed under BO (built Tue Dec 1, 2:35 AM PST (10:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Boards of Canada — Blood In The Labyrinth | last aired 2026-12-01 06:50 | normal pick from 2026-12-03 06:50 | request from 2026-12-03 06:50
 WAIT Boards of Canada — Dayvan Cowboy | last aired 2026-11-30 10:28 | normal pick from 2026-12-02 10:28 | request from 2026-12-02 10:28
-WAIT Boards of Canada — Olson | last aired 2026-11-29 10:31 | normal pick from 2026-12-01 10:31 | request from 2026-12-01 10:31
+OK   Boards of Canada — Olson | last aired 2026-11-29 10:31 | normal pick now | request now
 WAIT Boards of Canada — Roygbiv | last aired 2026-11-30 02:08 | normal pick from 2026-12-02 02:08 | request from 2026-12-02 02:08
 WAIT Bob Dylan — Girl from the North Country | last aired 2026-11-30 02:18 | normal pick from 2026-12-02 02:18 | request from 2026-12-02 02:18
 OK   Bob Dylan — The Lonesome Death of Hattie Carroll | last aired 2026-11-27 16:00 | normal pick now | request now
@@ -24,7 +24,7 @@ OK   Boney M. — Sunny | last aired 2026-11-27 15:41 | normal pick now | reques
 OK   Bonnie Tyler — Holding Out for a Hero (From "Footloose" Soundtrack) | last aired 2026-11-27 00:28 | normal pick now | request now
 OK   Bonnie Tyler — Total Eclipse of the Heart | last aired 2026-11-27 15:45 | normal pick now | request now
 WAIT Bonobo — Cirrus | last aired 2026-11-30 02:30 | normal pick from 2026-12-02 02:30 | request from 2026-12-02 02:30
-WAIT Bonobo — Kiara | last aired 2026-11-29 10:33 | normal pick from 2026-12-01 10:33 | request from 2026-12-01 10:33
+OK   Bonobo — Kiara | last aired 2026-11-29 10:33 | normal pick now | request now
 WAIT Bonobo — Kong | last aired 2026-12-01 06:34 | normal pick from 2026-12-02 18:34 | request from 2026-12-02 02:34
 WAIT Bonobo — Terrapin | last aired 2026-11-30 02:10 | normal pick from 2026-12-02 02:10 | request from 2026-12-02 02:10
 WAIT Booker T. & The M.G.'s — Green Onions | last aired 2026-11-30 02:05 | normal pick from 2026-12-02 02:05 | request from 2026-12-02 02:05
