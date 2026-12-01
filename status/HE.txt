@@ -1,4 +1,4 @@
-Track status, artists filed under HE (built Tue Dec 1, 10:15 AM PST (18:15 UTC)). Times in UTC.
+Track status, artists filed under HE (built Tue Dec 1, 10:45 AM PST (18:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Heathered Pearls — Pacific Summits (Pulse Version) | last aired 2026-11-16 16:22 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Helloween — Eagle Fly Free (Remastered 2024) | last aired 2026-11-28 12:2
 OK   Hem — Betting on Trains (Remastered 2025) | last aired 2026-11-27 08:56 | normal pick now | request now
 WAIT Hem — Half Acre (Remastered 2025) | last aired 2026-12-01 11:50 | normal pick from 2026-12-02 23:50 | request from 2026-12-02 07:50
 OK   Henry Cow — Beautiful as the Moon; Terrible as an Army with Banners | last aired 2026-11-18 05:21 | normal pick now | request now
-WAIT Henry Mancini — Moon River (Remastered) | last aired 2026-11-30 22:38 | normal pick from 2026-12-02 10:38 | request from 2026-12-01 18:38
+WAIT Henry Mancini — Moon River (Remastered) | last aired 2026-11-30 22:38 | normal pick from 2026-12-02 10:38 | request now
 OK   Her's — Blue Lips | last aired 2026-11-28 11:26 | normal pick now | request now
 OK   Herb Alpert's Tijuana Brass — A Taste of Honey | last aired 2026-11-28 11:37 | normal pick now | request now
 OK   Herbert Grönemeyer — Mensch | last aired 2026-11-23 13:20 | normal pick now | request now
@@ -21,5 +21,5 @@ OK   Herbert Grönemeyer — Was soll das (Remastered 2016) | last aired 2026-11
 OK   Herbert Waltl — Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired 2026-10-25 05:19 | normal pick now | request now
 OK   Herbie Hancock — Chameleon | last aired 2026-11-28 11:58 | normal pick now | request now
 WAIT Herbie Hancock — Court And Spark | last aired 2026-11-30 21:47 | normal pick from 2026-12-02 09:47 | request now
-WAIT Herbie Hancock — River | last aired 2026-11-30 22:17 | normal pick from 2026-12-02 10:17 | request from 2026-12-01 18:17
+WAIT Herbie Hancock — River | last aired 2026-11-30 22:17 | normal pick from 2026-12-02 10:17 | request now
 OK   The Head And The Heart — Down in the Valley | last aired 2026-11-28 11:30 | normal pick now | request now
