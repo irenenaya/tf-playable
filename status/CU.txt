@@ -1,9 +1,9 @@
-Track status, artists filed under CU (built Mon Nov 30, 10:25 PM PST (06:25 UTC Tue)). Times in UTC.
+Track status, artists filed under CU (built Mon Nov 30, 10:35 PM PST (06:35 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cuco — One and Only | last aired 2026-11-22 10:40 | normal pick now | request now
 OK   Cult With No Name — You Know Me Better Than I Know Myself | last aired 2026-11-03 10:31 | normal pick now | request now
-OK   Cults — Gilded Lily | last aired 2026-11-22 15:06 | normal pick now | request now
+WAIT Cults — Gilded Lily | last aired 2026-12-01 06:26 | normal pick from 2026-12-02 18:26 | request from 2026-12-02 02:26
 OK   Cunninlynguists — My Habit (I Haven't Changed) | last aired 2026-11-24 01:08 | normal pick now | request now
 OK   Curtis Mayfield — The Makings of You (2019 Remaster) (Remastered) | last aired 2026-11-27 02:36 | normal pick now | request now
 WAIT Curve — Fait Accompli | last aired 2026-12-01 03:29 | normal pick from 2026-12-02 15:29 | request from 2026-12-01 23:29
