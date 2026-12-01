@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Tue Dec 1, 1:35 AM PST (09:35 UTC)). Times in UTC.
+Track status, artists filed under AL (built Tue Dec 1, 1:51 AM PST (09:51 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-11-09 02:17 | normal pick now | request now
@@ -9,7 +9,7 @@ WAIT Al Green — Let's Stay Together | last aired 2026-11-29 20:30 | normal pic
 WAIT Al Green — Love and Happiness | last aired 2026-11-29 10:00 | normal pick from 2026-12-01 10:00 | request from 2026-12-01 10:00
 WAIT Al Green — Simply Beautiful | last aired 2026-11-30 15:53 | normal pick from 2026-12-02 15:53 | request from 2026-12-02 15:53
 WAIT Al Green — The Lord Will Make a Way | last aired 2026-11-30 16:36 | normal pick from 2026-12-02 16:36 | request from 2026-12-02 16:36
-WAIT Al Stewart — Year of the Cat | last aired 2026-11-29 09:50 | normal pick from 2026-12-01 09:50 | request from 2026-12-01 09:50
+OK   Al Stewart — Year of the Cat | last aired 2026-11-29 09:50 | normal pick now | request now
 WAIT Alabama 3 — Sad Eyed Lady Of The Low Life | last aired 2026-11-30 17:10 | normal pick from 2026-12-02 05:10 | request from 2026-12-01 13:10
 OK   Alabama 3 — Thank you | last aired 2026-11-29 20:53 | normal pick now | request now
 WAIT Alabama 3 — Woke Up This Morning | last aired 2026-11-30 16:05 | normal pick from 2026-12-02 16:05 | request from 2026-12-02 16:05
@@ -22,10 +22,10 @@ OK   Alex Andre — thanks, my day is ruined | last aired 2026-11-21 23:56 | nor
 WAIT Alexander Malter — Pärt: Für Alina | last aired 2026-11-30 16:49 | normal pick from 2026-12-02 04:49 | request from 2026-12-01 12:49
 WAIT Alexander Rybak — Fairytale | last aired 2026-11-30 15:57 | normal pick from 2026-12-02 15:57 | request from 2026-12-02 15:57
 WAIT Alexandre Tharaud — Gnossienne No.1 - Gnossienne: No. 1 | last aired 2026-11-30 16:12 | normal pick from 2026-12-02 16:12 | request from 2026-12-02 16:12
-WAIT Alexi Murdoch — Orange Sky | last aired 2026-11-29 09:37 | normal pick from 2026-12-01 09:37 | request from 2026-12-01 09:37
+OK   Alexi Murdoch — Orange Sky | last aired 2026-11-29 09:37 | normal pick now | request now
 WAIT Alfa Mist — Organic Rust | last aired 2026-11-29 10:12 | normal pick from 2026-12-01 10:12 | request from 2026-12-01 10:12
 WAIT Ali Farka Touré — Soukora | last aired 2026-11-29 10:05 | normal pick from 2026-12-01 10:05 | request from 2026-12-01 10:05
-WAIT Alice Coltrane — Journey In Satchidananda | last aired 2026-11-29 09:43 | normal pick from 2026-12-01 09:43 | request from 2026-12-01 09:43
+OK   Alice Coltrane — Journey In Satchidananda | last aired 2026-11-29 09:43 | normal pick now | request now
 OK   Alice In Chains — Man in the Box | last aired 2026-11-29 20:57 | normal pick now | request now
 WAIT Alicia Keys — Fallin' (Album Version) | last aired 2026-11-29 20:36 | normal pick from 2026-12-01 20:36 | request from 2026-12-01 20:36
 WAIT Alison Krauss — Down To The River To Pray (Live) | last aired 2026-11-30 16:09 | normal pick from 2026-12-02 16:09 | request from 2026-12-02 16:09

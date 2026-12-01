@@ -1,8 +1,8 @@
-Track status, song titles filed under HE (built Tue Dec 1, 1:35 AM PST (09:35 UTC)). Times in UTC.
+Track status, song titles filed under HE (built Tue Dec 1, 1:51 AM PST (09:51 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT "Heroes" (2017 Remaster) — David Bowie | last aired 2026-12-01 09:02 | normal pick from 2026-12-02 21:02 | request from 2026-12-02 05:02
-OK   Heart of Gold — Neil Young | last aired 2026-11-29 00:07 | normal pick now | request now
+WAIT Heart of Gold — Neil Young | last aired 2026-12-01 09:41 | normal pick from 2026-12-03 09:41 | request from 2026-12-03 09:41
 OK   heart on my sleeve — Ghostwriter | last aired 2026-11-23 02:30 | normal pick now | request now
 OK   Heart To Heart — Child Seat | last aired 2026-11-28 23:12 | normal pick now | request now
 OK   Heart-Shaped Box (Album Version) — Nirvana | last aired 2026-11-28 14:11 | normal pick now | request now
