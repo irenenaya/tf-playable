@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Tue Dec 1, 3:45 AM PST (11:45 UTC)). Times in UTC.
+Track status, artists filed under BI (built Tue Dec 1, 3:55 AM PST (11:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Bicep — Apricots | last aired 2026-11-30 00:01 | normal pick from 2026-12-02 00:01 | request from 2026-12-02 00:01
@@ -18,7 +18,7 @@ OK   Billie Eilish — Lo Vas A Olvidar | last aired 2026-11-23 10:06 | normal p
 OK   Billie Eilish — What Was I Made For? [From The Motion Picture "Barbie"] | last aired 2026-11-20 22:36 | normal pick now | request now
 OK   Billie Eilish — when the party's over | last aired 2026-11-29 23:39 | normal pick now | request now
 OK   Billy Crystal — If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired 2026-10-26 05:08 | normal pick now | request now
-WAIT Billy Joel — Get It Right the First Time (Album Version) | last aired 2026-11-29 23:51 | normal pick from 2026-12-01 11:51 | request now
+OK   Billy Joel — Get It Right the First Time (Album Version) | last aired 2026-11-29 23:51 | normal pick now | request now
 OK   Billy Joel — Honesty (Album Version) | last aired 2026-11-28 06:43 | normal pick now | request now
 OK   Billy Joel — Scenes from an Italian Restaurant (Album Version) | last aired 2026-11-14 01:42 | normal pick now | request now
 WAIT Billy Joel — The River of Dreams (Album Version) | last aired 2026-11-30 23:16 | normal pick from 2026-12-02 11:16 | request from 2026-12-01 19:16
