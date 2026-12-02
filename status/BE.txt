@@ -1,7 +1,7 @@
-Track status, artists filed under BE (built Tue Dec 1, 9:15 PM PST (05:15 UTC Wed)). Times in UTC.
+Track status, artists filed under BE (built Tue Dec 1, 9:25 PM PST (05:25 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Beach House — Bluebird | last aired 2026-11-30 05:25 | normal pick from 2026-12-02 05:25 | request from 2026-12-02 05:25
+OK   Beach House — Bluebird | last aired 2026-11-30 05:25 | normal pick now | request now
 OK   Beach House — Space Song | last aired 2026-11-29 12:02 | normal pick now | request now
 OK   Beastie Boys — Sabotage | last aired 2026-11-26 02:42 | normal pick now | request now
 OK   Beatrice Rana — Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired 2026-11-30 06:19 | normal pick now | request now
@@ -19,7 +19,7 @@ WAIT Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-11-30
 OK   Ben Allison — D.A.V.E. | last aired 2026-11-30 06:26 | normal pick now | request now
 WAIT Ben E. King — Stand By Me | last aired 2026-12-01 16:40 | normal pick from 2026-12-03 16:40 | request from 2026-12-03 16:40
 OK   Ben Harper — Yard Sale | last aired 2026-11-30 05:12 | normal pick now | request now
-WAIT Ben Howard — Only Love | last aired 2026-11-30 05:16 | normal pick from 2026-12-02 05:16 | request from 2026-12-02 05:16
+OK   Ben Howard — Only Love | last aired 2026-11-30 05:16 | normal pick now | request now
 OK   Ben&Ben — Leaves | last aired 2026-11-30 05:40 | normal pick now | request now
 OK   Ben&Ben — Maybe The Night | last aired 2026-11-30 05:36 | normal pick now | request now
 OK   Benjamin Francis Leftwich — Ticket To Ride | last aired 2026-11-30 05:32 | normal pick now | request now
