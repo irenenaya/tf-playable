@@ -1,8 +1,8 @@
-Track status, song titles filed under CO (built Tue Dec 1, 3:55 PM PST (23:55 UTC)). Times in UTC.
+Track status, song titles filed under CO (built Tue Dec 1, 4:05 PM PST (00:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Coat of Many Colors — Dolly Parton | last aired 2026-12-01 00:11 | normal pick from 2026-12-02 12:11 | request now
-OK   Coffee Homeground — Kate Bush | last aired 2026-11-27 13:14 | normal pick now | request now
+WAIT Coffee Homeground — Kate Bush | last aired 2026-12-01 23:53 | normal pick from 2026-12-03 11:53 | request from 2026-12-02 19:53
 OK   Colorful Array — Neuro-sama | last aired 2026-11-22 16:20 | normal pick now | request now
 OK   Come On Get Higher — Matt Nathanson | last aired 2026-11-27 22:51 | normal pick now | request now
 OK   Come Tomorrow (Duet With Barry Gibb (Album Version)) — Various Interprets | last aired 2026-10-26 03:00 | normal pick now | request now
