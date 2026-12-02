@@ -1,4 +1,4 @@
-Track status, artists filed under LI (built Tue Dec 1, 11:35 PM PST (07:35 UTC Wed)). Times in UTC.
+Track status, artists filed under LI (built Tue Dec 1, 11:45 PM PST (07:45 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Impératrice — Sonate Pacifique | last aired 2026-11-29 05:27 | normal pick now | request now
@@ -15,7 +15,7 @@ OK   Lisa Gerrard — Sanvean - I Am Your Shadow | last aired 2026-11-29 06:38 |
 OK   Lisa Gerrard — Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired 2026-11-29 06:58 | normal pick now | request now
 OK   Lisa Gerrard — Until We Meet Again | last aired 2026-11-29 03:46 | normal pick now | request now
 OK   Lita Ford & Ozzy Osborne — Close My Eyes Forever | last aired 2026-11-21 19:40 | normal pick now | request now
-OK   Little Axe — Ride On (Fight On) | last aired 2026-11-29 03:52 | normal pick now | request now
+WAIT Little Axe — Ride On (Fight On) | last aired 2026-12-02 07:34 | normal pick from 2026-12-03 19:34 | request from 2026-12-03 03:34
 OK   Little People — Start Shootin' | last aired 2026-10-29 21:58 | normal pick now | request now
 WAIT Little River Band — Cool Change | last aired 2026-11-30 22:54 | normal pick from 2026-12-02 10:54 | request now
 OK   Little River Band — Reminiscing (2002 Digital Remaster) | last aired 2026-11-27 18:29 | normal pick now | request now
