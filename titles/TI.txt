@@ -1,7 +1,7 @@
-Track status, song titles filed under TI (built Tue Dec 1, 11:05 PM PST (07:05 UTC Wed)). Times in UTC.
+Track status, song titles filed under TI (built Tue Dec 1, 11:15 PM PST (07:15 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   The Time Is Now — Moloko | last aired 2026-11-30 17:57 | normal pick now | request now
+WAIT The Time Is Now — Moloko | last aired 2026-12-02 07:04 | normal pick from 2026-12-03 19:04 | request from 2026-12-03 03:04
 OK   The Time Warp — Richard O Brien | last aired 2026-11-20 21:35 | normal pick now | request now
 OK   Ticket To Ride — Benjamin Francis Leftwich | last aired 2026-11-30 05:32 | normal pick now | request now
 WAIT Timber — Pitbull | last aired 2026-12-02 03:57 | normal pick from 2026-12-03 15:57 | request from 2026-12-02 23:57
