@@ -1,4 +1,4 @@
-Track status, artists filed under VI (built Tue Dec 1, 6:55 PM PST (02:55 UTC Wed)). Times in UTC.
+Track status, artists filed under VI (built Tue Dec 1, 7:05 PM PST (03:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Vicente Fernández — El Rey | last aired 2026-11-20 01:54 | normal pick now | request now
@@ -7,3 +7,4 @@ WAIT Victor Leksell — Skriker mitt namn | last aired 2026-12-01 04:59 | normal
 OK   Vinicius Cantuaria — Lua e Estrela | last aired 2026-11-29 13:13 | normal pick now | request now
 OK   Virus — Imágenes Paganas | last aired 2026-11-23 02:25 | normal pick now | request now
 WAIT Visage — Fade To Grey | last aired 2026-12-01 23:37 | normal pick from 2026-12-03 11:37 | request from 2026-12-02 19:37
+WAIT Vitamin String Quartet — Kiss From a Rose | last aired 2026-12-02 00:27 | normal pick from 2026-12-03 12:27 | request from 2026-12-02 20:27

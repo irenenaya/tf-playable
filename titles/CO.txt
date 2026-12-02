@@ -1,8 +1,8 @@
-Track status, song titles filed under CO (built Tue Dec 1, 6:55 PM PST (02:55 UTC Wed)). Times in UTC.
+Track status, song titles filed under CO (built Tue Dec 1, 7:05 PM PST (03:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Coat of Many Colors — Dolly Parton | last aired 2026-12-01 00:11 | normal pick from 2026-12-02 12:11 | request now
-WAIT Coffee Homeground — Kate Bush | last aired 2026-12-01 23:53 | normal pick from 2026-12-03 11:53 | request from 2026-12-02 19:53
+WAIT Coffee Homeground — Kate Bush | last aired 2026-12-01 23:54 | normal pick from 2026-12-03 11:54 | request from 2026-12-02 19:54
 OK   Colorful Array — Neuro-sama | last aired 2026-11-22 16:20 | normal pick now | request now
 OK   Come On Get Higher — Matt Nathanson | last aired 2026-11-27 22:51 | normal pick now | request now
 OK   Come Tomorrow (Duet With Barry Gibb (Album Version)) — Various Interprets | last aired 2026-10-26 03:00 | normal pick now | request now
@@ -18,6 +18,7 @@ OK   Computer Incantations for World Peace — Jean-Luc Ponty | last aired 2026-
 OK   Computer Love (2009 Remaster) — Kraftwerk | last aired 2026-11-23 15:32 | normal pick now | request now
 OK   Computerlove — Erik Wøllo | last aired 2026-11-29 11:29 | normal pick now | request now
 OK   Concrete Over Water — Jockstrap | last aired 2026-11-28 09:48 | normal pick now | request now
+WAIT Conquest of Paradise — Vangelis | last aired 2026-12-02 00:22 | normal pick from 2026-12-03 12:22 | request from 2026-12-02 20:22
 OK   Construção — Chico Buarque | last aired 2026-11-28 15:36 | normal pick now | request now
 WAIT Cool Change — Little River Band | last aired 2026-11-30 22:54 | normal pick from 2026-12-02 10:54 | request now
 OK   Cool Down — Bernard Purdie | last aired 2026-11-30 05:57 | normal pick now | request now

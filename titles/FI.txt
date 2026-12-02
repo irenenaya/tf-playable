@@ -1,9 +1,9 @@
-Track status, song titles filed under FI (built Tue Dec 1, 6:55 PM PST (02:55 UTC Wed)). Times in UTC.
+Track status, song titles filed under FI (built Tue Dec 1, 7:05 PM PST (03:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Fickt-Euch-Allee — Grossstadtgeflüster | last aired 2026-09-18 10:29 | normal pick now | request now
 OK   Fields Of Gold (My Songs Version) — Sting | last aired 2026-11-30 12:16 | normal pick now | request now
-WAIT Finger — Boy Throb | last aired 2026-12-01 23:01 | normal pick from 2026-12-03 11:01 | request from 2026-12-02 19:01
+WAIT Finger — Boy Throb | last aired 2026-12-01 23:02 | normal pick from 2026-12-03 11:02 | request from 2026-12-02 19:02
 OK   Fire and Rain (2019 Remaster) — James Taylor | last aired 2026-11-29 21:56 | normal pick now | request now
 WAIT First Dream Called Ocean — Helios | last aired 2026-12-01 10:15 | normal pick from 2026-12-03 10:15 | request from 2026-12-03 10:15
 WAIT First Love — Hikaru Utada | last aired 2026-12-01 12:31 | normal pick from 2026-12-03 00:31 | request from 2026-12-02 08:31
@@ -11,4 +11,4 @@ OK   The Final Countdown (Album Version) — Europe | last aired 2026-11-22 02:2
 OK   The Fire Bird: IV. Infernal Dance of King Kastchei — Pierre Monteux | last aired 2026-11-26 12:48 | normal pick now | request now
 OK   The First Cut Is The Deepest — Sheryl Crow | last aired 2026-11-29 16:30 | normal pick now | request now
 OK   The First Time Ever I Saw Your Face (2020 Remaster) — Roberta Flack | last aired 2026-11-29 11:49 | normal pick now | request now
-WAIT The First Time Ever I Saw Your Face — Ewan Maccoll | last aired 2026-12-02 01:25 | normal pick from 2026-12-03 13:25 | request from 2026-12-02 21:25
+WAIT The First Time Ever I Saw Your Face — Ewan Maccoll | last aired 2026-12-02 01:26 | normal pick from 2026-12-03 13:26 | request from 2026-12-02 21:26
