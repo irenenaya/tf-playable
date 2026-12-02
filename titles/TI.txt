@@ -1,4 +1,4 @@
-Track status, song titles filed under TI (built Wed Dec 2, 12:45 AM PST (08:45 UTC)). Times in UTC.
+Track status, song titles filed under TI (built Wed Dec 2, 12:55 AM PST (08:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT The Time Is Now — Moloko | last aired 2026-12-02 07:04 | normal pick from 2026-12-03 19:04 | request from 2026-12-03 03:04
@@ -6,7 +6,7 @@ OK   The Time Warp — Richard O Brien | last aired 2026-11-20 21:35 | normal pi
 OK   Ticket To Ride — Benjamin Francis Leftwich | last aired 2026-11-30 05:32 | normal pick now | request now
 WAIT Timber — Pitbull | last aired 2026-12-02 03:57 | normal pick from 2026-12-03 15:57 | request from 2026-12-02 23:57
 OK   Time (You and I) — Khruangbin | last aired 2026-11-16 15:45 | normal pick now | request now
-WAIT Time After Time — Cyndi Lauper | last aired 2026-12-01 12:46 | normal pick from 2026-12-03 00:46 | request from 2026-12-02 08:46
+WAIT Time After Time — Cyndi Lauper | last aired 2026-12-01 12:46 | normal pick from 2026-12-03 00:46 | request now
 OK   Time Is Tight (Live) — Booker T. & The M.G.'s | last aired 2026-11-28 00:24 | normal pick now | request now
 WAIT Time Out Of Mind — Steely Dan | last aired 2026-12-01 19:02 | normal pick from 2026-12-03 07:02 | request from 2026-12-02 15:02
 WAIT Time to Pretend (Album Version) — MGMT | last aired 2026-12-01 01:43 | normal pick from 2026-12-02 13:43 | request now
