@@ -1,4 +1,4 @@
-Track status, song titles filed under GR (built Tue Dec 1, 4:45 PM PST (00:45 UTC Wed)). Times in UTC.
+Track status, song titles filed under GR (built Tue Dec 1, 4:55 PM PST (00:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Grace — Jeff Buckley | last aired 2026-11-17 17:52 | normal pick now | request now
@@ -7,6 +7,6 @@ OK   Gracias a la Vida (En Vivo NY) — Mercedes Sosa | last aired 2026-11-29 06
 OK   Grandpa (Tell Me 'Bout The Good Old Days) — The Judds | last aired 2026-11-27 03:39 | normal pick now | request now
 OK   greedy — Tate McRae | last aired 2026-11-15 02:33 | normal pick now | request now
 WAIT Green Onions — Booker T. & The M.G.'s | last aired 2026-11-30 02:05 | normal pick from 2026-12-02 02:05 | request from 2026-12-02 02:05
-OK   The Great Gig in the Sky (2023 Remaster) — Pink Floyd | last aired 2026-11-16 19:18 | normal pick now | request now
+WAIT The Great Gig in the Sky (2023 Remaster) — Pink Floyd | last aired 2026-12-02 00:49 | normal pick from 2026-12-03 12:49 | request from 2026-12-02 20:49
 WAIT The Great Pretender (Single Version) — The Platters | last aired 2026-12-01 13:43 | normal pick from 2026-12-03 01:43 | request from 2026-12-02 09:43
 OK   The Greatest — Cat Power | last aired 2026-11-29 12:30 | normal pick now | request now
