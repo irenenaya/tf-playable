@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Tue Dec 1, 9:05 PM PST (05:05 UTC Wed)). Times in UTC.
+Track status, artists filed under BE (built Tue Dec 1, 9:15 PM PST (05:15 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-11-30 05:25 | normal pick from 2026-12-02 05:25 | request from 2026-12-02 05:25
@@ -9,7 +9,7 @@ OK   Beatrice Rana — Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired
 OK   Beats by Luca — 52 CHICKEN NUGGET (McRave) | last aired 2026-11-26 03:28 | normal pick now | request now
 OK   Bebel Gilberto — Samba Da Benção | last aired 2026-11-28 15:02 | normal pick now | request now
 WAIT Beck — Devils Haircut | last aired 2026-11-30 06:16 | normal pick from 2026-12-02 06:16 | request from 2026-12-02 06:16
-WAIT Beck — Loser | last aired 2026-11-30 05:08 | normal pick from 2026-12-02 05:08 | request from 2026-12-02 05:08
+OK   Beck — Loser | last aired 2026-11-30 05:08 | normal pick now | request now
 WAIT Beck — The New Pollution | last aired 2026-12-01 13:11 | normal pick from 2026-12-03 13:11 | request from 2026-12-03 13:11
 OK   Becky Levi and the Nightjars — Wake Me Up | last aired 2026-10-22 06:23 | normal pick now | request now
 WAIT Bee Gees — Night Fever (From "Saturday Night Fever" Soundtrack) | last aired 2026-11-30 06:09 | normal pick from 2026-12-02 06:09 | request from 2026-12-02 06:09
@@ -18,7 +18,7 @@ OK   Belcea Quartet — Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 i
 WAIT Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-11-30 09:26 | normal pick from 2026-12-02 09:26 | request from 2026-12-02 09:26
 OK   Ben Allison — D.A.V.E. | last aired 2026-11-30 06:26 | normal pick now | request now
 WAIT Ben E. King — Stand By Me | last aired 2026-12-01 16:40 | normal pick from 2026-12-03 16:40 | request from 2026-12-03 16:40
-WAIT Ben Harper — Yard Sale | last aired 2026-11-30 05:12 | normal pick from 2026-12-02 05:12 | request from 2026-12-02 05:12
+OK   Ben Harper — Yard Sale | last aired 2026-11-30 05:12 | normal pick now | request now
 WAIT Ben Howard — Only Love | last aired 2026-11-30 05:16 | normal pick from 2026-12-02 05:16 | request from 2026-12-02 05:16
 OK   Ben&Ben — Leaves | last aired 2026-11-30 05:40 | normal pick now | request now
 OK   Ben&Ben — Maybe The Night | last aired 2026-11-30 05:36 | normal pick now | request now
@@ -27,7 +27,7 @@ OK   Benny Goodman — Sing Sing Sing (With A Swing) (live) | last aired 2026-11
 OK   Benny Sings — Rolled Up | last aired 2026-11-30 05:29 | normal pick now | request now
 WAIT Benny Sings — Sailing | last aired 2026-12-01 08:53 | normal pick from 2026-12-03 08:53 | request from 2026-12-03 08:53
 OK   Benson Boone — Beautiful Things | last aired 2026-11-26 03:24 | normal pick now | request now
-OK   Berlin — Take My Breath Away | last aired 2026-11-30 05:53 | normal pick now | request now
+WAIT Berlin — Take My Breath Away | last aired 2026-12-02 05:02 | normal pick from 2026-12-03 17:02 | request from 2026-12-03 01:02
 OK   Berliner Philharmoniker — Boléro, M. 81 | last aired 2026-11-30 06:32 | normal pick now | request now
 OK   Bernard Purdie — Cool Down | last aired 2026-11-30 05:57 | normal pick now | request now
 OK   Bert Kaempfert — A Swingin' Safari | last aired 2026-11-30 06:02 | normal pick now | request now
