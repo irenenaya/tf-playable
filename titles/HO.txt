@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Tue Dec 1, 8:55 PM PST (04:55 UTC Wed)). Times in UTC.
+Track status, song titles filed under HO (built Tue Dec 1, 9:05 PM PST (05:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Holding — Grouper | last aired 2026-11-27 07:28 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Holocene — Bon Iver | last aired 2026-11-29 10:37 | normal pick now | req
 OK   Holy Water (Album Version) — Soundgarden | last aired 2026-11-17 22:45 | normal pick now | request now
 OK   Home At Last — Steely Dan | last aired 2026-11-28 05:43 | normal pick now | request now
 OK   Honesty (Album Version) — Billy Joel | last aired 2026-11-28 06:43 | normal pick now | request now
-WAIT Honey Bones — Dope Lemon | last aired 2026-12-01 08:56 | normal pick from 2026-12-02 20:56 | request from 2026-12-02 04:56
+WAIT Honey Bones — Dope Lemon | last aired 2026-12-01 08:56 | normal pick from 2026-12-02 20:56 | request now
 OK   Hong Kong — Gorillaz | last aired 2026-11-29 03:05 | normal pick now | request now
 OK   Hope Road (A-Z Route) — Anne Clark | last aired 2026-11-24 22:49 | normal pick now | request now
 WAIT Hopopono — GoGo Penguin | last aired 2026-12-01 06:18 | normal pick from 2026-12-03 06:18 | request from 2026-12-03 06:18
