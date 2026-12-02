@@ -1,10 +1,10 @@
-Track status, song titles filed under MA (built Wed Dec 2, 11:55 AM PST (19:55 UTC)). Times in UTC.
+Track status, song titles filed under MA (built Wed Dec 2, 12:05 PM PST (20:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mad World — Gary Jules | last aired 2026-12-01 04:04 | normal pick now | request now
 WAIT Mad World — Tears For Fears | last aired 2026-12-02 11:46 | normal pick from 2026-12-03 23:46 | request from 2026-12-03 07:46
 WAIT Madder — Groove Armada | last aired 2026-12-01 10:00 | normal pick from 2026-12-02 22:00 | request now
-WAIT Madwoman — Laufey | last aired 2026-12-02 17:45 | normal pick from 2026-12-04 05:45 | request from 2026-12-03 13:45
+WAIT Madwoman — Laufey | last aired 2026-12-02 17:45 | normal pick from 2026-12-04 17:45 | request from 2026-12-04 17:45
 OK   Magic Wanda — Daikaiju | last aired 2026-11-22 16:40 | normal pick now | request now
 OK   Main Theme — Filippo Beck Peccoz | last aired 2026-11-14 00:17 | normal pick now | request now
 OK   Mais je t'aime — Grand Corps Malade | last aired 2026-11-28 03:11 | normal pick now | request now
@@ -28,7 +28,7 @@ OK   Matte Kudasai — King Crimson | last aired 2026-11-25 22:45 | normal pick 
 OK   Maureen — Martin Ditcham | last aired 2026-08-18 22:36 | normal pick now | request now
 WAIT May Ninth — Khruangbin | last aired 2026-12-02 18:25 | normal pick from 2026-12-04 06:25 | request from 2026-12-03 14:25
 OK   Maybe I’m Amazed (2011 Remaster) — Paul McCartney | last aired 2026-11-30 15:08 | normal pick now | request now
-WAIT Maybe — The Ink Spots | last aired 2026-12-02 18:09 | normal pick from 2026-12-04 06:09 | request from 2026-12-03 14:09
+WAIT Maybe — The Ink Spots | last aired 2026-12-02 18:10 | normal pick from 2026-12-04 18:10 | request from 2026-12-04 18:10
 WAIT Maybe The Night — Ben&Ben | last aired 2026-12-02 10:35 | normal pick from 2026-12-04 10:35 | request from 2026-12-04 10:35
 OK   Maybe They Will Sing for Us Tomorrow — Hammock | last aired 2026-11-29 07:28 | normal pick now | request now
 OK   Má Vlast, JB 1:112-Vltava Smetana, Bedřich 伏塔瓦河 史麥塔納 — 江晴 | last aired 2026-09-21 02:37 | normal pick now | request now
