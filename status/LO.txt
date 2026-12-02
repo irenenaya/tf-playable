@@ -1,8 +1,8 @@
-Track status, artists filed under LO (built Wed Dec 2, 2:45 AM PST (10:45 UTC)). Times in UTC.
+Track status, artists filed under LO (built Wed Dec 2, 2:55 AM PST (10:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Lofi Fruits Music — Plastic Love | last aired 2026-11-28 21:23 | normal pick now | request now
-OK   Lofi Lia — Tell Your World (From "Hatsune Miku") (Lofi Remix) | last aired 2026-11-15 05:25 | normal pick now | request now
+WAIT Lofi Lia — Tell Your World (From "Hatsune Miku") (Lofi Remix) | last aired 2026-12-02 10:47 | normal pick from 2026-12-03 22:47 | request from 2026-12-03 06:47
 OK   London Symphony Orchestra — Duel of the Fates | last aired 2026-11-28 21:03 | normal pick now | request now
 WAIT LoneGray — Tell Your World | last aired 2026-12-02 07:43 | normal pick from 2026-12-03 19:43 | request from 2026-12-03 03:43
 WAIT Lord Huron — Life Is Strange | last aired 2026-12-01 11:17 | normal pick from 2026-12-03 11:17 | request from 2026-12-03 11:17

@@ -1,9 +1,9 @@
-Track status, song titles filed under CI (built Wed Dec 2, 2:45 AM PST (10:45 UTC)). Times in UTC.
+Track status, song titles filed under CI (built Wed Dec 2, 2:55 AM PST (10:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ciao Ciao — La Rappresentante di Lista | last aired 2026-11-26 11:39 | normal pick now | request now
 OK   Circle (Album Version) — Edie Brickell & New Bohemians | last aired 2026-11-30 12:23 | normal pick now | request now
-WAIT Circle — Swan Dive | last aired 2026-11-30 22:50 | normal pick from 2026-12-02 10:50 | request now
+OK   Circle — Swan Dive | last aired 2026-11-30 22:50 | normal pick now | request now
 OK   Cirrus — Bonobo | last aired 2026-11-30 02:30 | normal pick now | request now
 OK   Cities In Dust (Single Version) — Siouxsie & The Banshees | last aired 2026-11-26 20:53 | normal pick now | request now
 OK   City's Burning — Pebe Sebert | last aired 2026-11-18 17:39 | normal pick now | request now
