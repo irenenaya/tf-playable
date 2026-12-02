@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Wed Dec 2, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, artists filed under JO (built Wed Dec 2, 2:45 AM PST (10:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick from 2026-12-03 07:30 | request from 2026-12-02 15:30
@@ -17,7 +17,7 @@ OK   Joe Hisaishi — Ponyo's Sisters Lend a Hand - A Song for Mothers and the S
 OK   Joe Hisaishi — Summer (from 'Kikujiro') | last aired 2026-11-29 17:58 | normal pick now | request now
 OK   Joe Hisaishi — Symphonic Suite “Princess Mononoke”2021 : V. Mononoke Hime (Live) | last aired 2026-11-18 21:40 | normal pick now | request now
 OK   Joe Hisaishi — The Path of the Wind (from 'My Neighbor Totoro') | last aired 2026-11-15 07:38 | normal pick now | request now
-OK   Joe Hisaishi — アシタカとサン (from 'Princess Mononoke') | last aired 2026-11-21 07:52 | normal pick now | request now
+WAIT Joe Hisaishi — アシタカとサン (from 'Princess Mononoke') | last aired 2026-12-02 10:26 | normal pick from 2026-12-03 22:26 | request from 2026-12-03 06:26
 OK   Joel Pott — Chances | last aired 2026-10-26 11:28 | normal pick now | request now
 WAIT Johann Johannsson — Flight From The City - Jóhannsson: Flight from the City | last aired 2026-11-30 11:35 | normal pick from 2026-12-02 11:35 | request from 2026-12-02 11:35
 OK   John Carpenter — Halloween Theme | last aired 2026-11-21 20:25 | normal pick now | request now
@@ -57,4 +57,4 @@ WAIT Journey — Lights (Album Version) | last aired 2026-12-01 15:48 | normal p
 OK   Joywave — In Clover | last aired 2026-11-30 12:07 | normal pick now | request now
 OK   Joywave — Rumors | last aired 2026-11-30 13:59 | normal pick now | request now
 OK   João Gilberto — Chega de Saudade | last aired 2026-11-30 11:17 | normal pick now | request now
-OK   João Gilberto — Garota de Ipanema (Live) | last aired 2026-11-30 11:53 | normal pick now | request now
+WAIT João Gilberto — Garota de Ipanema (Live) | last aired 2026-12-02 10:38 | normal pick from 2026-12-03 22:38 | request from 2026-12-03 06:38
