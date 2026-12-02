@@ -1,9 +1,9 @@
-Track status, song titles filed under NE (built Wed Dec 2, 12:25 PM PST (20:25 UTC)). Times in UTC.
+Track status, song titles filed under NE (built Wed Dec 2, 12:35 PM PST (20:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Near Dark — Burial | last aired 2026-11-21 21:40 | normal pick now | request now
 WAIT Near Light — Ólafur Arnalds | last aired 2026-12-01 03:17 | normal pick from 2026-12-03 03:17 | request from 2026-12-03 03:17
-OK   Neues Land — Hans Tanz | last aired 2026-11-27 01:07 | normal pick now | request now
+WAIT Neues Land — Hans Tanz | last aired 2026-12-02 20:27 | normal pick from 2026-12-04 08:27 | request from 2026-12-03 16:27
 WAIT Never Gonna Give You Up — Rick Astley | last aired 2026-12-01 20:51 | normal pick from 2026-12-03 08:51 | request now
 OK   NEVER — Neuro-sama | last aired 2026-11-21 15:30 | normal pick now | request now
 WAIT Never Tear Us Apart — INXS | last aired 2026-12-01 22:08 | normal pick from 2026-12-03 10:08 | request now
