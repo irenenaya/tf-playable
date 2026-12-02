@@ -1,7 +1,7 @@
-Track status, song titles filed under SH (built Tue Dec 1, 4:55 PM PST (00:55 UTC Wed)). Times in UTC.
+Track status, song titles filed under SH (built Tue Dec 1, 5:05 PM PST (01:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Shampoo — Greg Shilling | last aired 2026-11-28 06:18 | normal pick now | request now
+WAIT Shampoo — Greg Shilling | last aired 2026-12-02 00:53 | normal pick from 2026-12-03 12:53 | request from 2026-12-02 20:53
 OK   Shape Of My Heart (My Songs Version) — Sting | last aired 2026-11-27 01:37 | normal pick now | request now
 WAIT Shape — Sophie Hunger | last aired 2026-12-01 11:41 | normal pick from 2026-12-02 23:41 | request from 2026-12-02 07:41
 OK   Sharkey's Day (Album Version) — Laurie Anderson | last aired 2026-11-12 11:48 | normal pick now | request now

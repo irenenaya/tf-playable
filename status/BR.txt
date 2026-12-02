@@ -1,4 +1,4 @@
-Track status, artists filed under BR (built Tue Dec 1, 4:55 PM PST (00:55 UTC Wed)). Times in UTC.
+Track status, artists filed under BR (built Tue Dec 1, 5:05 PM PST (01:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Brainstory — Mnemophobia | last aired 2026-12-01 18:27 | normal pick from 2026-12-03 06:27 | request from 2026-12-02 14:27
@@ -20,7 +20,7 @@ WAIT Bruce Springsteen — Born to Run | last aired 2026-11-30 16:59 | normal pi
 WAIT Bruce Springsteen — No Surrender | last aired 2026-11-30 13:40 | normal pick from 2026-12-02 01:40 | request now
 WAIT Bruce Springsteen — Streets of Philadelphia (Single Edit) | last aired 2026-12-01 16:22 | normal pick from 2026-12-03 04:22 | request from 2026-12-02 12:22
 OK   Bruce Springsteen — The River | last aired 2026-11-16 17:17 | normal pick now | request now
-WAIT Bruce Springsteen — Thunder Road | last aired 2026-11-30 13:05 | normal pick from 2026-12-02 01:05 | request now
+OK   Bruce Springsteen — Thunder Road | last aired 2026-11-30 13:05 | normal pick now | request now
 OK   Bruno Battisti D'Amario — Omaggio a giuliani | last aired 2026-11-26 07:00 | normal pick now | request now
 OK   Bruno Mars — Gorilla | last aired 2026-11-20 18:04 | normal pick now | request now
 WAIT Bruno Mars — I Just Might | last aired 2026-11-30 13:34 | normal pick from 2026-12-02 01:34 | request now
