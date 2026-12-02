@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Tue Dec 1, 6:45 PM PST (02:45 UTC Wed)). Times in UTC.
+Track status, song titles filed under HO (built Tue Dec 1, 6:55 PM PST (02:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Holding — Grouper | last aired 2026-11-27 07:28 | normal pick now | request now
@@ -15,7 +15,7 @@ OK   Hope Road (A-Z Route) — Anne Clark | last aired 2026-11-24 22:49 | normal
 WAIT Hopopono — GoGo Penguin | last aired 2026-12-01 06:18 | normal pick from 2026-12-03 06:18 | request from 2026-12-03 06:18
 WAIT Hoppípolla — Sigur Rós | last aired 2026-11-30 08:06 | normal pick from 2026-12-02 08:06 | request from 2026-12-02 08:06
 WAIT HOT TO GO! — Chappell Roan | last aired 2026-12-01 15:56 | normal pick from 2026-12-03 03:56 | request from 2026-12-02 11:56
-OK   Hotel California (2013 Remaster) — Eagles | last aired 2026-11-29 08:59 | normal pick now | request now
+WAIT Hotel California (2013 Remaster) — Eagles | last aired 2026-12-02 02:45 | normal pick from 2026-12-03 14:45 | request from 2026-12-02 22:45
 OK   Houdini — Dua Lipa | last aired 2026-11-29 01:14 | normal pick now | request now
 OK   House of the Rising Sun — Erik Grönwall | last aired 2026-11-24 11:53 | normal pick now | request now
 OK   House Where Nobody Lives — Tom Waits | last aired 2026-11-30 01:34 | normal pick now | request now
