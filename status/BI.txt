@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Thu Dec 3, 3:35 PM PST (23:35 UTC)). Times in UTC.
+Track status, artists filed under BI (built Thu Dec 3, 3:45 PM PST (23:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Bicep — Apricots | last aired 2026-12-02 07:09 | normal pick from 2026-12-04 07:09 | request from 2026-12-04 07:09
@@ -14,7 +14,7 @@ OK   Bill Monroe & His Blue Grass Boys — Blue Moon Of Kentucky | last aired 20
 OK   Bill Withers — Ain't No Sunshine (Album Version) | last aired 2026-11-30 03:43 | normal pick now | request now
 WAIT Bill Withers — Lovely Day | last aired 2026-12-02 16:02 | normal pick from 2026-12-04 16:02 | request from 2026-12-04 16:02
 WAIT Billie Eilish — BIRDS OF A FEATHER | last aired 2026-12-02 21:46 | normal pick from 2026-12-04 21:46 | request from 2026-12-04 21:46
-WAIT Billie Eilish — Lo Vas A Olvidar | last aired 2026-12-02 11:39 | normal pick from 2026-12-03 23:39 | request now
+OK   Billie Eilish — Lo Vas A Olvidar | last aired 2026-12-02 11:39 | normal pick now | request now
 OK   Billie Eilish — What Was I Made For? [From The Motion Picture "Barbie"] | last aired 2026-11-20 22:36 | normal pick now | request now
 OK   Billie Eilish — when the party's over | last aired 2026-12-01 16:07 | normal pick now | request now
 OK   Billy Crystal — If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired 2026-10-26 05:08 | normal pick now | request now

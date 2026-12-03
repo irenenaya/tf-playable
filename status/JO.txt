@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Thu Dec 3, 3:35 PM PST (23:35 UTC)). Times in UTC.
+Track status, artists filed under JO (built Thu Dec 3, 3:45 PM PST (23:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -24,7 +24,7 @@ OK   John Carpenter — Halloween Theme | last aired 2026-11-21 20:25 | normal p
 OK   John Coltrane — Lush Life | last aired 2026-11-29 14:08 | normal pick now | request now
 OK   John Coltrane — My Favorite Things | last aired 2026-11-30 03:05 | normal pick now | request now
 WAIT John Denver — Take Me Home, Country Roads | last aired 2026-12-03 04:50 | normal pick from 2026-12-05 04:50 | request from 2026-12-05 04:50
-WAIT John Lee Hooker — Boom Boom | last aired 2026-12-03 03:44 | normal pick from 2026-12-04 15:44 | request from 2026-12-03 23:44
+WAIT John Lee Hooker — Boom Boom | last aired 2026-12-03 03:44 | normal pick from 2026-12-04 15:44 | request now
 OK   John Lee Hooker — I Cover the Waterfront | last aired 2026-11-30 12:00 | normal pick now | request now
 OK   John Lennon — Give Peace A Chance (Remastered 2010) | last aired 2026-11-24 15:18 | normal pick now | request now
 OK   John Lennon — Imagine (Remastered 2010) | last aired 2026-11-23 20:50 | normal pick now | request now

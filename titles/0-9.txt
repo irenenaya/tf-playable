@@ -1,14 +1,14 @@
-Track status, song titles filed under 0-9 (built Thu Dec 3, 3:35 PM PST (23:35 UTC)). Times in UTC.
+Track status, song titles filed under 0-9 (built Thu Dec 3, 3:45 PM PST (23:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   00:00 — Siddhartha | last aired 2026-12-02 01:02 | normal pick now | request now
 WAIT 1972 — Josh Rouse | last aired 2026-12-03 04:30 | normal pick from 2026-12-04 16:30 | request from 2026-12-04 00:30
 OK   1979 — The Smashing Pumpkins | last aired 2026-12-02 05:52 | normal pick now | request now
-OK   1985 — Bowling For Soup | last aired 2026-12-02 06:15 | normal pick now | request now
+WAIT 1985 — Bowling For Soup | last aired 2026-12-03 23:41 | normal pick from 2026-12-05 11:41 | request from 2026-12-04 19:41
 OK   2 Wicky — Hooverphonic | last aired 2026-11-28 23:03 | normal pick now | request now
 OK   21st Century (Digital Boy) — Bad Religion | last aired 2026-11-19 12:15 | normal pick now | request now
 OK   21st Century Schizoid Man (Including 'Mirrors') — King Crimson | last aired 2026-11-18 00:17 | normal pick now | request now
-OK   23 — Lawrence | last aired 2026-12-01 05:58 | normal pick now | request now
+WAIT 23 — Lawrence | last aired 2026-12-03 23:35 | normal pick from 2026-12-05 11:35 | request from 2026-12-04 19:35
 WAIT 3 Klavierstücke, Op. 11 - No. 1, Massig — Glenn Gould | last aired 2026-12-03 07:29 | normal pick from 2026-12-05 07:29 | request from 2026-12-05 07:29
 OK   3 Klavierstücke, Op. 11 - No. 2, Mässige Achtel (Instrumental) — Glenn Gould | last aired 2026-11-29 17:31 | normal pick now | request now
 OK   3 Klavierstücke, Op. 11 - No. 3, Bewegte Achtel (Instrumental) — Glenn Gould | last aired 2026-12-02 09:59 | normal pick now | request now
