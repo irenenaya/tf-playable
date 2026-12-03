@@ -1,4 +1,4 @@
-Track status, song titles filed under AT (built Wed Dec 2, 5:15 PM PST (01:15 UTC Thu)). Times in UTC.
+Track status, song titles filed under AT (built Wed Dec 2, 5:25 PM PST (01:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Taste of Honey — Herb Alpert's Tijuana Brass | last aired 2026-11-28 11:37 | normal pick now | request now
@@ -17,6 +17,6 @@ OK   At Last — Kenny G | last aired 2026-08-27 15:01 | normal pick now | reque
 WAIT At Last — Lou Rawls | last aired 2026-12-01 22:22 | normal pick from 2026-12-03 22:22 | request from 2026-12-03 22:22
 WAIT At Last — Natalie Cole | last aired 2026-12-02 18:46 | normal pick from 2026-12-04 18:46 | request from 2026-12-04 18:46
 OK   At Last — THE FATBACK BAND | last aired 2026-10-21 00:45 | normal pick now | request now
-WAIT At Last — The Temprees | last aired 2026-12-01 13:23 | normal pick from 2026-12-03 01:23 | request now
+OK   At Last — The Temprees | last aired 2026-12-01 13:23 | normal pick now | request now
 OK   At Last — Various Interprets | last aired 2026-09-27 15:48 | normal pick now | request now
 OK   At the River — Groove Armada | last aired 2026-11-30 22:59 | normal pick now | request now
