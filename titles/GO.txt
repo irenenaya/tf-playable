@@ -1,4 +1,4 @@
-Track status, song titles filed under GO (built Wed Dec 2, 5:45 PM PST (01:45 UTC Thu)). Times in UTC.
+Track status, song titles filed under GO (built Wed Dec 2, 5:55 PM PST (01:55 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go Home — Stevie Wonder | last aired 2026-11-15 01:55 | normal pick now | request now
@@ -27,4 +27,4 @@ OK   Gorecki — Lamb | last aired 2026-11-26 11:19 | normal pick now | request 
 OK   Gorilla — Bruno Mars | last aired 2026-11-20 18:04 | normal pick now | request now
 WAIT Gosh — Jamie xx | last aired 2026-12-02 08:32 | normal pick from 2026-12-04 08:32 | request from 2026-12-04 08:32
 OK   Gotta Go Home — Boney M. | last aired 2026-11-28 00:36 | normal pick now | request now
-WAIT Gotta Have You — The Weepies | last aired 2026-12-01 13:46 | normal pick from 2026-12-03 01:46 | request now
+OK   Gotta Have You — The Weepies | last aired 2026-12-01 13:46 | normal pick now | request now
