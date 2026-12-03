@@ -1,9 +1,9 @@
-Track status, artists filed under CO (built Thu Dec 3, 8:45 AM PST (16:45 UTC)). Times in UTC.
+Track status, artists filed under CO (built Thu Dec 3, 8:55 AM PST (16:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cocteau Twins — Cherry-coloured Funk | last aired 2026-11-23 23:11 | normal pick now | request now
 OK   Cocteau Twins — Ivo | last aired 2026-11-18 12:14 | normal pick now | request now
-OK   Cocteau Twins — Whales Tails | last aired 2026-11-24 09:44 | normal pick now | request now
+WAIT Cocteau Twins — Whales Tails | last aired 2026-12-03 16:50 | normal pick from 2026-12-05 04:50 | request from 2026-12-04 12:50
 OK   Cognitron — Low Frequency Thunderstorm Shield | last aired 2026-11-24 16:37 | normal pick now | request now
 OK   Colbie Caillat — Try | last aired 2026-11-29 00:26 | normal pick now | request now
 WAIT Coldplay — Talk | last aired 2026-12-03 13:27 | normal pick from 2026-12-05 01:27 | request from 2026-12-04 09:27
