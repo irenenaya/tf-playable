@@ -1,7 +1,7 @@
-Track status, artists filed under BO (built Wed Dec 2, 3:55 PM PST (23:55 UTC)). Times in UTC.
+Track status, artists filed under BO (built Wed Dec 2, 4:05 PM PST (00:05 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Boards of Canada — Blood In The Labyrinth | last aired 2026-12-01 06:50 | normal pick from 2026-12-03 06:50 | request from 2026-12-03 06:50
+OK   Boards of Canada — Blood In The Labyrinth | last aired 2026-12-01 06:50 | normal pick now | request now
 OK   Boards of Canada — Dayvan Cowboy | last aired 2026-11-30 10:28 | normal pick now | request now
 OK   Boards of Canada — Olson | last aired 2026-11-29 10:31 | normal pick now | request now
 OK   Boards of Canada — Roygbiv | last aired 2026-11-30 02:08 | normal pick now | request now
@@ -12,7 +12,7 @@ WAIT Bobby Caldwell — Coming Down from Love | last aired 2026-12-02 11:26 | no
 OK   Bobby Caldwell — What You Won't Do for Love | last aired 2026-11-30 02:42 | normal pick now | request now
 WAIT Bobby Darin — Beyond the Sea | last aired 2026-12-02 22:03 | normal pick from 2026-12-04 22:03 | request from 2026-12-04 22:03
 OK   Bobby Hutcherson — Stardust | last aired 2026-11-29 03:22 | normal pick now | request now
-OK   Bobby McFerrin — Common Threads | last aired 2026-11-29 04:13 | normal pick now | request now
+WAIT Bobby McFerrin — Common Threads | last aired 2026-12-02 23:54 | normal pick from 2026-12-04 23:54 | request from 2026-12-04 23:54
 OK   Bobby McFerrin — Don't Worry Be Happy | last aired 2026-11-30 02:21 | normal pick now | request now
 WAIT Bobby Vinton — Blue Velvet | last aired 2026-12-02 06:33 | normal pick from 2026-12-04 06:33 | request from 2026-12-04 06:33
 OK   Bon Iver — Holocene | last aired 2026-11-29 10:37 | normal pick now | request now
