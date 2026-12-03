@@ -1,14 +1,14 @@
-Track status, song titles filed under HA (built Thu Dec 3, 7:45 AM PST (15:45 UTC)). Times in UTC.
+Track status, song titles filed under HA (built Thu Dec 3, 7:55 AM PST (15:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Halah — Mazzy Star | last aired 2026-12-02 05:49 | normal pick from 2026-12-04 05:49 | request from 2026-12-04 05:49
 OK   Half Acre (Remastered 2025) — Hem | last aired 2026-12-01 11:50 | normal pick now | request now
 OK   Hall of Fame — The Script feat. will.i.am | last aired 2026-11-19 14:25 | normal pick now | request now
 OK   Hallelujah — Jeff Buckley | last aired 2026-11-17 17:57 | normal pick now | request now
-OK   Hallelujah — Leonard Cohen | last aired 2026-11-19 14:49 | normal pick now | request now
+WAIT Hallelujah — Leonard Cohen | last aired 2026-12-03 15:51 | normal pick from 2026-12-05 03:51 | request from 2026-12-04 11:51
 OK   Halloween Theme — John Carpenter | last aired 2026-11-21 20:25 | normal pick now | request now
 OK   Halo Theme Mjolnir Mix — Halo | last aired 2026-11-19 16:01 | normal pick now | request now
-WAIT Hang on Sloopy — The McCoys | last aired 2026-12-02 03:53 | normal pick from 2026-12-03 15:53 | request now
+OK   Hang on Sloopy — The McCoys | last aired 2026-12-02 03:53 | normal pick now | request now
 OK   Happy Birthday — Stevie Wonder | last aired 2026-11-02 00:43 | normal pick now | request now
 OK   Hard Rock Hallelujah — Lordi | last aired 2026-12-01 15:00 | normal pick now | request now
 OK   Hard Times — The Jetzons | last aired 2026-11-23 14:17 | normal pick now | request now
