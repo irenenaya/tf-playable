@@ -1,4 +1,4 @@
-Track status, song titles filed under BI (built Wed Dec 2, 4:05 PM PST (00:05 UTC Thu)). Times in UTC.
+Track status, song titles filed under BI (built Wed Dec 2, 4:15 PM PST (00:15 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Bibo no Aozora — Ryuichi Sakamoto | last aired 2026-11-29 07:43 | normal pick now | request now
@@ -12,5 +12,5 @@ WAIT Bird on the Wire — Leonard Cohen | last aired 2026-12-01 03:39 | normal p
 WAIT BIRDS OF A FEATHER — Billie Eilish | last aired 2026-12-02 21:46 | normal pick from 2026-12-04 21:46 | request from 2026-12-04 21:46
 WAIT Birth4000 — Floating Points | last aired 2026-12-02 04:26 | normal pick from 2026-12-04 04:26 | request from 2026-12-04 04:26
 OK   Bitter Sweet (Remastered 1999) — Roxy Music | last aired 2026-11-20 05:59 | normal pick now | request now
-WAIT Bizarre Love Triangle — Dorian Electra | last aired 2026-12-02 04:11 | normal pick from 2026-12-03 16:11 | request from 2026-12-03 00:11
+WAIT Bizarre Love Triangle — Dorian Electra | last aired 2026-12-02 04:11 | normal pick from 2026-12-03 16:11 | request now
 WAIT The Big Ship (2004 Remaster) — Brian Eno | last aired 2026-12-02 10:05 | normal pick from 2026-12-04 10:05 | request from 2026-12-04 10:05
