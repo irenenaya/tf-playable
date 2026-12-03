@@ -1,4 +1,4 @@
-Track status, artists filed under JE (built Wed Dec 2, 4:25 PM PST (00:25 UTC Thu)). Times in UTC.
+Track status, artists filed under JE (built Wed Dec 2, 4:35 PM PST (00:35 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Jean-Luc Ponty — Computer Incantations for World Peace | last aired 2026-11-22 07:43 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Jeff Buckley — Calling You (Live) | last aired 2026-11-17 18:16 | normal 
 OK   Jeff Buckley — Dream Brother | last aired 2026-11-17 18:22 | normal pick now | request now
 OK   Jeff Buckley — Grace | last aired 2026-11-17 17:52 | normal pick now | request now
 OK   Jeff Buckley — Hallelujah | last aired 2026-11-17 17:57 | normal pick now | request now
-OK   Jeff Buckley — Last Goodbye | last aired 2026-11-16 20:28 | normal pick now | request now
+WAIT Jeff Buckley — Last Goodbye | last aired 2026-12-03 00:30 | normal pick from 2026-12-04 12:30 | request from 2026-12-03 20:30
 OK   Jeff Buckley — Lilac Wine | last aired 2026-11-17 18:12 | normal pick now | request now
 OK   Jeff Buckley — Lover, You Should've Come Over | last aired 2026-11-17 18:04 | normal pick now | request now
 OK   Jeff Buckley — So Real | last aired 2026-11-16 15:40 | normal pick now | request now
