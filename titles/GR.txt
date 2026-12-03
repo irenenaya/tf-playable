@@ -1,8 +1,8 @@
-Track status, song titles filed under GR (built Thu Dec 3, 11:25 AM PST (19:25 UTC)). Times in UTC.
+Track status, song titles filed under GR (built Thu Dec 3, 11:35 AM PST (19:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Grace — Jeff Buckley | last aired 2026-11-17 17:52 | normal pick now | request now
-OK   Grace Kelly — MIKA | last aired 2026-12-01 21:06 | normal pick now | request now
+WAIT Grace Kelly — MIKA | last aired 2026-12-03 19:22 | normal pick from 2026-12-05 07:22 | request from 2026-12-04 15:22
 WAIT Gracias a la Vida (En Vivo NY) — Mercedes Sosa | last aired 2026-12-03 01:42 | normal pick from 2026-12-05 01:42 | request from 2026-12-05 01:42
 OK   Grandpa (Tell Me 'Bout The Good Old Days) — The Judds | last aired 2026-11-27 03:39 | normal pick now | request now
 OK   greedy — Tate McRae | last aired 2026-11-15 02:33 | normal pick now | request now
