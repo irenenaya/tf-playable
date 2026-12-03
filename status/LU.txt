@@ -1,4 +1,4 @@
-Track status, artists filed under LU (built Thu Dec 3, 6:15 AM PST (14:15 UTC)). Times in UTC.
+Track status, artists filed under LU (built Thu Dec 3, 6:25 AM PST (14:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Lubomyr Melnyk — The Six Day Moment | last aired 2026-11-28 07:06 | normal pick now | request now
@@ -10,5 +10,5 @@ OK   Ludovico Einaudi — Nuvole Bianche | last aired 2026-11-26 07:47 | normal 
 OK   Ludovico Einaudi — Primavera | last aired 2026-11-28 06:59 | normal pick now | request now
 WAIT Luis Alberto Spinetta — Muchacha Ojos De Papel (Live) | last aired 2026-12-02 10:31 | normal pick from 2026-12-03 22:31 | request now
 OK   Luis Fonsi — Despacito | last aired 2026-11-21 16:50 | normal pick now | request now
-WAIT Luis Miguel — La Mentira | last aired 2026-12-02 18:21 | normal pick from 2026-12-04 06:21 | request from 2026-12-03 14:21
+WAIT Luis Miguel — La Mentira | last aired 2026-12-02 18:21 | normal pick from 2026-12-04 06:21 | request now
 OK   Luther Vandross — A House Is Not A Home | last aired 2026-11-27 02:45 | normal pick now | request now
