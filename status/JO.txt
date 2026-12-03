@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Wed Dec 2, 9:25 PM PST (05:25 UTC Thu)). Times in UTC.
+Track status, artists filed under JO (built Wed Dec 2, 9:35 PM PST (05:35 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick from 2026-12-03 07:30 | request now
@@ -6,7 +6,7 @@ OK   Jockstrap — Concrete Over Water | last aired 2026-11-28 09:48 | normal pi
 OK   Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-11-28 09:16 | normal pick now | request now
 OK   Joe Cocker — With A Little Help From My Friends | last aired 2026-11-30 11:44 | normal pick now | request now
 OK   Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired 2026-11-30 10:59 | normal pick now | request now
-OK   Joe Hisaishi — a Wish to the Moon | last aired 2026-11-29 17:06 | normal pick now | request now
+WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-12-03 05:23 | normal pick from 2026-12-04 17:23 | request from 2026-12-04 01:23
 OK   Joe Hisaishi — Asian Dream Song | last aired 2026-12-01 06:55 | normal pick now | request now
 OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-11-15 07:47 | normal pick now | request now
 OK   Joe Hisaishi — Departures (from 'Departures') | last aired 2026-11-30 11:09 | normal pick now | request now
