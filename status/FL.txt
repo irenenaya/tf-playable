@@ -1,9 +1,9 @@
-Track status, artists filed under FL (built Wed Dec 2, 9:05 PM PST (05:05 UTC Thu)). Times in UTC.
+Track status, artists filed under FL (built Wed Dec 2, 9:15 PM PST (05:15 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Fleet Foxes — Helplessness Blues | last aired 2026-12-02 17:24 | normal pick from 2026-12-04 17:24 | request from 2026-12-04 17:24
 OK   Fleet Foxes — Mykonos | last aired 2026-11-30 20:30 | normal pick now | request now
-OK   Fleet Foxes — White Winter Hymnal | last aired 2026-11-29 14:57 | normal pick now | request now
+WAIT Fleet Foxes — White Winter Hymnal | last aired 2026-12-03 05:04 | normal pick from 2026-12-05 05:04 | request from 2026-12-05 05:04
 OK   Fleetwood Mac — Albatross | last aired 2026-11-29 21:32 | normal pick now | request now
 WAIT Fleetwood Mac — Dreams (2001 Remaster) | last aired 2026-12-01 18:42 | normal pick from 2026-12-03 18:42 | request from 2026-12-03 18:42
 WAIT Fleetwood Mac — Dreams (2004 Remaster) | last aired 2026-12-03 01:18 | normal pick from 2026-12-05 01:18 | request from 2026-12-05 01:18
