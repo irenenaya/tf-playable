@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Wed Dec 2, 4:35 PM PST (00:35 UTC Thu)). Times in UTC.
+Track status, artists filed under LE (built Wed Dec 2, 4:55 PM PST (00:55 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-11-27 22:17 | normal pick now | request now
@@ -25,4 +25,4 @@ OK   Leonard Cohen — Suzanne | last aired 2026-11-22 03:56 | normal pick now |
 OK   Leonard Cohen — Treaty | last aired 2026-11-19 05:49 | normal pick now | request now
 WAIT Lester Flatt, Earl Scruggs — Foggy Mountain Breakdown | last aired 2026-12-02 20:24 | normal pick from 2026-12-04 08:24 | request from 2026-12-03 16:24
 WAIT Levante — SEI TU | last aired 2026-12-01 17:09 | normal pick from 2026-12-03 05:09 | request now
-WAIT The Leeward Fits — Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired 2026-12-02 04:45 | normal pick from 2026-12-03 16:45 | request from 2026-12-03 00:45
+WAIT The Leeward Fits — Over the Rainbow (Israel Kamakawiwoʻole Cover) | last aired 2026-12-02 04:45 | normal pick from 2026-12-03 16:45 | request now

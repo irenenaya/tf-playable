@@ -1,4 +1,4 @@
-Track status, artists filed under ST (built Wed Dec 2, 4:35 PM PST (00:35 UTC Thu)). Times in UTC.
+Track status, artists filed under ST (built Wed Dec 2, 4:55 PM PST (00:55 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-11-30 03:56 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Steely Dan — Almost Gothic (Album Version) | last aired 2026-12-01 02:55 
 OK   Steely Dan — Babylon Sisters | last aired 2026-11-27 02:04 | normal pick now | request now
 OK   Steely Dan — Home At Last | last aired 2026-11-28 05:43 | normal pick now | request now
 OK   Steely Dan — Jack of Speed (Album Version) | last aired 2026-11-22 18:16 | normal pick now | request now
-WAIT Steely Dan — Kid Charlemagne | last aired 2026-12-02 04:49 | normal pick from 2026-12-03 16:49 | request from 2026-12-03 00:49
+WAIT Steely Dan — Kid Charlemagne | last aired 2026-12-02 04:49 | normal pick from 2026-12-03 16:49 | request now
 OK   Steely Dan — Peg | last aired 2026-11-29 22:07 | normal pick now | request now
 WAIT Steely Dan — Time Out Of Mind | last aired 2026-12-01 19:02 | normal pick from 2026-12-03 07:02 | request now
 OK   Steve Miller Band — The Joker | last aired 2026-11-28 06:21 | normal pick now | request now
@@ -28,8 +28,8 @@ WAIT Stevie Wonder — I Wish | last aired 2026-12-01 13:26 | normal pick from 2
 OK   Stevie Wonder — Isn't She Lovely | last aired 2026-11-28 05:37 | normal pick now | request now
 OK   Stevie Wonder — Living For The City (Album Version) | last aired 2026-11-22 13:46 | normal pick now | request now
 OK   Stevie Wonder — Master Blaster (Jammin') | last aired 2026-11-29 18:46 | normal pick now | request now
-OK   Stevie Wonder — Sir Duke | last aired 2026-11-28 15:07 | normal pick now | request now
-WAIT Stevie Wonder — Summer Soft | last aired 2026-12-01 12:54 | normal pick from 2026-12-03 00:54 | request now
+WAIT Stevie Wonder — Sir Duke | last aired 2026-12-03 00:39 | normal pick from 2026-12-04 12:39 | request from 2026-12-03 20:39
+OK   Stevie Wonder — Summer Soft | last aired 2026-12-01 12:54 | normal pick now | request now
 OK   Stevie Wonder — Superstition (Album Version) | last aired 2026-11-25 13:58 | normal pick now | request now
 OK   Stevie Wonder — You Haven't Done Nothin' | last aired 2026-11-30 20:45 | normal pick now | request now
 OK   Still Woozy — Get Down | last aired 2026-11-28 05:34 | normal pick now | request now
