@@ -1,4 +1,4 @@
-Track status, song titles filed under MO (built Thu Dec 3, 8:25 AM PST (16:25 UTC)). Times in UTC.
+Track status, song titles filed under MO (built Thu Dec 3, 8:35 AM PST (16:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Molitva — Marija Šerifović | last aired 2026-12-01 15:12 | normal pick now | request now
@@ -18,7 +18,7 @@ WAIT Moonlight in Vermont — Betty Carter | last aired 2026-12-03 05:44 | norma
 OK   Moonlight Shadow — Mike Oldfield | last aired 2026-11-29 11:17 | normal pick now | request now
 OK   Mope (Album Version) — Bloodhound Gang | last aired 2026-12-01 00:21 | normal pick now | request now
 OK   MORAK — Manal | last aired 2026-11-26 18:04 | normal pick now | request now
-WAIT More Love — Kim Carnes | last aired 2026-12-01 16:29 | normal pick from 2026-12-03 16:29 | request from 2026-12-03 16:29
+OK   More Love — Kim Carnes | last aired 2026-12-01 16:29 | normal pick now | request now
 WAIT More Than A Friend — TilaR | last aired 2026-12-03 06:16 | normal pick from 2026-12-04 18:16 | request from 2026-12-04 02:16
 OK   More Than Words — Extreme | last aired 2026-11-21 14:03 | normal pick now | request now
 OK   Morphine (Album Version) — Michael Jackson | last aired 2026-11-19 10:52 | normal pick now | request now
