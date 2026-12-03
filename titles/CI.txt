@@ -1,7 +1,7 @@
-Track status, song titles filed under CI (built Thu Dec 3, 2:45 PM PST (22:45 UTC)). Times in UTC.
+Track status, song titles filed under CI (built Thu Dec 3, 2:55 PM PST (22:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Ciao Ciao — La Rappresentante di Lista | last aired 2026-11-26 11:39 | normal pick now | request now
+WAIT Ciao Ciao — La Rappresentante di Lista | last aired 2026-12-03 22:44 | normal pick from 2026-12-05 10:44 | request from 2026-12-04 18:44
 WAIT Circle (Album Version) — Edie Brickell & New Bohemians | last aired 2026-12-02 13:55 | normal pick from 2026-12-04 01:55 | request now
 OK   Circle — Swan Dive | last aired 2026-11-30 22:50 | normal pick now | request now
 OK   Cirrus — Bonobo | last aired 2026-11-30 02:30 | normal pick now | request now
