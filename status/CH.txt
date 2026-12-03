@@ -1,4 +1,4 @@
-Track status, artists filed under CH (built Thu Dec 3, 10:55 AM PST (18:55 UTC)). Times in UTC.
+Track status, artists filed under CH (built Thu Dec 3, 11:05 AM PST (19:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Chaka Khan — What Cha' Gonna Do for Me | last aired 2026-12-03 05:40 | normal pick from 2026-12-05 05:40 | request from 2026-12-05 05:40
@@ -38,5 +38,5 @@ OK   Christopher Cross — Sailing | last aired 2026-11-28 16:58 | normal pick n
 WAIT Chuck Berry — Johnny B. Goode | last aired 2026-12-02 13:33 | normal pick from 2026-12-04 01:33 | request now
 OK   Chuck Mangione — Feels So Good | last aired 2026-11-28 15:23 | normal pick now | request now
 WAIT CHVRCHES — Clearest Blue | last aired 2026-12-02 13:48 | normal pick from 2026-12-04 01:48 | request now
-WAIT The Chills — Pink Frost | last aired 2026-12-02 07:00 | normal pick from 2026-12-03 19:00 | request now
+OK   The Chills — Pink Frost | last aired 2026-12-02 07:00 | normal pick now | request now
 OK   The Chordettes — Mr. Sandman | last aired 2026-11-28 17:02 | normal pick now | request now
