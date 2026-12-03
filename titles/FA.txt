@@ -1,8 +1,8 @@
-Track status, song titles filed under FA (built Thu Dec 3, 5:15 AM PST (13:15 UTC)). Times in UTC.
+Track status, song titles filed under FA (built Thu Dec 3, 5:45 AM PST (13:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Face to Face — Daft Punk | last aired 2026-12-01 01:57 | normal pick now | request now
-OK   Facing East — Thievery Corporation | last aired 2026-12-01 08:31 | normal pick now | request now
+WAIT Facing East — Thievery Corporation | last aired 2026-12-03 13:41 | normal pick from 2026-12-05 13:41 | request from 2026-12-05 13:41
 WAIT Fade Into You — Mazzy Star | last aired 2026-12-02 08:51 | normal pick from 2026-12-04 08:51 | request from 2026-12-04 08:51
 OK   Fade To Grey — Visage | last aired 2026-12-01 23:37 | normal pick now | request now
 WAIT Fado Vadio (Má Fama) — Ana Sofia Varela | last aired 2026-12-02 15:33 | normal pick from 2026-12-04 15:33 | request from 2026-12-04 15:33
