@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Wed Dec 2, 11:15 PM PST (07:15 UTC Thu)). Times in UTC.
+Track status, artists filed under JO (built Wed Dec 2, 11:25 PM PST (07:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick from 2026-12-03 07:30 | request now
@@ -50,7 +50,7 @@ WAIT Joni Mitchell — At Last (LP Version) | last aired 2026-12-02 23:28 | norm
 WAIT Joni Mitchell — River | last aired 2026-12-02 08:09 | normal pick from 2026-12-04 08:09 | request from 2026-12-04 08:09
 WAIT Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-02 11:53 | normal pick from 2026-12-03 23:53 | request from 2026-12-03 07:53
 WAIT Josh Rouse — 1972 | last aired 2026-12-03 04:30 | normal pick from 2026-12-04 16:30 | request from 2026-12-04 00:30
-WAIT Josh Rouse — Street Lights | last aired 2026-12-01 19:17 | normal pick from 2026-12-03 07:17 | request now
+OK   Josh Rouse — Street Lights | last aired 2026-12-01 19:17 | normal pick now | request now
 WAIT José González — Heartbeats | last aired 2026-12-01 23:22 | normal pick from 2026-12-03 23:22 | request from 2026-12-03 23:22
 OK   Journey — Don't Stop Believin' (Album Version) | last aired 2026-11-28 09:24 | normal pick now | request now
 WAIT Journey — Lights (Album Version) | last aired 2026-12-01 15:48 | normal pick from 2026-12-03 15:48 | request from 2026-12-03 15:48
