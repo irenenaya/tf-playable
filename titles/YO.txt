@@ -1,4 +1,4 @@
-Track status, song titles filed under YO (built Wed Dec 2, 8:05 PM PST (04:05 UTC Thu)). Times in UTC.
+Track status, song titles filed under YO (built Wed Dec 2, 8:15 PM PST (04:15 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT You and I — Papooz | last aired 2026-12-02 18:03 | normal pick from 2026-12-04 18:03 | request from 2026-12-04 18:03
@@ -18,7 +18,7 @@ OK   You Know Me Better Than I Know Myself — Cult With No Name | last aired 20
 OK   You Know, You Know (Album Version) — John McLaughlin | last aired 2026-11-26 15:56 | normal pick now | request now
 OK   You — The Jetzons | last aired 2026-11-21 22:32 | normal pick now | request now
 WAIT You're The One That I Want — Angus & Julia Stone | last aired 2026-12-02 13:59 | normal pick from 2026-12-04 13:59 | request from 2026-12-04 13:59
-OK   Young And Beautiful — Lana Del Rey | last aired 2026-12-01 00:03 | normal pick now | request now
+WAIT Young And Beautiful — Lana Del Rey | last aired 2026-12-03 04:08 | normal pick from 2026-12-05 04:08 | request from 2026-12-05 04:08
 OK   Young Lady, You're Scaring Me — Ron Gallo | last aired 2026-11-19 13:31 | normal pick now | request now
 WAIT Your Flag Decal Won't Get You into Heaven Anymore — John Prine | last aired 2026-12-02 03:22 | normal pick from 2026-12-03 15:22 | request now
 WAIT Your Hand in Mine — Explosions In The Sky | last aired 2026-12-02 19:30 | normal pick from 2026-12-04 07:30 | request from 2026-12-03 15:30
