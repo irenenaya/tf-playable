@@ -1,4 +1,4 @@
-Track status, song titles filed under PO (built Thu Dec 3, 1:35 AM PST (09:35 UTC)). Times in UTC.
+Track status, song titles filed under PO (built Thu Dec 3, 1:45 AM PST (09:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Poison & Wine — The Civil Wars | last aired 2026-12-02 12:08 | normal pick from 2026-12-04 00:08 | request now
@@ -9,4 +9,4 @@ OK   Ponyo's Sisters Lend a Hand - A Song for Mothers and the Sea (from 'Ponyo o
 OK   Por una Cabeza — Carlos Gardel | last aired 2026-11-29 21:14 | normal pick now | request now
 OK   Postales — Federico Aubele | last aired 2026-11-30 01:21 | normal pick now | request now
 OK   Powercore — Nekrogoblikon | last aired 2026-11-19 00:06 | normal pick now | request now
-WAIT The Power Of Love — Huey Lewis And The News | last aired 2026-12-02 13:41 | normal pick from 2026-12-04 01:41 | request from 2026-12-03 09:41
+WAIT The Power Of Love — Huey Lewis And The News | last aired 2026-12-02 13:41 | normal pick from 2026-12-04 01:41 | request now
