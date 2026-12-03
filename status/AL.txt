@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Thu Dec 3, 2:45 AM PST (10:45 UTC)). Times in UTC.
+Track status, artists filed under AL (built Thu Dec 3, 2:55 AM PST (10:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-11-09 02:17 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT Al Di Meola — Red Moon | last aired 2026-12-02 18:50 | normal pick from 2
 WAIT Al Green — Let's Stay Together | last aired 2026-12-03 05:36 | normal pick from 2026-12-05 05:36 | request from 2026-12-05 05:36
 WAIT Al Green — Love and Happiness | last aired 2026-12-02 23:33 | normal pick from 2026-12-04 23:33 | request from 2026-12-04 23:33
 OK   Al Green — Simply Beautiful | last aired 2026-11-30 15:53 | normal pick now | request now
-OK   Al Green — The Lord Will Make a Way | last aired 2026-11-30 16:36 | normal pick now | request now
+WAIT Al Green — The Lord Will Make a Way | last aired 2026-12-03 10:45 | normal pick from 2026-12-05 10:45 | request from 2026-12-05 10:45
 OK   Al Stewart — Year of the Cat | last aired 2026-11-29 09:50 | normal pick now | request now
 OK   Alabama 3 — Sad Eyed Lady Of The Low Life | last aired 2026-11-30 17:10 | normal pick now | request now
 OK   Alabama 3 — Thank you | last aired 2026-11-29 20:53 | normal pick now | request now
