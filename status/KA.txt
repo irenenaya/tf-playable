@@ -1,4 +1,4 @@
-Track status, artists filed under KA (built Thu Dec 3, 3:45 AM PST (11:45 UTC)). Times in UTC.
+Track status, artists filed under KA (built Thu Dec 3, 3:55 AM PST (11:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Kacey Musgraves — Deeper Well | last aired 2026-12-03 04:22 | normal pick from 2026-12-05 04:22 | request from 2026-12-05 04:22
@@ -7,7 +7,7 @@ OK   Kali Uchis — telepatía | last aired 2026-11-27 12:56 | normal pick now |
 OK   Kanye West — Devil In A New Dress (Album Version (Explicit)) | last aired 2026-11-27 13:18 | normal pick now | request now
 OK   Karim Sulayman — Li Beirut (after Joaquín Rodrigo) | last aired 2026-11-27 13:24 | normal pick now | request now
 OK   Kat Edmonson — All The Way | last aired 2026-12-01 17:21 | normal pick now | request now
-WAIT Kate Bush — Coffee Homeground | last aired 2026-12-01 23:54 | normal pick from 2026-12-03 11:54 | request now
+OK   Kate Bush — Coffee Homeground | last aired 2026-12-01 23:54 | normal pick now | request now
 OK   Kate Bush — Delius (2018 Remaster) | last aired 2026-11-19 12:04 | normal pick now | request now
 OK   Kate Bush — Get Out Of My House (2018 Remaster) | last aired 2026-11-16 17:36 | normal pick now | request now
 OK   Kate Bush — L'Amour Looks Something Like You (2018 Remaster) | last aired 2026-11-16 19:32 | normal pick now | request now
