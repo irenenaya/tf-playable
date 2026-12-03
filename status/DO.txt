@@ -1,4 +1,4 @@
-Track status, artists filed under DO (built Thu Dec 3, 2:15 PM PST (22:15 UTC)). Times in UTC.
+Track status, artists filed under DO (built Thu Dec 3, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Dolly Parton — 9 to 5 | last aired 2026-11-25 13:03 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Dolly Parton — Jolene | last aired 2026-11-22 18:13 | normal pick now | r
 OK   Don McLean — Vincent | last aired 2026-12-02 09:05 | normal pick now | request now
 OK   Donald Fagen — The Nightfly | last aired 2026-11-27 03:43 | normal pick now | request now
 OK   Donna De Lory — Praying For Love | last aired 2026-12-01 16:03 | normal pick now | request now
-WAIT Donna Summer — I Feel Love | last aired 2026-12-03 02:16 | normal pick from 2026-12-04 14:16 | request from 2026-12-03 22:16
+WAIT Donna Summer — I Feel Love | last aired 2026-12-03 02:16 | normal pick from 2026-12-04 14:16 | request now
 OK   Donny Hathaway — A Song for You | last aired 2026-11-27 02:10 | normal pick now | request now
 WAIT Donny Hathaway — Jealous Guy (Live) | last aired 2026-12-03 04:15 | normal pick from 2026-12-04 16:15 | request from 2026-12-04 00:15
 OK   Dope Lemon — Honey Bones | last aired 2026-12-01 08:56 | normal pick now | request now
