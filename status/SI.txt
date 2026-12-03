@@ -1,8 +1,8 @@
-Track status, artists filed under SI (built Wed Dec 2, 10:05 PM PST (06:05 UTC Thu)). Times in UTC.
+Track status, artists filed under SI (built Wed Dec 2, 10:15 PM PST (06:15 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Siddhartha — 00:00 | last aired 2026-12-02 01:02 | normal pick from 2026-12-03 13:02 | request now
-WAIT Side-A — Only You (There Will Never Be Another) | last aired 2026-12-01 18:06 | normal pick from 2026-12-03 06:06 | request now
+OK   Side-A — Only You (There Will Never Be Another) | last aired 2026-12-01 18:06 | normal pick now | request now
 WAIT Sigur Rós — Hoppípolla | last aired 2026-12-02 09:50 | normal pick from 2026-12-04 09:50 | request from 2026-12-04 09:50
 OK   Sigur Rós — Starálfur | last aired 2026-11-30 09:43 | normal pick now | request now
 WAIT Sigur Rós — Sé Lest | last aired 2026-12-01 09:22 | normal pick from 2026-12-03 09:22 | request from 2026-12-03 09:22
