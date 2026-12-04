@@ -1,7 +1,7 @@
-Track status, song titles filed under YO (built Fri Dec 4, 9:45 AM PST (17:45 UTC)). Times in UTC.
+Track status, song titles filed under YO (built Fri Dec 4, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT You and I — Papooz | last aired 2026-12-02 18:03 | normal pick from 2026-12-04 18:03 | request from 2026-12-04 18:03
+OK   You and I — Papooz | last aired 2026-12-02 18:03 | normal pick now | request now
 OK   You Are — Lionel Richie | last aired 2026-11-29 04:04 | normal pick now | request now
 OK   You Are Not Alone — Michael Jackson | last aired 2026-11-17 16:58 | normal pick now | request now
 WAIT You Are So Beautiful — Charles Lloyd | last aired 2026-12-03 08:54 | normal pick from 2026-12-05 08:54 | request from 2026-12-05 08:54

@@ -1,4 +1,4 @@
-Track status, artists filed under DU (built Fri Dec 4, 9:45 AM PST (17:45 UTC)). Times in UTC.
+Track status, artists filed under DU (built Fri Dec 4, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Dua Lipa — Don't Start Now | last aired 2026-11-17 21:04 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT Dua Lipa — Training Season | last aired 2026-12-03 11:29 | normal pick fr
 WAIT Duke Ellington — In A Sentimental Mood | last aired 2026-12-03 05:19 | normal pick from 2026-12-05 05:19 | request from 2026-12-05 05:19
 WAIT Duncan Laurence — Arcade (feat. FLETCHER) | last aired 2026-12-04 05:43 | normal pick from 2026-12-05 17:43 | request from 2026-12-05 01:43
 WAIT Duncan Sheik — Barely Breathing | last aired 2026-12-03 17:57 | normal pick from 2026-12-05 05:57 | request now
-WAIT Duran Duran — Notorious (2010 Remaster) | last aired 2026-12-03 05:55 | normal pick from 2026-12-04 17:55 | request now
+OK   Duran Duran — Notorious (2010 Remaster) | last aired 2026-12-03 05:55 | normal pick now | request now
 OK   Duran Duran — Ordinary World | last aired 2026-11-23 16:01 | normal pick now | request now
 OK   Duran Duran — PSYCHO KILLER (feat. Victoria De Angelis) (Cover) | last aired 2026-10-26 22:07 | normal pick now | request now
 WAIT Durand Jones & The Indications — Witchoo | last aired 2026-12-03 10:33 | normal pick from 2026-12-04 22:33 | request now
