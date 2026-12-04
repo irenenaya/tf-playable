@@ -1,4 +1,4 @@
-Track status, artists filed under TO (built Thu Dec 3, 7:05 PM PST (03:05 UTC Fri)). Times in UTC.
+Track status, artists filed under TO (built Thu Dec 3, 7:15 PM PST (03:15 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   toe — Goodbye (Live) | last aired 2026-11-25 20:57 | normal pick now | request now
@@ -21,7 +21,7 @@ OK   Tom Novy — Superstar (The Jason Nevins' Live Peep Show Mix) | last aired 
 OK   Tom Petty & The Heartbreakers — American Girl | last aired 2026-12-02 01:56 | normal pick now | request now
 OK   Tom Petty — I Won't Back Down | last aired 2026-12-01 06:05 | normal pick now | request now
 OK   Tom Petty — Runnin' Down A Dream | last aired 2026-12-02 02:00 | normal pick now | request now
-OK   Tom Robinson — The Saturday Disco | last aired 2026-11-30 02:46 | normal pick now | request now
+WAIT Tom Robinson — The Saturday Disco | last aired 2026-12-04 03:09 | normal pick from 2026-12-05 15:09 | request from 2026-12-04 23:09
 OK   Tom Waits — House Where Nobody Lives | last aired 2026-12-02 12:16 | normal pick now | request now
 OK   Tomaso Albinoni — Adagio in G Minor | last aired 2026-11-29 16:37 | normal pick now | request now
 WAIT Tomohisa Okudo — Always with Me | last aired 2026-12-02 06:51 | normal pick from 2026-12-04 06:51 | request from 2026-12-04 06:51
