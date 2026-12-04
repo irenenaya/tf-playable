@@ -1,4 +1,4 @@
-Track status, song titles filed under AL (built Fri Dec 4, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, song titles filed under AL (built Fri Dec 4, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Life (1895 - 1915) — Mark Hollis | last aired 2026-11-30 00:28 | normal pick now | request now
@@ -10,7 +10,7 @@ OK   Alison — Slowdive | last aired 2026-11-30 02:51 | normal pick now | reque
 OK   Alive And Kicking (Remastered 2002) — Simple Minds | last aired 2026-11-28 14:51 | normal pick now | request now
 OK   All Along The Watchtower (Live - Rattle & Hum Version) — U2 | last aired 2026-10-31 22:46 | normal pick now | request now
 WAIT All I Wanna Do — Sheryl Crow | last aired 2026-12-03 14:29 | normal pick from 2026-12-05 14:29 | request from 2026-12-05 14:29
-OK   All I Want for Christmas Is You — Mariah Carey | last aired 2026-11-07 21:06 | normal pick now | request now
+WAIT All I Want for Christmas Is You — Mariah Carey | last aired 2026-12-04 10:00 | normal pick from 2026-12-05 22:00 | request from 2026-12-05 06:00
 OK   All Melody — Nils Frahm | last aired 2026-11-30 06:56 | normal pick now | request now
 OK   All My Little Words — The Magnetic Fields | last aired 2026-12-02 06:29 | normal pick now | request now
 OK   All Star (Album Version) — Smash Mouth | last aired 2026-11-27 16:41 | normal pick now | request now
