@@ -1,8 +1,8 @@
-Track status, artists filed under MI (built Fri Dec 4, 1:25 PM PST (21:25 UTC)). Times in UTC.
+Track status, artists filed under MI (built Fri Dec 4, 1:35 PM PST (21:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mica Levi — Love | last aired 2026-11-29 11:21 | normal pick now | request now
-OK   Michael Brook — Ultramarine | last aired 2026-12-02 06:55 | normal pick now | request now
+WAIT Michael Brook — Ultramarine | last aired 2026-12-04 21:30 | normal pick from 2026-12-06 21:30 | request from 2026-12-06 21:30
 OK   Michael Bublé — Crazy (with Jon Batiste & Stay Human) (Live) | last aired 2026-11-30 21:43 | normal pick now | request now
 OK   Michael Damian — Rock On | last aired 2026-11-19 19:31 | normal pick now | request now
 WAIT Michael Hedges — Aerial Boundaries | last aired 2026-12-03 13:22 | normal pick from 2026-12-05 13:22 | request from 2026-12-05 13:22
