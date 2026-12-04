@@ -1,4 +1,4 @@
-Track status, artists filed under BL (built Fri Dec 4, 12:25 AM PST (08:25 UTC)). Times in UTC.
+Track status, artists filed under BL (built Fri Dec 4, 12:35 AM PST (08:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Black Sabbath — Paranoid | last aired 2026-12-04 01:49 | normal pick from 2026-12-05 13:49 | request from 2026-12-04 21:49
@@ -14,4 +14,4 @@ OK   Blue Murder — Still Of The Night (Live In Tokyo, Japan / 1993) | last air
 OK   Blue Öyster Cult — (Don't Fear) The Reaper | last aired 2026-11-22 04:08 | normal pick now | request now
 OK   Blur — Song 2 | last aired 2026-11-17 23:18 | normal pick now | request now
 WAIT Blur — The Universal | last aired 2026-12-03 02:32 | normal pick from 2026-12-04 14:32 | request now
-OK   The Blind Boys Of Alabama — Amazing Grace | last aired 2026-11-22 14:50 | normal pick now | request now
+WAIT The Blind Boys Of Alabama — Amazing Grace | last aired 2026-12-04 08:31 | normal pick from 2026-12-05 20:31 | request from 2026-12-05 04:31
