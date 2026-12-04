@@ -1,4 +1,4 @@
-Track status, song titles filed under FE (built Fri Dec 4, 2:05 AM PST (10:05 UTC)). Times in UTC.
+Track status, song titles filed under FE (built Fri Dec 4, 2:25 AM PST (10:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Fearless — Pink Floyd | last aired 2026-11-26 00:51 | normal pick now | request now
@@ -10,4 +10,4 @@ OK   Feeling Good — Muse | last aired 2026-12-02 16:41 | normal pick now | req
 WAIT Feeling Good — Nina Simone | last aired 2026-12-02 13:52 | normal pick from 2026-12-04 13:52 | request from 2026-12-04 13:52
 OK   Feels So Good — Chuck Mangione | last aired 2026-11-28 15:23 | normal pick now | request now
 OK   Fell On Black Days (Album Version) — Soundgarden | last aired 2026-11-28 12:52 | normal pick now | request now
-OK   The Feeling Begins (Remastered 2002) — Peter Gabriel | last aired 2026-12-01 17:41 | normal pick now | request now
+WAIT The Feeling Begins (Remastered 2002) — Peter Gabriel | last aired 2026-12-04 10:08 | normal pick from 2026-12-05 22:08 | request from 2026-12-05 06:08
