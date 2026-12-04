@@ -1,4 +1,4 @@
-Track status, song titles filed under KI (built Fri Dec 4, 4:15 AM PST (12:15 UTC)). Times in UTC.
+Track status, song titles filed under KI (built Fri Dec 4, 4:25 AM PST (12:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Kiara — Bonobo | last aired 2026-12-02 14:22 | normal pick from 2026-12-04 14:22 | request from 2026-12-04 14:22
@@ -11,6 +11,6 @@ OK   Killing Me Softly With His Song — Roberta Flack | last aired 2026-12-02 0
 OK   Kimi Wo Nosete (Castle in the Sky) — AUN J-Classic Orchestra | last aired 2026-12-02 13:02 | normal pick now | request now
 WAIT Kinky Love — Pale Saints | last aired 2026-12-02 17:50 | normal pick from 2026-12-04 17:50 | request from 2026-12-04 17:50
 WAIT Kiss (LP Version) — Prince | last aired 2026-12-03 01:22 | normal pick from 2026-12-04 13:22 | request now
-OK   Kiss From a Rose — Vitamin String Quartet | last aired 2026-12-02 00:27 | normal pick now | request now
+WAIT Kiss From a Rose — Vitamin String Quartet | last aired 2026-12-04 12:17 | normal pick from 2026-12-06 00:17 | request from 2026-12-05 08:17
 WAIT Kiss of Life (Remastered Version) — Sade | last aired 2026-12-02 12:32 | normal pick from 2026-12-04 12:32 | request from 2026-12-04 12:32
 OK   The Killing Moon — Echo And The Bunnymen | last aired 2026-11-29 04:47 | normal pick now | request now
