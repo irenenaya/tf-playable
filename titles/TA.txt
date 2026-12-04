@@ -1,4 +1,4 @@
-Track status, song titles filed under TA (built Fri Dec 4, 8:05 AM PST (16:05 UTC)). Times in UTC.
+Track status, song titles filed under TA (built Fri Dec 4, 8:15 AM PST (16:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ta douleur — Camille | last aired 2026-11-29 14:00 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Take It Easy — Eagles | last aired 2026-12-01 22:04 | normal pick now | r
 OK   Take Me Back (Extended Mix) — Obie Fernandez | last aired 2026-10-18 02:50 | normal pick now | request now
 WAIT Take Me Home, Country Roads — John Denver | last aired 2026-12-03 04:50 | normal pick from 2026-12-05 04:50 | request from 2026-12-05 04:50
 OK   Take Me To Church — Hozier | last aired 2026-11-29 21:40 | normal pick now | request now
-WAIT Take My Breath Away — Berlin | last aired 2026-12-03 20:14 | normal pick from 2026-12-05 08:14 | request from 2026-12-04 16:14
+WAIT Take My Breath Away — Berlin | last aired 2026-12-03 20:14 | normal pick from 2026-12-05 08:14 | request now
 OK   Take My Heart — Djivan Gasparyan | last aired 2026-12-02 21:24 | normal pick now | request now
 WAIT Take on Me (2015 Remaster) — A-Ha | last aired 2026-12-03 14:02 | normal pick from 2026-12-05 02:02 | request now
 OK   Take On Me (MTV Unplugged) — A-Ha | last aired 2026-12-01 23:18 | normal pick now | request now
