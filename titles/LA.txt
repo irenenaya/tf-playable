@@ -1,4 +1,4 @@
-Track status, song titles filed under LA (built Fri Dec 4, 4:25 AM PST (12:25 UTC)). Times in UTC.
+Track status, song titles filed under LA (built Fri Dec 4, 4:35 AM PST (12:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Amour Looks Something Like You (2018 Remaster) — Kate Bush | last aired 2026-11-16 19:32 | normal pick now | request now
@@ -23,9 +23,9 @@ OK   Laisser Lucie faire — Guts | last aired 2026-12-02 17:29 | normal pick no
 OK   Lamento Boliviano — Los Enanitos Verdes | last aired 2026-11-24 12:49 | normal pick now | request now
 OK   Last Bloom — Floating Points | last aired 2026-11-29 14:25 | normal pick now | request now
 OK   Last Christmas (Single Version) — Wham! | last aired 2026-12-02 13:36 | normal pick now | request now
-WAIT Last Goodbye — Jeff Buckley | last aired 2026-12-03 00:30 | normal pick from 2026-12-04 12:30 | request now
+OK   Last Goodbye — Jeff Buckley | last aired 2026-12-03 00:30 | normal pick now | request now
 OK   Last Last — Burna Boy | last aired 2026-12-02 15:18 | normal pick now | request now
-OK   Last Nite — The Strokes | last aired 2026-12-02 16:49 | normal pick now | request now
+WAIT Last Nite — The Strokes | last aired 2026-12-04 12:25 | normal pick from 2026-12-06 00:25 | request from 2026-12-05 08:25
 OK   Last Resort — Papa Roach | last aired 2026-11-30 17:18 | normal pick now | request now
 OK   Last Summer Whisper (From "Anri") — Nattalia Sarria | last aired 2026-08-02 19:45 | normal pick now | request now
 OK   Late To Work — Marc Rebillet | last aired 2026-11-25 15:14 | normal pick now | request now
