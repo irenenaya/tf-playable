@@ -1,7 +1,7 @@
-Track status, artists filed under AB (built Thu Dec 3, 6:25 PM PST (02:25 UTC Fri)). Times in UTC.
+Track status, artists filed under AB (built Thu Dec 3, 6:35 PM PST (02:35 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   ABBA — Dancing Queen | last aired 2026-12-01 21:03 | normal pick now | request now
+WAIT ABBA — Dancing Queen | last aired 2026-12-04 02:30 | normal pick from 2026-12-06 02:30 | request from 2026-12-06 02:30
 OK   ABBA — Don't Shut Me Down | last aired 2026-12-01 20:58 | normal pick now | request now
 OK   ABBA — Gimme! Gimme! Gimme! (A Man After Midnight) | last aired 2026-12-01 01:34 | normal pick now | request now
 WAIT ABBA — I Wonder (Departure) | last aired 2026-12-02 22:11 | normal pick from 2026-12-04 10:11 | request now
