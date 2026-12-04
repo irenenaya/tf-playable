@@ -1,4 +1,4 @@
-Track status, artists filed under CU (built Thu Dec 3, 8:55 PM PST (04:55 UTC Fri)). Times in UTC.
+Track status, artists filed under CU (built Thu Dec 3, 9:05 PM PST (05:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Cuco — One and Only | last aired 2026-12-04 03:24 | normal pick from 2026-12-05 15:24 | request from 2026-12-04 23:24
@@ -7,7 +7,7 @@ WAIT Cults — Gilded Lily | last aired 2026-12-03 04:42 | normal pick from 2026
 OK   Cunninlynguists — My Habit (I Haven't Changed) | last aired 2026-11-24 01:08 | normal pick now | request now
 OK   Curtis Mayfield — The Makings of You (2019 Remaster) (Remastered) | last aired 2026-12-02 03:11 | normal pick now | request now
 WAIT Curve — Fait Accompli | last aired 2026-12-04 02:59 | normal pick from 2026-12-05 14:59 | request from 2026-12-04 22:59
-WAIT The Cure — A Forest | last aired 2026-12-02 17:00 | normal pick from 2026-12-04 05:00 | request now
+OK   The Cure — A Forest | last aired 2026-12-02 17:00 | normal pick now | request now
 OK   The Cure — Burn (Live) | last aired 2026-11-18 09:11 | normal pick now | request now
 OK   The Cure — Just Like Heaven (Album Version) | last aired 2026-12-02 04:35 | normal pick now | request now
 OK   The Cure — Lovesong (2010 Remaster) | last aired 2026-11-18 00:02 | normal pick now | request now
