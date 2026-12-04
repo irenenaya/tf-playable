@@ -1,4 +1,4 @@
-Track status, song titles filed under AL (built Thu Dec 3, 10:45 PM PST (06:45 UTC Fri)). Times in UTC.
+Track status, song titles filed under AL (built Thu Dec 3, 10:55 PM PST (06:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Life (1895 - 1915) — Mark Hollis | last aired 2026-11-30 00:28 | normal pick now | request now
@@ -25,4 +25,4 @@ WAIT Almost Blue — Elvis Costello | last aired 2026-12-03 19:07 | normal pick 
 OK   Almost Gothic (Album Version) — Steely Dan | last aired 2026-12-01 02:55 | normal pick now | request now
 WAIT Alright — Kendrick Lamar | last aired 2026-12-04 05:39 | normal pick from 2026-12-05 17:39 | request from 2026-12-05 01:39
 WAIT Always something — Jazz Liberatorz | last aired 2026-12-03 05:27 | normal pick from 2026-12-05 05:27 | request from 2026-12-05 05:27
-WAIT Always with Me — Tomohisa Okudo | last aired 2026-12-02 06:51 | normal pick from 2026-12-04 06:51 | request from 2026-12-04 06:51
+OK   Always with Me — Tomohisa Okudo | last aired 2026-12-02 06:51 | normal pick now | request now
