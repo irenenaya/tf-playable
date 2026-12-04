@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Fri Dec 4, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, artists filed under BE (built Fri Dec 4, 2:35 AM PST (10:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-12-03 00:09 | normal pick from 2026-12-05 00:09 | request from 2026-12-05 00:09
@@ -21,7 +21,7 @@ WAIT Ben E. King — Stand By Me | last aired 2026-12-03 20:53 | normal pick fro
 WAIT Ben Harper — Yard Sale | last aired 2026-12-03 08:50 | normal pick from 2026-12-05 08:50 | request from 2026-12-05 08:50
 OK   Ben Howard — Only Love | last aired 2026-11-30 05:16 | normal pick now | request now
 OK   Ben&Ben — Leaves | last aired 2026-11-30 05:40 | normal pick now | request now
-WAIT Ben&Ben — Maybe The Night | last aired 2026-12-02 10:35 | normal pick from 2026-12-04 10:35 | request from 2026-12-04 10:35
+OK   Ben&Ben — Maybe The Night | last aired 2026-12-02 10:35 | normal pick now | request now
 OK   Benjamin Francis Leftwich — Ticket To Ride | last aired 2026-12-02 10:59 | normal pick now | request now
 OK   Benny Goodman — Sing Sing Sing (With A Swing) (live) | last aired 2026-11-15 23:57 | normal pick now | request now
 WAIT Benny Sings — Rolled Up | last aired 2026-12-03 21:31 | normal pick from 2026-12-05 09:31 | request from 2026-12-04 17:31

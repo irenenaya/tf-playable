@@ -1,7 +1,7 @@
-Track status, song titles filed under HA (built Fri Dec 4, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, song titles filed under HA (built Fri Dec 4, 2:35 AM PST (10:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Halah — Mazzy Star | last aired 2026-12-02 05:49 | normal pick now | request now
+WAIT Halah — Mazzy Star | last aired 2026-12-04 10:31 | normal pick from 2026-12-06 10:31 | request from 2026-12-06 10:31
 WAIT Half Acre (Remastered 2025) — Hem | last aired 2026-12-04 08:39 | normal pick from 2026-12-06 08:39 | request from 2026-12-06 08:39
 OK   Hall of Fame — The Script feat. will.i.am | last aired 2026-11-19 14:25 | normal pick now | request now
 OK   Hallelujah — Jeff Buckley | last aired 2026-11-17 17:57 | normal pick now | request now
