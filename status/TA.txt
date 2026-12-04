@@ -1,4 +1,4 @@
-Track status, artists filed under TA (built Fri Dec 4, 7:35 AM PST (15:35 UTC)). Times in UTC.
+Track status, artists filed under TA (built Fri Dec 4, 7:45 AM PST (15:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Tabu — Dobra Vila | last aired 2026-11-21 16:32 | normal pick now | request now
@@ -21,5 +21,5 @@ OK   Tangerine Dream — Stratosfear (Digital Remastered) | last aired 2026-11-2
 OK   Tate McRae — greedy | last aired 2026-11-15 02:33 | normal pick now | request now
 OK   Tate McRae — Miss possessive | last aired 2026-11-15 03:03 | normal pick now | request now
 OK   Tate McRae — TIT FOR TAT | last aired 2026-11-15 03:30 | normal pick now | request now
-WAIT Taylor Swift — Cruel Summer | last aired 2026-12-03 19:36 | normal pick from 2026-12-05 07:36 | request from 2026-12-04 15:36
+WAIT Taylor Swift — Cruel Summer | last aired 2026-12-03 19:36 | normal pick from 2026-12-05 07:36 | request now
 OK   The Tallest Man On Earth — The Gardener | last aired 2026-11-15 01:13 | normal pick now | request now
