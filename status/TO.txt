@@ -1,4 +1,4 @@
-Track status, artists filed under TO (built Thu Dec 3, 9:55 PM PST (05:55 UTC Fri)). Times in UTC.
+Track status, artists filed under TO (built Thu Dec 3, 10:05 PM PST (06:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   toe — Goodbye (Live) | last aired 2026-11-25 20:57 | normal pick now | request now
@@ -35,4 +35,4 @@ WAIT Tori Amos — Winter | last aired 2026-12-02 23:19 | normal pick from 2026-
 OK   Toto — Africa | last aired 2026-11-29 15:11 | normal pick now | request now
 OK   Toto — Georgy Porgy (album version) | last aired 2026-12-02 03:28 | normal pick now | request now
 OK   Toto — Rosanna (Album Version) | last aired 2026-11-29 15:40 | normal pick now | request now
-OK   Tove Lo — No One Dies From Love | last aired 2026-12-01 19:33 | normal pick now | request now
+WAIT Tove Lo — No One Dies From Love | last aired 2026-12-04 05:55 | normal pick from 2026-12-06 05:55 | request from 2026-12-06 05:55
