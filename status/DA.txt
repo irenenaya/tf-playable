@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Thu Dec 3, 9:05 PM PST (05:05 UTC Fri)). Times in UTC.
+Track status, artists filed under DA (built Thu Dec 3, 9:15 PM PST (05:15 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D'Angelo — Untitled (How Does It Feel) | last aired 2026-11-28 01:50 | normal pick now | request now
@@ -17,7 +17,7 @@ WAIT Damien Rice — The Blower's Daughter | last aired 2026-12-03 08:02 | norma
 WAIT Daniel Barenboim — Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired 2026-12-02 19:04 | normal pick from 2026-12-04 07:04 | request now
 OK   Daniel Pemberton — Amaze Amaze Amaze (Life on Erid) (from "Project Hail Mary") | last aired 2026-11-17 14:09 | normal pick now | request now
 OK   Daniel Quien — Otros Colores | last aired 2026-11-28 01:11 | normal pick now | request now
-OK   Dara — Bangaranga | last aired 2026-11-17 14:42 | normal pick now | request now
+WAIT Dara — Bangaranga | last aired 2026-12-04 05:12 | normal pick from 2026-12-05 17:12 | request from 2026-12-05 01:12
 WAIT Darude — Sandstorm | last aired 2026-12-02 19:52 | normal pick from 2026-12-04 07:52 | request now
 OK   Daryl Hall & John Oates — I Can't Go For That (No Can Do) (Remastered 2003) | last aired 2026-11-02 13:01 | normal pick now | request now
 OK   Dasha — Austin (Boots Stop Workin') | last aired 2026-11-26 15:31 | normal pick now | request now
