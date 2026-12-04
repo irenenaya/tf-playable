@@ -1,4 +1,4 @@
-Track status, artists filed under BO (built Fri Dec 4, 12:15 AM PST (08:15 UTC)). Times in UTC.
+Track status, artists filed under BO (built Fri Dec 4, 12:25 AM PST (08:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Boards of Canada — Blood In The Labyrinth | last aired 2026-12-03 11:06 | normal pick from 2026-12-05 11:06 | request from 2026-12-05 11:06
@@ -16,7 +16,7 @@ WAIT Bobby McFerrin — Common Threads | last aired 2026-12-02 23:55 | normal pi
 OK   Bobby McFerrin — Don't Worry Be Happy | last aired 2026-11-30 02:21 | normal pick now | request now
 OK   Bobby Vinton — Blue Velvet | last aired 2026-12-02 06:33 | normal pick now | request now
 OK   Bon Iver — Holocene | last aired 2026-11-29 10:37 | normal pick now | request now
-WAIT Bon Iver — Skinny Love | last aired 2026-12-02 08:24 | normal pick from 2026-12-04 08:24 | request from 2026-12-04 08:24
+OK   Bon Iver — Skinny Love | last aired 2026-12-02 08:24 | normal pick now | request now
 OK   Bon Jovi — Livin' On A Prayer | last aired 2026-12-01 16:46 | normal pick now | request now
 WAIT Bon Jovi — You Give Love A Bad Name | last aired 2026-12-03 17:53 | normal pick from 2026-12-05 05:53 | request from 2026-12-04 13:53
 WAIT Boney M. — Gotta Go Home | last aired 2026-12-04 00:40 | normal pick from 2026-12-05 12:40 | request from 2026-12-04 20:40
