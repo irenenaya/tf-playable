@@ -1,9 +1,9 @@
-Track status, song titles filed under AN (built Thu Dec 3, 8:25 PM PST (04:25 UTC Fri)). Times in UTC.
+Track status, song titles filed under AN (built Thu Dec 3, 8:35 PM PST (04:35 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT An Ending (Ascent) (Remastered 2019) — Brian Eno | last aired 2026-12-03 10:41 | normal pick from 2026-12-04 22:41 | request from 2026-12-04 06:41
 OK   Ana — Pixies | last aired 2026-11-28 17:11 | normal pick now | request now
-WAIT Ana's Song (Open Fire) — Silverchair | last aired 2026-12-02 16:26 | normal pick from 2026-12-04 04:26 | request now
+OK   Ana's Song (Open Fire) — Silverchair | last aired 2026-12-02 16:26 | normal pick now | request now
 OK   Anahit Concerto per due ondiole — Archivio Storico Fondazione Isabella Scelsi | last aired 2026-10-20 23:19 | normal pick now | request now
 WAIT Anarchy In The UK — Sex Pistols | last aired 2026-12-03 12:57 | normal pick from 2026-12-05 00:57 | request from 2026-12-04 08:57
 WAIT andata — Ryuichi Sakamoto | last aired 2026-12-02 09:55 | normal pick from 2026-12-04 09:55 | request from 2026-12-04 09:55
@@ -23,5 +23,5 @@ OK   Anthem — Leonard Cohen | last aired 2026-11-20 04:41 | normal pick now | 
 OK   ANTONYMPH — Vylet Pony | last aired 2026-11-21 22:38 | normal pick now | request now
 WAIT Ants In My Room — Carter Vail | last aired 2026-12-02 21:00 | normal pick from 2026-12-04 09:00 | request now
 OK   Any Time, Any Place — Janet Jackson | last aired 2026-11-27 21:32 | normal pick now | request now
-WAIT anything — Adrianne Lenker | last aired 2026-12-02 16:34 | normal pick from 2026-12-04 04:34 | request now
+OK   anything — Adrianne Lenker | last aired 2026-12-02 16:34 | normal pick now | request now
 OK   Anything Goes — John T. Williams | last aired 2026-10-16 05:14 | normal pick now | request now
