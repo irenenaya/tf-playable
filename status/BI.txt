@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Thu Dec 3, 9:35 PM PST (05:35 UTC Fri)). Times in UTC.
+Track status, artists filed under BI (built Thu Dec 3, 9:45 PM PST (05:45 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Bicep — Apricots | last aired 2026-12-02 07:09 | normal pick from 2026-12-04 07:09 | request from 2026-12-04 07:09
@@ -6,7 +6,7 @@ OK   Big Bad Voodoo Daddy — Why Me? | last aired 2026-11-25 15:10 | normal pic
 OK   Big Data — Put Me to Work | last aired 2026-11-25 15:39 | normal pick now | request now
 OK   Big Foot Mama — Led s severa | last aired 2026-11-19 18:14 | normal pick now | request now
 OK   Big Foot Mama — Obseden z njo | last aired 2026-11-25 15:31 | normal pick now | request now
-WAIT Big Thief — Mary | last aired 2026-12-02 05:43 | normal pick from 2026-12-04 05:43 | request from 2026-12-04 05:43
+OK   Big Thief — Mary | last aired 2026-12-02 05:43 | normal pick now | request now
 OK   Bikini Kill — Rebel Girl | last aired 2026-11-25 15:43 | normal pick now | request now
 OK   Bill Callahan — Riding For The Feeling | last aired 2026-11-28 06:47 | normal pick now | request now
 OK   Bill Evans — Peace Piece (Album Version) | last aired 2026-12-01 02:26 | normal pick now | request now
