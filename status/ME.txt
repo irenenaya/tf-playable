@@ -1,9 +1,9 @@
-Track status, artists filed under ME (built Sat Dec 5, 6:35 AM PST (14:35 UTC)). Times in UTC.
+Track status, artists filed under ME (built Sat Dec 5, 6:45 AM PST (14:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Meat Beat Manifesto — Prime Audio Soup | last aired 2026-10-18 11:27 | normal pick now | request now
 OK   Meat Loaf — Dead Ringer For Love (Album Version) | last aired 2026-11-26 18:50 | normal pick now | request now
-OK   Megadeth — Tipping Point | last aired 2026-12-02 21:54 | normal pick now | request now
+WAIT Megadeth — Tipping Point | last aired 2026-12-05 14:36 | normal pick from 2026-12-07 02:36 | request from 2026-12-06 10:36
 OK   Megan Moroney — Tennessee Orange | last aired 2026-11-29 06:30 | normal pick now | request now
 OK   Melody Gardot — If I Tell You I Love You | last aired 2026-11-29 06:43 | normal pick now | request now
 WAIT Melody Gardot — If You Love Me | last aired 2026-12-05 11:28 | normal pick from 2026-12-06 23:28 | request from 2026-12-06 07:28
