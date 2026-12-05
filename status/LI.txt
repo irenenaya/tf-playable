@@ -1,4 +1,4 @@
-Track status, artists filed under LI (built Fri Dec 4, 10:55 PM PST (06:55 UTC Sat)). Times in UTC.
+Track status, artists filed under LI (built Fri Dec 4, 11:05 PM PST (07:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Impératrice — Sonate Pacifique | last aired 2026-11-29 05:27 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT Lindsey Buckingham — Trouble | last aired 2026-12-03 20:49 | normal pick 
 OK   Linkin Park — In the End | last aired 2026-11-20 18:08 | normal pick now | request now
 OK   Linkin Park — Numb | last aired 2026-11-15 23:09 | normal pick now | request now
 OK   Lionel Richie — You Are | last aired 2026-11-29 04:04 | normal pick now | request now
-OK   Lisa Gerrard — Sanvean - I Am Your Shadow | last aired 2026-11-29 06:38 | normal pick now | request now
+WAIT Lisa Gerrard — Sanvean - I Am Your Shadow | last aired 2026-12-05 06:55 | normal pick from 2026-12-06 18:55 | request from 2026-12-06 02:55
 OK   Lisa Gerrard — Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired 2026-11-29 06:58 | normal pick now | request now
 OK   Lisa Gerrard — Until We Meet Again | last aired 2026-11-29 03:46 | normal pick now | request now
 OK   Lita Ford & Ozzy Osborne — Close My Eyes Forever | last aired 2026-12-03 00:17 | normal pick now | request now

@@ -1,4 +1,4 @@
-Track status, song titles filed under SA (built Fri Dec 4, 10:55 PM PST (06:55 UTC Sat)). Times in UTC.
+Track status, song titles filed under SA (built Fri Dec 4, 11:05 PM PST (07:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabotage — Beastie Boys | last aired 2026-12-03 16:13 | normal pick now | request now
@@ -17,7 +17,7 @@ WAIT Samba Pa Ti — Santana | last aired 2026-12-04 10:20 | normal pick from 20
 OK   Same — Smith & Mighty | last aired 2026-11-27 17:13 | normal pick now | request now
 OK   Sandstorm — Darude | last aired 2026-12-02 19:52 | normal pick now | request now
 OK   Santa María (del Buen Ayre) — Gotan Project | last aired 2026-12-02 23:38 | normal pick now | request now
-OK   Sanvean - I Am Your Shadow — Lisa Gerrard | last aired 2026-11-29 06:38 | normal pick now | request now
+WAIT Sanvean - I Am Your Shadow — Lisa Gerrard | last aired 2026-12-05 06:55 | normal pick from 2026-12-06 18:55 | request from 2026-12-06 02:55
 OK   Sara — Fleetwood Mac | last aired 2026-11-30 18:42 | normal pick now | request now
 WAIT Sarà perché ti amo — Ricchi E Poveri | last aired 2026-12-04 11:43 | normal pick from 2026-12-05 23:43 | request from 2026-12-05 07:43
 WAIT Sastanàqqàm — Tinariwen | last aired 2026-12-04 09:51 | normal pick from 2026-12-05 21:51 | request now
