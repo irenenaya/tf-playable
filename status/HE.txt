@@ -1,4 +1,4 @@
-Track status, artists filed under HE (built Fri Dec 4, 5:45 PM PST (01:45 UTC Sat)). Times in UTC.
+Track status, artists filed under HE (built Fri Dec 4, 5:55 PM PST (01:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Heathered Pearls — Pacific Summits (Pulse Version) | last aired 2026-11-16 16:22 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Hector Villalobos — Bachianas Brasileiras No. 5: I Aria (Cantilena) | las
 OK   Heejin — Algorithm | last aired 2026-12-02 09:31 | normal pick now | request now
 OK   Helado Negro — Brown Fluorescence | last aired 2026-11-28 11:35 | normal pick now | request now
 WAIT Helen Forrest — It's Been A Long, Long Time | last aired 2026-12-04 20:19 | normal pick from 2026-12-06 08:19 | request from 2026-12-05 16:19
-OK   Helios — First Dream Called Ocean | last aired 2026-12-01 10:15 | normal pick now | request now
+WAIT Helios — First Dream Called Ocean | last aired 2026-12-05 01:44 | normal pick from 2026-12-07 01:44 | request from 2026-12-07 01:44
 WAIT Helloween — Eagle Fly Free (Remastered 2024) | last aired 2026-12-03 20:19 | normal pick from 2026-12-05 08:19 | request now
 OK   Hem — Betting on Trains (Remastered 2025) | last aired 2026-12-02 08:06 | normal pick now | request now
 WAIT Hem — Half Acre (Remastered 2025) | last aired 2026-12-04 08:39 | normal pick from 2026-12-06 08:39 | request from 2026-12-06 08:39

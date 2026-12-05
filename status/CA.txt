@@ -1,4 +1,4 @@
-Track status, artists filed under CA (built Fri Dec 4, 5:45 PM PST (01:45 UTC Sat)). Times in UTC.
+Track status, artists filed under CA (built Fri Dec 4, 5:55 PM PST (01:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Caetano Veloso — O Leãozinho (Ao Vivo) | last aired 2026-11-30 12:48 | normal pick now | request now
@@ -13,7 +13,7 @@ OK   Canned Heat — On The Road Again | last aired 2026-12-03 09:21 | normal pi
 OK   Carbon Based Lifeforms — Photosynthesis | last aired 2026-11-29 12:23 | normal pick now | request now
 OK   Cardiacs — Big Ship | last aired 2026-11-30 14:35 | normal pick now | request now
 OK   Carlos Gardel — Por una Cabeza | last aired 2026-11-29 21:14 | normal pick now | request now
-WAIT Carole King — It's Too Late | last aired 2026-12-03 01:47 | normal pick from 2026-12-05 01:47 | request from 2026-12-05 01:47
+OK   Carole King — It's Too Late | last aired 2026-12-03 01:47 | normal pick now | request now
 WAIT Carole King — So Far Away | last aired 2026-12-04 15:57 | normal pick from 2026-12-06 15:57 | request from 2026-12-06 15:57
 WAIT Caroline Polachek — Bunny Is A Rider | last aired 2026-12-04 03:53 | normal pick from 2026-12-06 03:53 | request from 2026-12-06 03:53
 OK   Carter Vail — Ants In My Room | last aired 2026-12-02 21:00 | normal pick now | request now
