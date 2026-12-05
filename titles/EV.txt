@@ -1,4 +1,4 @@
-Track status, song titles filed under EV (built Sat Dec 5, 1:25 AM PST (09:25 UTC)). Times in UTC.
+Track status, song titles filed under EV (built Sat Dec 5, 1:35 AM PST (09:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (Every Time I Turn Around) Back In Love Again (Album Version) — L.T.D. | last aired 2026-11-22 21:09 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Eventually — P!nk | last aired 2026-12-03 01:26 | normal pick now | reque
 WAIT Everlong — Foo Fighters | last aired 2026-12-04 14:43 | normal pick from 2026-12-06 02:43 | request from 2026-12-05 10:43
 OK   Everybody Loves Somebody — Dean Martin | last aired 2026-11-25 01:54 | normal pick now | request now
 OK   Everybody Loves the Sunshine — DJ Cam Quartet | last aired 2026-11-23 01:05 | normal pick now | request now
-OK   Everybody Loves The Sunshine — Roy Ayers Ubiquity | last aired 2026-12-02 06:43 | normal pick now | request now
+WAIT Everybody Loves The Sunshine — Roy Ayers Ubiquity | last aired 2026-12-05 09:24 | normal pick from 2026-12-06 21:24 | request from 2026-12-06 05:24
 WAIT Everybody Wants To Rule The World — Tears For Fears | last aired 2026-12-04 02:55 | normal pick from 2026-12-06 02:55 | request from 2026-12-06 02:55
 OK   Everybody's Coming to My House (Live) — David Byrne | last aired 2026-12-02 08:47 | normal pick now | request now
 WAIT Everybody's Got To Learn Sometime — The Korgis | last aired 2026-12-03 22:05 | normal pick from 2026-12-05 10:05 | request now
