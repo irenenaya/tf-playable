@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Sat Dec 5, 11:25 AM PST (19:25 UTC)). Times in UTC.
+Track status, artists filed under DA (built Sat Dec 5, 11:35 AM PST (19:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D'Angelo — Untitled (How Does It Feel) | last aired 2026-11-28 01:50 | normal pick now | request now
@@ -13,7 +13,7 @@ WAIT Daft Punk — Voyager | last aired 2026-12-05 00:54 | normal pick from 2026
 OK   Dafuniks — The Dance | last aired 2026-12-01 08:28 | normal pick now | request now
 OK   Daikaiju — Magic Wanda | last aired 2026-12-04 05:58 | normal pick now | request now
 OK   Dalida — Paroles paroles (Album Version) | last aired 2026-12-03 05:00 | normal pick now | request now
-OK   Damien Rice — The Blower's Daughter | last aired 2026-12-03 08:02 | normal pick now | request now
+WAIT Damien Rice — The Blower's Daughter | last aired 2026-12-05 19:25 | normal pick from 2026-12-07 19:25 | request from 2026-12-07 19:25
 WAIT Daniel Barenboim — Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired 2026-12-04 16:20 | normal pick from 2026-12-06 16:20 | request from 2026-12-06 16:20
 OK   Daniel Pemberton — Amaze Amaze Amaze (Life on Erid) (from "Project Hail Mary") | last aired 2026-11-17 14:09 | normal pick now | request now
 OK   Daniel Quien — Otros Colores | last aired 2026-11-28 01:11 | normal pick now | request now
