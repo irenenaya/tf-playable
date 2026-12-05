@@ -1,4 +1,4 @@
-Track status, song titles filed under 0-9 (built Fri Dec 4, 8:05 PM PST (04:05 UTC Sat)). Times in UTC.
+Track status, song titles filed under 0-9 (built Fri Dec 4, 8:15 PM PST (04:15 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   00:00 — Siddhartha | last aired 2026-12-02 01:02 | normal pick now | request now
@@ -19,5 +19,5 @@ WAIT 5.17 — Thom Yorke | last aired 2026-12-05 02:30 | normal pick from 2026-1
 OK   505 — Arctic Monkeys | last aired 2026-12-02 16:55 | normal pick now | request now
 OK   52 CHICKEN NUGGET (McRave) — Beats by Luca | last aired 2026-11-26 03:28 | normal pick now | request now
 WAIT 6 Underground — Sneaker Pimps | last aired 2026-12-04 01:43 | normal pick from 2026-12-05 13:43 | request now
-OK   7 Seconds (Album Version) — Youssou N'Dour featuring Neneh Cherry | last aired 2026-12-02 07:48 | normal pick now | request now
+WAIT 7 Seconds (Album Version) — Youssou N'Dour featuring Neneh Cherry | last aired 2026-12-05 04:11 | normal pick from 2026-12-07 04:11 | request from 2026-12-07 04:11
 WAIT 9 to 5 — Dolly Parton | last aired 2026-12-04 01:47 | normal pick from 2026-12-05 13:47 | request now
