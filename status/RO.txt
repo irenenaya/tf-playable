@@ -1,4 +1,4 @@
-Track status, artists filed under RO (built Fri Dec 4, 8:25 PM PST (04:25 UTC Sat)). Times in UTC.
+Track status, artists filed under RO (built Fri Dec 4, 8:35 PM PST (04:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Robbie Dupree — Steal Away | last aired 2026-12-05 01:23 | normal pick from 2026-12-06 13:23 | request from 2026-12-05 21:23
@@ -18,7 +18,7 @@ OK   ROSALÍA — Berghain | last aired 2026-11-05 04:35 | normal pick now | req
 OK   ROSALÍA — MALAMENTE (Cap.1: Augurio) | last aired 2026-11-22 14:21 | normal pick now | request now
 OK   Roseanna Vitro — If I Didn't Have You (If I Didn't Have You) | last aired 2026-11-12 12:44 | normal pick now | request now
 OK   Roxette — See Me | last aired 2026-11-10 05:46 | normal pick now | request now
-WAIT Roxette — The Look | last aired 2026-12-03 16:32 | normal pick from 2026-12-05 04:32 | request now
+OK   Roxette — The Look | last aired 2026-12-03 16:32 | normal pick now | request now
 OK   Roxy Music — Bitter Sweet (Remastered 1999) | last aired 2026-11-20 05:59 | normal pick now | request now
 OK   Roy Ayers Ubiquity — Everybody Loves The Sunshine | last aired 2026-12-02 06:43 | normal pick now | request now
 OK   Roy Orbison — Oh, Pretty Woman | last aired 2026-12-03 08:37 | normal pick now | request now
