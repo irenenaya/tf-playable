@@ -1,7 +1,7 @@
-Track status, song titles filed under JU (built Sat Dec 5, 6:25 AM PST (14:25 UTC)). Times in UTC.
+Track status, song titles filed under JU (built Sat Dec 5, 6:35 AM PST (14:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Jump (2015 Remaster) — Van Halen | last aired 2026-12-01 17:05 | normal pick now | request now
+WAIT Jump (2015 Remaster) — Van Halen | last aired 2026-12-05 14:25 | normal pick from 2026-12-07 02:25 | request from 2026-12-06 10:25
 OK   Jump Jive An' Wail (Album Version) — The Brian Setzer Orchestra | last aired 2026-11-30 13:44 | normal pick now | request now
 OK   Jump, Jive, An' Wail (Remastered) — Louis Prima | last aired 2026-11-28 20:56 | normal pick now | request now
 OK   Just a Candle — Wax Tailor | last aired 2026-11-29 20:12 | normal pick now | request now
