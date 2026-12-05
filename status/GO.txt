@@ -1,10 +1,10 @@
-Track status, artists filed under GO (built Sat Dec 5, 7:15 AM PST (15:15 UTC)). Times in UTC.
+Track status, artists filed under GO (built Sat Dec 5, 7:25 AM PST (15:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go_A — SHUM | last aired 2026-12-01 21:10 | normal pick now | request now
 OK   GoGo Penguin — Hopopono | last aired 2026-12-03 10:26 | normal pick now | request now
 WAIT GoGo Penguin — Raven | last aired 2026-12-05 14:41 | normal pick from 2026-12-07 14:41 | request from 2026-12-07 14:41
-WAIT Golden Earring — Radar Love | last aired 2026-12-04 03:17 | normal pick from 2026-12-05 15:17 | request now
+OK   Golden Earring — Radar Love | last aired 2026-12-04 03:17 | normal pick now | request now
 WAIT Goldmund — Threnody | last aired 2026-12-05 07:47 | normal pick from 2026-12-07 07:47 | request from 2026-12-07 07:47
 OK   Gonzales — Gogol | last aired 2026-11-29 03:12 | normal pick now | request now
 OK   Gordon Lightfoot — Wherefore and Why (LP Version) | last aired 2026-11-29 02:54 | normal pick now | request now
