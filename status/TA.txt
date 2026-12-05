@@ -1,8 +1,8 @@
-Track status, artists filed under TA (built Sat Dec 5, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, artists filed under TA (built Sat Dec 5, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Tabu — Dobra Vila | last aired 2026-11-21 16:32 | normal pick now | request now
-WAIT Taeko Onuki — 4:00 A.M. | last aired 2026-12-05 11:10 | normal pick from 2026-12-06 23:10 | request from 2026-12-06 07:10
+WAIT Taeko Onuki — 4:00 A.M. | last aired 2026-12-05 11:11 | normal pick from 2026-12-07 11:11 | request from 2026-12-07 11:11
 WAIT Takako Mamiya — LOVE TRIP | last aired 2026-12-04 14:26 | normal pick from 2026-12-06 14:26 | request from 2026-12-06 14:26
 WAIT Takako Mamiya — Nagisade Dance | last aired 2026-12-05 04:44 | normal pick from 2026-12-06 16:44 | request from 2026-12-06 00:44
 OK   Talk Talk — After The Flood | last aired 2026-11-29 10:22 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Talk Talk — New Grass | last aired 2026-11-23 07:25 | normal pick now | r
 OK   Talk Talk — Such a Shame (1997 Remaster) | last aired 2026-11-19 20:54 | normal pick now | request now
 OK   Talking Heads — Psycho Killer | last aired 2026-11-18 01:23 | normal pick now | request now
 WAIT Talking Heads — This Must Be the Place (Naive Melody) (2005 Remastered LP Version) | last aired 2026-12-03 16:00 | normal pick from 2026-12-05 16:00 | request from 2026-12-05 16:00
-WAIT Tamara Živković — Nova Zora (Eurovision 2026) | last aired 2026-12-04 00:00 | normal pick from 2026-12-05 12:00 | request now
+OK   Tamara Živković — Nova Zora (Eurovision 2026) | last aired 2026-12-04 00:00 | normal pick now | request now
 WAIT Tame Impala — Is It True | last aired 2026-12-04 17:31 | normal pick from 2026-12-06 05:31 | request from 2026-12-05 13:31
 WAIT Tame Impala — The Less I Know The Better | last aired 2026-12-05 04:33 | normal pick from 2026-12-07 04:33 | request from 2026-12-07 04:33
 OK   Tammy Wynette — Stand By Your Man (Album Version) | last aired 2026-12-02 14:12 | normal pick now | request now

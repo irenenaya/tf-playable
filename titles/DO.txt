@@ -1,8 +1,8 @@
-Track status, song titles filed under DO (built Sat Dec 5, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, song titles filed under DO (built Sat Dec 5, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (Don't Fear) The Reaper — Blue Öyster Cult | last aired 2026-11-22 04:08 | normal pick now | request now
-WAIT Do I Wanna Know? — Arctic Monkeys | last aired 2026-12-03 12:47 | normal pick from 2026-12-05 12:47 | request from 2026-12-05 12:47
+OK   Do I Wanna Know? — Arctic Monkeys | last aired 2026-12-03 12:47 | normal pick now | request now
 OK   Do It — Underscores | last aired 2026-11-21 11:05 | normal pick now | request now
 OK   Do Not Disturb — Halestorm | last aired 2026-11-27 01:26 | normal pick now | request now
 OK   Dobra Vila — Tabu | last aired 2026-11-21 16:32 | normal pick now | request now
