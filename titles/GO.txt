@@ -1,4 +1,4 @@
-Track status, song titles filed under GO (built Sat Dec 5, 1:05 PM PST (21:05 UTC)). Times in UTC.
+Track status, song titles filed under GO (built Sat Dec 5, 1:15 PM PST (21:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Go Home — Stevie Wonder | last aired 2026-12-05 10:50 | normal pick from 2026-12-06 22:50 | request from 2026-12-06 06:50
@@ -20,7 +20,7 @@ OK   Good Times (2018 Remaster) — Chic | last aired 2026-11-28 15:43 | normal 
 WAIT Good Vibrations (Stereo/Remastered 2012) — The Beach Boys | last aired 2026-12-04 17:19 | normal pick from 2026-12-06 17:19 | request from 2026-12-06 17:19
 OK   Goodbye (Live) — toe | last aired 2026-11-25 20:57 | normal pick now | request now
 WAIT Goodbye Horses - Single — Q Lazzarus | last aired 2026-12-05 11:25 | normal pick from 2026-12-06 23:25 | request from 2026-12-06 07:25
-OK   Goodbye Pork Pie Hat (Album Version) — Charles Mingus | last aired 2026-11-26 10:25 | normal pick now | request now
+WAIT Goodbye Pork Pie Hat (Album Version) — Charles Mingus | last aired 2026-12-05 21:11 | normal pick from 2026-12-07 09:11 | request from 2026-12-06 17:11
 OK   Goodnight Ladies — Lou Reed | last aired 2026-12-03 14:34 | normal pick now | request now
 OK   Goodnight Tonight (Single Version) — Wings | last aired 2026-11-27 13:54 | normal pick now | request now
 OK   Gorecki — Lamb | last aired 2026-11-26 11:19 | normal pick now | request now
