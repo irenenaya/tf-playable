@@ -1,9 +1,9 @@
-Track status, artists filed under ST (built Fri Dec 4, 11:55 PM PST (07:55 UTC Sat)). Times in UTC.
+Track status, artists filed under ST (built Sat Dec 5, 12:05 AM PST (08:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-11-30 03:56 | normal pick now | request now
 OK   Stan Bush — The Touch | last aired 2026-12-02 01:21 | normal pick now | request now
-WAIT Stan Getz — Corcovado (Quiet Nights Of Quiet Stars) | last aired 2026-12-05 06:38 | normal pick from 2026-12-07 06:38 | request from 2026-12-07 06:38
+WAIT Stan Getz — Corcovado (Quiet Nights Of Quiet Stars) | last aired 2026-12-05 06:39 | normal pick from 2026-12-07 06:39 | request from 2026-12-07 06:39
 OK   Stardust — Music Sounds Better With You | last aired 2026-11-28 05:49 | normal pick now | request now
 OK   Stars of the Lid — Requiem for Dying Mothers, Pt. 1 | last aired 2026-12-03 06:45 | normal pick now | request now
 OK   Stars of the Lid — Requiem for Dying Mothers, Pt. 2 | last aired 2026-12-03 07:22 | normal pick now | request now
@@ -16,7 +16,7 @@ OK   Steely Dan — Kid Charlemagne | last aired 2026-12-02 04:49 | normal pick 
 OK   Steely Dan — Peg | last aired 2026-12-03 02:48 | normal pick now | request now
 OK   Steely Dan — Time Out Of Mind | last aired 2026-12-01 19:02 | normal pick now | request now
 OK   Steve Miller Band — The Joker | last aired 2026-11-28 06:21 | normal pick now | request now
-WAIT Steve Roach — Living the Dream | last aired 2026-12-05 07:04 | normal pick from 2026-12-06 19:04 | request from 2026-12-06 03:04
+WAIT Steve Roach — Living the Dream | last aired 2026-12-05 07:05 | normal pick from 2026-12-06 19:05 | request from 2026-12-06 03:05
 OK   Stevie Ray Vaughan & Double Trouble — Pride and Joy | last aired 2026-11-23 19:31 | normal pick now | request now
 OK   Stevie Ray Vaughan & Double Trouble — Riviera Paradise | last aired 2026-11-28 05:09 | normal pick now | request now
 OK   Stevie Wonder — As | last aired 2026-11-30 22:28 | normal pick now | request now
