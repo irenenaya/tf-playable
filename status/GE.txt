@@ -1,4 +1,4 @@
-Track status, artists filed under GE (built Sat Dec 5, 9:25 AM PST (17:25 UTC)). Times in UTC.
+Track status, artists filed under GE (built Sat Dec 5, 9:35 AM PST (17:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Geese — Cowboy Nudes | last aired 2026-11-08 03:17 | normal pick now | request now
@@ -16,5 +16,5 @@ WAIT Geraint Watkins — At Last | last aired 2026-12-04 13:53 | normal pick fro
 OK   Gerry Rafferty — Baker Street | last aired 2026-11-28 15:17 | normal pick now | request now
 OK   Gerry Rafferty — Right Down the Line | last aired 2026-12-03 20:37 | normal pick now | request now
 OK   Gesu No Kiwami Otome — Revenge of Instinct | last aired 2026-12-02 03:51 | normal pick now | request now
-WAIT gesunokiwamiotome — watashi igai watashi ja naino | last aired 2026-12-04 05:32 | normal pick from 2026-12-05 17:32 | request now
+OK   gesunokiwamiotome — watashi igai watashi ja naino | last aired 2026-12-04 05:32 | normal pick now | request now
 WAIT Getatchèw Mèkurya — Shellela | last aired 2026-12-04 15:28 | normal pick from 2026-12-06 03:28 | request now
