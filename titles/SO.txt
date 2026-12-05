@@ -1,4 +1,4 @@
-Track status, song titles filed under SO (built Fri Dec 4, 7:25 PM PST (03:25 UTC Sat)). Times in UTC.
+Track status, song titles filed under SO (built Fri Dec 4, 7:35 PM PST (03:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Solidarity Forever — Pete Seeger | last aired 2026-12-01 22:55 | normal p
 WAIT Solitude — Geoffrey Oryema | last aired 2026-12-05 00:42 | normal pick from 2026-12-06 12:42 | request from 2026-12-05 20:42
 WAIT Some Place We Called Home — Piotr Musial | last aired 2026-12-04 18:22 | normal pick from 2026-12-06 06:22 | request from 2026-12-05 14:22
 OK   Somebody Else — The 1975 | last aired 2026-11-22 23:51 | normal pick now | request now
-WAIT Somebody to Love (Album Version) — George Michael | last aired 2026-12-03 15:26 | normal pick from 2026-12-05 03:26 | request now
+OK   Somebody to Love (Album Version) — George Michael | last aired 2026-12-03 15:26 | normal pick now | request now
 WAIT Somebody To Love — Queen | last aired 2026-12-05 02:33 | normal pick from 2026-12-06 14:33 | request from 2026-12-05 22:33
 WAIT Someone Somewhere (In Summertime) — Simple Minds | last aired 2026-12-04 01:57 | normal pick from 2026-12-06 01:57 | request from 2026-12-06 01:57
 WAIT Something About Us — Daft Punk | last aired 2026-12-03 09:49 | normal pick from 2026-12-05 09:49 | request from 2026-12-05 09:49
