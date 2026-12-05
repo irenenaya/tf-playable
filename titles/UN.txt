@@ -1,10 +1,10 @@
-Track status, song titles filed under UN (built Sat Dec 5, 11:35 AM PST (19:35 UTC)). Times in UTC.
+Track status, song titles filed under UN (built Sat Dec 5, 11:45 AM PST (19:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Universal — Blur | last aired 2026-12-03 02:32 | normal pick now | request now
 OK   Un-Break My Heart — Toni Braxton | last aired 2026-11-29 18:13 | normal pick now | request now
 OK   Unbelievable — EMF | last aired 2026-11-21 14:23 | normal pick now | request now
-OK   Under Pressure (Remastered 2011) — Queen | last aired 2026-12-04 01:14 | normal pick now | request now
+WAIT Under Pressure (Remastered 2011) — Queen | last aired 2026-12-05 19:38 | normal pick from 2026-12-07 07:38 | request from 2026-12-06 15:38
 OK   Under The Ivy — Kate Bush | last aired 2026-11-28 06:53 | normal pick now | request now
 WAIT Under The Pressure — The War On Drugs | last aired 2026-12-04 23:24 | normal pick from 2026-12-06 11:24 | request now
 OK   Underwater Love — Smoke City | last aired 2026-11-27 16:35 | normal pick now | request now
