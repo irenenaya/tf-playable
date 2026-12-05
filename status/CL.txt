@@ -1,4 +1,4 @@
-Track status, artists filed under CL (built Sat Dec 5, 12:05 AM PST (08:05 UTC)). Times in UTC.
+Track status, artists filed under CL (built Sat Dec 5, 12:15 AM PST (08:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Claire Chevallier — Je te veux | last aired 2026-11-20 11:22 | normal pick now | request now
@@ -8,4 +8,4 @@ OK   Claudio Constantini — Noctilune No. 1 (Bandoneon Solo) | last aired 2026-
 WAIT Club Nouveau — Lean On Me | last aired 2026-12-04 21:56 | normal pick from 2026-12-06 09:56 | request from 2026-12-05 17:56
 OK   The Clash — London Calling | last aired 2026-11-30 08:57 | normal pick now | request now
 OK   The Clash — Should I Stay or Should I Go (Remastered) | last aired 2026-12-01 04:11 | normal pick now | request now
-WAIT The Click Five — Just the Girl (Album Version) | last aired 2026-12-03 20:08 | normal pick from 2026-12-05 08:08 | request now
+OK   The Click Five — Just the Girl (Album Version) | last aired 2026-12-03 20:08 | normal pick now | request now
