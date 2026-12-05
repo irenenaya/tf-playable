@@ -1,4 +1,4 @@
-Track status, song titles filed under RE (built Sat Dec 5, 7:05 AM PST (15:05 UTC)). Times in UTC.
+Track status, song titles filed under RE (built Sat Dec 5, 7:15 AM PST (15:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Reality (Extrait de "La boum") — Richard Sanderson | last aired 2026-11-17 11:32 | normal pick now | request now
@@ -17,6 +17,6 @@ WAIT Resist The Force — Predatory Meerkats | last aired 2026-12-05 12:55 | nor
 WAIT Retrograde — James Blake | last aired 2026-12-04 22:58 | normal pick from 2026-12-06 22:58 | request from 2026-12-06 22:58
 OK   Revenge of Instinct — Gesu No Kiwami Otome | last aired 2026-12-02 03:51 | normal pick now | request now
 OK   Revolution 9 (Remastered 2009) — The Beatles | last aired 2026-11-09 21:05 | normal pick now | request now
-OK   Reward — THE TEARDROP EXPLODES | last aired 2026-11-19 22:18 | normal pick now | request now
+WAIT Reward — THE TEARDROP EXPLODES | last aired 2026-12-05 15:02 | normal pick from 2026-12-07 03:02 | request from 2026-12-06 11:02
 OK   Rewind — Wonder Girls | last aired 2026-11-20 22:03 | normal pick now | request now
 OK   Réu Confesso — Tim Maia | last aired 2026-12-03 21:24 | normal pick now | request now
