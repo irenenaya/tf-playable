@@ -1,8 +1,8 @@
-Track status, song titles filed under SL (built Fri Dec 4, 7:35 PM PST (03:35 UTC Sat)). Times in UTC.
+Track status, song titles filed under SL (built Fri Dec 4, 7:45 PM PST (03:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Slave To The Rhythm (Hot Blooded Version) — Grace Jones | last aired 2026-11-28 03:24 | normal pick now | request now
-OK   Sledgehammer — Peter Gabriel | last aired 2026-11-28 23:46 | normal pick now | request now
+WAIT Sledgehammer — Peter Gabriel | last aired 2026-12-05 03:40 | normal pick from 2026-12-06 15:40 | request from 2026-12-05 23:40
 OK   Sleep Dealer — Oneohtrix Point Never | last aired 2026-12-02 17:34 | normal pick now | request now
 WAIT Sleepwalker — Akiaura | last aired 2026-12-04 23:59 | normal pick from 2026-12-06 11:59 | request from 2026-12-05 19:59
 WAIT Slide Away — Michael Hutchence | last aired 2026-12-05 02:42 | normal pick from 2026-12-06 14:42 | request from 2026-12-05 22:42
