@@ -1,8 +1,8 @@
-Track status, song titles filed under IN (built Sat Dec 5, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, song titles filed under IN (built Sat Dec 5, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   I Need You More and More (Remastered) — Antonio Campo | last aired 2026-12-01 07:42 | normal pick now | request now
-OK   In A Sentimental Mood — Duke Ellington | last aired 2026-12-03 05:19 | normal pick now | request now
+WAIT In A Sentimental Mood — Duke Ellington | last aired 2026-12-05 17:01 | normal pick from 2026-12-07 17:01 | request from 2026-12-07 17:01
 OK   In Clover — Joywave | last aired 2026-12-03 01:59 | normal pick now | request now
 OK   In My Heart — Moby | last aired 2026-11-30 04:30 | normal pick now | request now
 OK   In Orbit — Evergrey | last aired 2026-11-21 05:44 | normal pick now | request now
