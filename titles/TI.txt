@@ -1,4 +1,4 @@
-Track status, song titles filed under TI (built Sat Dec 5, 3:35 PM PST (23:35 UTC)). Times in UTC.
+Track status, song titles filed under TI (built Sat Dec 5, 3:45 PM PST (23:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Time Is Now — Moloko | last aired 2026-12-04 04:11 | normal pick now | request now
@@ -12,5 +12,5 @@ WAIT Time Out Of Mind — Steely Dan | last aired 2026-12-05 21:28 | normal pick
 OK   Time to Pretend (Album Version) — MGMT | last aired 2026-12-02 20:48 | normal pick now | request now
 OK   Tip Toe Thru' the Tulips with Me (Single Version) — Tiny Tim | last aired 2026-11-09 21:32 | normal pick now | request now
 WAIT Tipping Point — Megadeth | last aired 2026-12-05 14:37 | normal pick from 2026-12-07 02:37 | request from 2026-12-06 10:37
-OK   TIT FOR TAT — Tate McRae | last aired 2026-11-15 03:30 | normal pick now | request now
+WAIT TIT FOR TAT — Tate McRae | last aired 2026-12-05 23:37 | normal pick from 2026-12-07 11:37 | request from 2026-12-06 19:37
 WAIT Tizita — Aster Aweke | last aired 2026-12-05 02:47 | normal pick from 2026-12-06 14:47 | request now
