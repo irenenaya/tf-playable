@@ -1,4 +1,4 @@
-Track status, artists filed under GO (built Sat Dec 5, 10:05 AM PST (18:05 UTC)). Times in UTC.
+Track status, artists filed under GO (built Sat Dec 5, 10:15 AM PST (18:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go_A — SHUM | last aired 2026-12-01 21:10 | normal pick now | request now
@@ -17,5 +17,5 @@ OK   Gorillaz — Rock the House | last aired 2026-11-18 01:19 | normal pick now
 OK   Gorillaz — Souk Eye | last aired 2026-12-01 00:41 | normal pick now | request now
 WAIT Gorillaz — The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired 2026-12-05 11:58 | normal pick from 2026-12-06 23:58 | request from 2026-12-06 07:58
 OK   Gotan Project — Queremos paz | last aired 2026-11-29 02:35 | normal pick now | request now
-OK   Gotan Project — Santa María (del Buen Ayre) | last aired 2026-12-02 23:38 | normal pick now | request now
+WAIT Gotan Project — Santa María (del Buen Ayre) | last aired 2026-12-05 18:09 | normal pick from 2026-12-07 06:09 | request from 2026-12-06 14:09
 OK   The Good, The Bad & The Queen — History Song | last aired 2026-11-29 02:57 | normal pick now | request now
