@@ -1,4 +1,4 @@
-Track status, song titles filed under CR (built Sat Dec 5, 6:15 AM PST (14:15 UTC)). Times in UTC.
+Track status, song titles filed under CR (built Sat Dec 5, 6:25 AM PST (14:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cranes in the Sky — Solange | last aired 2026-12-03 04:26 | normal pick now | request now
@@ -12,4 +12,4 @@ WAIT Crockett's Theme — Jan Hammer | last aired 2026-12-03 19:39 | normal pick
 OK   Cross Road Blues — Robert Johnson | last aired 2026-12-01 18:21 | normal pick now | request now
 OK   Cruel Summer — Taylor Swift | last aired 2026-12-03 19:36 | normal pick now | request now
 OK   Crumbling Castle — King Gizzard & The Lizard Wizard | last aired 2026-11-25 23:20 | normal pick now | request now
-WAIT Cry Me A River — Julie London | last aired 2026-12-03 14:17 | normal pick from 2026-12-05 14:17 | request from 2026-12-05 14:17
+OK   Cry Me A River — Julie London | last aired 2026-12-03 14:17 | normal pick now | request now
