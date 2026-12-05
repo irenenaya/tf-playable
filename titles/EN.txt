@@ -1,10 +1,10 @@
-Track status, song titles filed under EN (built Sat Dec 5, 3:15 PM PST (23:15 UTC)). Times in UTC.
+Track status, song titles filed under EN (built Sat Dec 5, 3:25 PM PST (23:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   En La Ciudad De La Furia (MTV Unplugged) — Soda Stereo | last aired 2026-11-24 17:08 | normal pick now | request now
 OK   End of Beginning — Djo | last aired 2026-11-22 18:30 | normal pick now | request now
 OK   End Of The Road (Album Version) — Boyz II Men | last aired 2026-11-29 04:17 | normal pick now | request now
-WAIT Endgame — R.E.M. | last aired 2026-12-04 11:25 | normal pick from 2026-12-05 23:25 | request now
+OK   Endgame — R.E.M. | last aired 2026-12-04 11:25 | normal pick now | request now
 OK   Endless Summer — Fennesz | last aired 2026-11-30 01:25 | normal pick now | request now
 WAIT energy flow — Ryuichi Sakamoto | last aired 2026-12-05 05:12 | normal pick from 2026-12-06 17:12 | request from 2026-12-06 01:12
 WAIT Enjoy the Silence — Depeche Mode | last aired 2026-12-04 16:48 | normal pick from 2026-12-06 16:48 | request from 2026-12-06 16:48
