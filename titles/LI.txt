@@ -1,4 +1,4 @@
-Track status, song titles filed under LI (built Fri Dec 4, 11:25 PM PST (07:25 UTC Sat)). Times in UTC.
+Track status, song titles filed under LI (built Fri Dec 4, 11:35 PM PST (07:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Li Beirut (after Joaquín Rodrigo) — Karim Sulayman | last aired 2026-11-27 13:24 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Libertango (Arr. Yamamoto for Piano 4-Hands) — Beatrice Rana | last aired
 WAIT Libertango — Al Di Meola | last aired 2026-12-05 04:48 | normal pick from 2026-12-06 16:48 | request from 2026-12-06 00:48
 OK   Libertango — Rodrigo y Gabriela | last aired 2026-11-22 10:34 | normal pick now | request now
 WAIT Libertango — Yo-Yo Ma | last aired 2026-12-04 16:45 | normal pick from 2026-12-06 04:45 | request from 2026-12-05 12:45
-WAIT Lid — Christian Löffler | last aired 2026-12-04 11:33 | normal pick from 2026-12-05 23:33 | request from 2026-12-05 07:33
+WAIT Lid — Christian Löffler | last aired 2026-12-04 11:33 | normal pick from 2026-12-05 23:33 | request now
 WAIT Life Is Strange — Lord Huron | last aired 2026-12-05 00:17 | normal pick from 2026-12-07 00:17 | request from 2026-12-07 00:17
 WAIT Life Is Sweet — Maria McKee | last aired 2026-12-05 03:28 | normal pick from 2026-12-07 03:28 | request from 2026-12-07 03:28
 WAIT Life Itself — Glass Animals | last aired 2026-12-04 12:59 | normal pick from 2026-12-06 00:59 | request from 2026-12-05 08:59
