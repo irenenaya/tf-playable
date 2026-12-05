@@ -1,4 +1,4 @@
-Track status, artists filed under GR (built Sat Dec 5, 12:45 PM PST (20:45 UTC)). Times in UTC.
+Track status, artists filed under GR (built Sat Dec 5, 12:55 PM PST (20:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   G.Rag & die Landlergschwister — Odessa | last aired 2026-11-10 16:56 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Grateful Dead — Eyes of the World | last aired 2026-12-02 02:31 | normal 
 OK   Green Day — American Idiot (Album Version) | last aired 2026-12-03 18:25 | normal pick now | request now
 OK   Greg Shilling — Shampoo | last aired 2026-12-02 00:54 | normal pick now | request now
 OK   Gregory Alan Isakov — Big Black Car | last aired 2026-11-28 03:03 | normal pick now | request now
-OK   Grethe & Jørgen Ingmann — Dansevise | last aired 2026-12-01 15:22 | normal pick now | request now
+WAIT Grethe & Jørgen Ingmann — Dansevise | last aired 2026-12-05 20:44 | normal pick from 2026-12-07 08:44 | request from 2026-12-06 16:44
 OK   Grimes — Oblivion | last aired 2026-12-01 17:29 | normal pick now | request now
 OK   Groove Armada — At the River | last aired 2026-11-30 22:59 | normal pick now | request now
 OK   Groove Armada — Madder | last aired 2026-12-01 10:00 | normal pick now | request now
