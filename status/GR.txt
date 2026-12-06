@@ -1,4 +1,4 @@
-Track status, artists filed under GR (built Sat Dec 5, 4:05 PM PST (00:05 UTC Sun)). Times in UTC.
+Track status, artists filed under GR (built Sat Dec 5, 4:15 PM PST (00:15 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT G.Rag & die Landlergschwister — Odessa | last aired 2026-12-05 22:42 | normal pick from 2026-12-07 10:42 | request from 2026-12-06 18:42
@@ -6,7 +6,7 @@ OK   Grace Jones — I've Seen That Face Before (Libertango) | last aired 2026-1
 OK   Grace Jones — Slave To The Rhythm (Hot Blooded Version) | last aired 2026-11-28 03:24 | normal pick now | request now
 OK   Grand Corps Malade — Mais je t'aime | last aired 2026-11-28 03:11 | normal pick now | request now
 OK   Grateful Dead — Eyes of the World | last aired 2026-12-02 02:31 | normal pick now | request now
-OK   Green Day — American Idiot (Album Version) | last aired 2026-12-03 18:25 | normal pick now | request now
+WAIT Green Day — American Idiot (Album Version) | last aired 2026-12-06 00:06 | normal pick from 2026-12-08 00:06 | request from 2026-12-08 00:06
 OK   Greg Shilling — Shampoo | last aired 2026-12-02 00:54 | normal pick now | request now
 OK   Gregory Alan Isakov — Big Black Car | last aired 2026-11-28 03:03 | normal pick now | request now
 WAIT Grethe & Jørgen Ingmann — Dansevise | last aired 2026-12-05 20:44 | normal pick from 2026-12-07 08:44 | request from 2026-12-06 16:44

@@ -1,4 +1,4 @@
-Track status, artists filed under BL (built Sat Dec 5, 4:05 PM PST (00:05 UTC Sun)). Times in UTC.
+Track status, artists filed under BL (built Sat Dec 5, 4:15 PM PST (00:15 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Black Sabbath — Paranoid | last aired 2026-12-04 01:49 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Blake Shelton — Austin | last aired 2026-11-23 13:25 | normal pick now | 
 OK   Blank & Jones — Get Down (Rediscovered) | last aired 2026-11-19 17:11 | normal pick now | request now
 OK   Bleachers — I Wanna Get Better | last aired 2026-12-03 15:22 | normal pick now | request now
 OK   Blind Guardian — Mirror Mirror (Remastered 2007) | last aired 2026-12-03 17:34 | normal pick now | request now
-OK   blink-182 — All The Small Things | last aired 2026-12-02 21:37 | normal pick now | request now
+WAIT blink-182 — All The Small Things | last aired 2026-12-06 00:09 | normal pick from 2026-12-07 12:09 | request from 2026-12-06 20:09
 WAIT Blondie — Call Me | last aired 2026-12-05 14:03 | normal pick from 2026-12-07 02:03 | request from 2026-12-06 10:03
 OK   Bloodhound Gang — Mope (Album Version) | last aired 2026-12-01 00:21 | normal pick now | request now
 WAIT Blossom Dearie — It Amazes Me | last aired 2026-12-04 15:53 | normal pick from 2026-12-06 03:53 | request now
