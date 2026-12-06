@@ -1,4 +1,4 @@
-Track status, song titles filed under BL (built Sun Dec 6, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, song titles filed under BL (built Sun Dec 6, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Black Diamond — Stratovarius | last aired 2026-12-03 01:00 | normal pick now | request now
@@ -27,5 +27,5 @@ OK   Blue Monday (2016 Remaster) — New Order | last aired 2026-11-28 23:38 | n
 OK   Blue Moon Of Kentucky — Bill Monroe & His Blue Grass Boys | last aired 2026-11-29 23:55 | normal pick now | request now
 OK   Blue Room (Live) — The Orb | last aired 2026-11-25 00:22 | normal pick now | request now
 OK   Blue Velvet — Bobby Vinton | last aired 2026-12-02 06:33 | normal pick now | request now
-WAIT Bluebird — Beach House | last aired 2026-12-06 03:44 | normal pick from 2026-12-08 03:44 | request from 2026-12-08 03:44
+WAIT Bluebird — Beach House | last aired 2026-12-06 09:58 | normal pick from 2026-12-08 09:58 | request from 2026-12-08 09:58
 WAIT The Blower's Daughter — Damien Rice | last aired 2026-12-06 08:50 | normal pick from 2026-12-08 08:50 | request from 2026-12-08 08:50
