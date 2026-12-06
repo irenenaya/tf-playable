@@ -1,8 +1,8 @@
-Track status, song titles filed under MI (built Sun Dec 6, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, song titles filed under MI (built Sun Dec 6, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mice City — Hotel Ugly | last aired 2026-12-03 10:56 | normal pick now | request now
-WAIT Midnight City — M83 | last aired 2026-12-06 05:58 | normal pick from 2026-12-07 17:58 | request from 2026-12-07 01:58
+WAIT Midnight City — M83 | last aired 2026-12-06 05:59 | normal pick from 2026-12-08 05:59 | request from 2026-12-08 05:59
 OK   Midnight On Mars — Ashra | last aired 2026-12-01 01:22 | normal pick now | request now
 OK   Mil Besos — Saindra | last aired 2026-12-02 21:43 | normal pick now | request now
 OK   Milonga Del Angel — Astor Piazzolla | last aired 2026-11-16 02:44 | normal pick now | request now
