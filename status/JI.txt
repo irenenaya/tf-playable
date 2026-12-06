@@ -1,4 +1,4 @@
-Track status, artists filed under JI (built Sun Dec 6, 11:55 AM PST (19:55 UTC)). Times in UTC.
+Track status, artists filed under JI (built Sun Dec 6, 12:05 PM PST (20:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Jill Scott — Golden | last aired 2026-12-06 02:26 | normal pick from 2026-12-07 14:26 | request from 2026-12-06 22:26
@@ -6,4 +6,4 @@ OK   Jim James — St. James Infirmary | last aired 2026-11-20 22:40 | normal pi
 OK   Jim White — Static on the Radio | last aired 2026-11-23 09:23 | normal pick now | request now
 OK   Jimi Hendrix — Hey Joe (Live At Winterland, San Francisco, CA) | last aired 2026-11-21 14:37 | normal pick now | request now
 OK   Jimi Hendrix — Voodoo Child (Slight Return) | last aired 2026-11-20 01:06 | normal pick now | request now
-WAIT Jimmy Eat World — The Middle | last aired 2026-12-06 00:00 | normal pick from 2026-12-07 12:00 | request from 2026-12-06 20:00
+WAIT Jimmy Eat World — The Middle | last aired 2026-12-06 00:00 | normal pick from 2026-12-07 12:00 | request now
