@@ -1,4 +1,4 @@
-Track status, song titles filed under NO (built Sun Dec 6, 2:05 AM PST (10:05 UTC)). Times in UTC.
+Track status, song titles filed under NO (built Sun Dec 6, 2:15 AM PST (10:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (No One Knows Me) Like the Piano — Sampha | last aired 2026-12-01 10:05 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   No Surrender — Bruce Springsteen | last aired 2026-12-03 15:56 | normal p
 OK   No. 1 Party Anthem — Arctic Monkeys | last aired 2026-12-04 11:12 | normal pick now | request now
 OK   Noctilune No. 1 (Bandoneon Solo) — Claudio Constantini | last aired 2026-11-29 05:45 | normal pick now | request now
 OK   Nocturne in C minor, Op. 48, No. 1 — Olejniczak Janusz | last aired 2026-11-27 11:09 | normal pick now | request now
-WAIT Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 — Daniel Barenboim | last aired 2026-12-04 16:20 | normal pick from 2026-12-06 16:20 | request from 2026-12-06 16:20
+WAIT Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 — Daniel Barenboim | last aired 2026-12-06 10:02 | normal pick from 2026-12-08 10:02 | request from 2026-12-08 10:02
 OK   Nod Scene — Monster Magnet | last aired 2026-11-26 00:03 | normal pick now | request now
 WAIT Northern Sky — Nick Drake | last aired 2026-12-05 20:55 | normal pick from 2026-12-07 20:55 | request from 2026-12-07 20:55
 WAIT Norwegian Reggaeton (feat. Charly Glamour & Gigatron) — Nanowar of Steel | last aired 2026-12-05 18:57 | normal pick from 2026-12-07 06:57 | request from 2026-12-06 14:57
@@ -23,5 +23,5 @@ WAIT Nothing's Gonna Hurt You Baby — Cigarettes After Sex | last aired 2026-12
 WAIT Nothing’s Special — Oneohtrix Point Never | last aired 2026-12-04 23:38 | normal pick from 2026-12-06 11:38 | request now
 OK   Notorious (2010 Remaster) — Duran Duran | last aired 2026-12-03 05:55 | normal pick now | request now
 WAIT Nova Zora (Eurovision 2026) — Tamara Živković | last aired 2026-12-05 20:47 | normal pick from 2026-12-07 08:47 | request from 2026-12-06 16:47
-WAIT November Rain — Guns N' Roses | last aired 2026-12-05 14:11 | normal pick from 2026-12-07 02:11 | request from 2026-12-06 10:11
+WAIT November Rain — Guns N' Roses | last aired 2026-12-05 14:11 | normal pick from 2026-12-07 02:11 | request now
 WAIT Novi Val — Joker Out | last aired 2026-12-05 20:37 | normal pick from 2026-12-07 08:37 | request from 2026-12-06 16:37
