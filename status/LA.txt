@@ -1,11 +1,11 @@
-Track status, artists filed under LA (built Sun Dec 6, 8:25 AM PST (16:25 UTC)). Times in UTC.
+Track status, artists filed under LA (built Sun Dec 6, 8:35 AM PST (16:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   La Fenice — Le Chant des oiseaux | last aired 2026-11-26 11:56 | normal pick now | request now
 OK   La Rappresentante di Lista — Ciao Ciao | last aired 2026-12-03 22:44 | normal pick now | request now
 OK   Lace — risk | last aired 2026-11-21 14:57 | normal pick now | request now
 OK   Lady Gaga — Just Dance | last aired 2026-11-28 01:40 | normal pick now | request now
-WAIT Laibach — The Whistleblowers | last aired 2026-12-05 04:30 | normal pick from 2026-12-06 16:30 | request now
+OK   Laibach — The Whistleblowers | last aired 2026-12-05 04:30 | normal pick now | request now
 OK   Laith Al-Deen — Dein Lied | last aired 2026-12-03 20:33 | normal pick now | request now
 WAIT Lamb — Bonfire | last aired 2026-12-06 04:20 | normal pick from 2026-12-08 04:20 | request from 2026-12-08 04:20
 OK   Lamb — Gorecki | last aired 2026-11-26 11:19 | normal pick now | request now
