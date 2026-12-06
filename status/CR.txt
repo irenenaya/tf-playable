@@ -1,10 +1,10 @@
-Track status, artists filed under CR (built Sun Dec 6, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, artists filed under CR (built Sun Dec 6, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Crazy Town — Butterfly | last aired 2026-10-21 04:21 | normal pick now | request now
 OK   Creed — With Arms Wide Open | last aired 2026-12-04 00:14 | normal pick now | request now
 OK   Creedence Clearwater Revival — Bad Moon Rising (Remastered 1985) | last aired 2026-12-02 01:45 | normal pick now | request now
-OK   Creedence Clearwater Revival — Cotton Fields | last aired 2026-12-03 15:14 | normal pick now | request now
+WAIT Creedence Clearwater Revival — Cotton Fields | last aired 2026-12-06 16:56 | normal pick from 2026-12-08 04:56 | request from 2026-12-07 12:56
 WAIT Crosby, Stills, Nash & Young — Helpless | last aired 2026-12-05 06:18 | normal pick from 2026-12-07 06:18 | request from 2026-12-07 06:18
 WAIT Crowded House — Don't Dream It's Over | last aired 2026-12-06 09:28 | normal pick from 2026-12-07 21:28 | request from 2026-12-07 05:28
 OK   The Cramps — Goo Goo Muck | last aired 2026-11-23 02:08 | normal pick now | request now
