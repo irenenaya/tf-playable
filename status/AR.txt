@@ -1,4 +1,4 @@
-Track status, artists filed under AR (built Sat Dec 5, 5:55 PM PST (01:55 UTC Sun)). Times in UTC.
+Track status, artists filed under AR (built Sat Dec 5, 6:05 PM PST (02:05 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Arcadia — The Promise (2010 Remaster) | last aired 2026-11-29 09:25 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Arctic Monkeys — Do I Wanna Know? | last aired 2026-12-03 12:47 | normal 
 WAIT Arctic Monkeys — Fake Tales Of San Francisco | last aired 2026-12-06 00:31 | normal pick from 2026-12-07 12:31 | request from 2026-12-06 20:31
 OK   Arctic Monkeys — No. 1 Party Anthem | last aired 2026-12-04 11:12 | normal pick now | request now
 WAIT Aretha Franklin — Day Dreaming (Album Version) | last aired 2026-12-05 10:36 | normal pick from 2026-12-07 10:36 | request from 2026-12-07 10:36
-OK   Aretha Franklin — I Say a Little Prayer | last aired 2026-12-03 02:44 | normal pick now | request now
+WAIT Aretha Franklin — I Say a Little Prayer | last aired 2026-12-06 02:01 | normal pick from 2026-12-08 02:01 | request from 2026-12-08 02:01
 OK   Aretha Franklin — Precious Lord (Take My Hand) (Part One) | last aired 2026-12-04 12:22 | normal pick now | request now
 WAIT Aretha Franklin — Rock Steady (Album Version) | last aired 2026-12-05 00:35 | normal pick from 2026-12-06 12:35 | request now
 OK   Aretha Franklin — Wholy Holy | last aired 2026-11-29 18:24 | normal pick now | request now
