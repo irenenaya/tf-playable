@@ -1,7 +1,7 @@
-Track status, song titles filed under MR (built Sat Dec 5, 4:25 PM PST (00:25 UTC Sun)). Times in UTC.
+Track status, song titles filed under MR (built Sat Dec 5, 4:35 PM PST (00:35 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Mr. Blue Sky — Electric Light Orchestra | last aired 2026-12-04 00:26 | normal pick from 2026-12-06 00:26 | request from 2026-12-06 00:26
+OK   Mr. Blue Sky — Electric Light Orchestra | last aired 2026-12-04 00:26 | normal pick now | request now
 OK   Mr. Brightside — The Killers | last aired 2026-12-02 14:05 | normal pick now | request now
 OK   Mr. Roboto — Styx | last aired 2026-11-27 08:14 | normal pick now | request now
 OK   Mr. Sandman — The Chordettes | last aired 2026-11-28 17:02 | normal pick now | request now
