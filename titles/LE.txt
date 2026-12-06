@@ -1,11 +1,11 @@
-Track status, song titles filed under LE (built Sat Dec 5, 8:35 PM PST (04:35 UTC Sun)). Times in UTC.
+Track status, song titles filed under LE (built Sat Dec 5, 8:45 PM PST (04:45 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Le Chant des oiseaux — La Fenice | last aired 2026-11-26 11:56 | normal pick now | request now
 OK   Le Coeur — Thievery Corporation | last aired 2026-12-04 03:47 | normal pick now | request now
 OK   Le onde — Chris Snelling | last aired 2026-11-16 07:07 | normal pick now | request now
 OK   Le Pianiste de Varsovie — Gilbert Bécaud | last aired 2026-12-03 12:33 | normal pick now | request now
-WAIT Le vent nous portera — Sophie Hunger | last aired 2026-12-04 16:36 | normal pick from 2026-12-06 04:36 | request now
+OK   Le vent nous portera — Sophie Hunger | last aired 2026-12-04 16:36 | normal pick now | request now
 WAIT Lean On Me — Club Nouveau | last aired 2026-12-04 21:56 | normal pick from 2026-12-06 09:56 | request now
 OK   leavemealone — Fred again.. | last aired 2026-12-03 01:55 | normal pick now | request now
 OK   Leaves — Ben&Ben | last aired 2026-12-04 12:54 | normal pick now | request now
