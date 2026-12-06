@@ -1,21 +1,21 @@
-Track status, artists filed under LE (built Sun Dec 6, 4:55 AM PST (12:55 UTC)). Times in UTC.
+Track status, artists filed under LE (built Sun Dec 6, 5:05 AM PST (13:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-11-27 22:17 | normal pick now | request now
 OK   Lebanon Hanover — Babes of the 80s (She Past Away) | last aired 2026-11-18 17:27 | normal pick now | request now
 OK   Led Zeppelin — Going to California (Remaster) | last aired 2026-12-03 10:06 | normal pick now | request now
-WAIT Led Zeppelin — Over the Hills and Far Away (Remaster) | last aired 2026-12-05 09:15 | normal pick from 2026-12-07 09:15 | request from 2026-12-07 09:15
+WAIT Led Zeppelin — Over the Hills and Far Away (Remaster) | last aired 2026-12-05 09:15 | normal pick from 2026-12-06 21:15 | request now
 WAIT Led Zeppelin — Stairway to Heaven (Remaster) | last aired 2026-12-05 23:52 | normal pick from 2026-12-07 11:52 | request from 2026-12-06 19:52
 WAIT Led Zeppelin — Whole Lotta Love (Remaster) | last aired 2026-12-05 14:57 | normal pick from 2026-12-07 02:57 | request now
 OK   Ledward Kaapana — Salomila (Live) | last aired 2026-12-02 15:06 | normal pick now | request now
 OK   Lemon Jelly — Ramblin' Man | last aired 2026-11-27 22:07 | normal pick now | request now
-WAIT Leon Bridges — Coming Home | last aired 2026-12-06 11:59 | normal pick from 2026-12-08 11:59 | request from 2026-12-08 11:59
+WAIT Leon Bridges — Coming Home | last aired 2026-12-06 12:00 | normal pick from 2026-12-08 12:00 | request from 2026-12-08 12:00
 OK   Leon Larregui — Brillas | last aired 2026-11-26 08:04 | normal pick now | request now
 OK   Leon Larregui — Locos | last aired 2026-12-01 22:35 | normal pick now | request now
 OK   Leonard Bernstein — Candide: Overture | last aired 2026-11-25 15:27 | normal pick now | request now
 OK   Leonard Bernstein — The Rite of Spring (1913 Version) - Le Sacre du Printemps (The Rite of Spring): Les augures printaniers (Danses des adolescentes) [The Augurs of Spring (Dance of the Young Girls)] (1913 Version) | last aired 2026-11-10 02:39 | normal pick now | request now
 OK   Leonard Cohen — Anthem | last aired 2026-11-20 04:41 | normal pick now | request now
-WAIT Leonard Cohen — Avalanche | last aired 2026-12-05 00:58 | normal pick from 2026-12-06 12:58 | request now
+OK   Leonard Cohen — Avalanche | last aired 2026-12-05 00:58 | normal pick now | request now
 OK   Leonard Cohen — Bird on the Wire | last aired 2026-12-03 20:24 | normal pick now | request now
 WAIT Leonard Cohen — Dance Me to the End of Love | last aired 2026-12-05 05:17 | normal pick from 2026-12-07 05:17 | request from 2026-12-07 05:17
 WAIT Leonard Cohen — Famous Blue Raincoat | last aired 2026-12-05 06:59 | normal pick from 2026-12-07 06:59 | request from 2026-12-07 06:59
