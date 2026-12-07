@@ -1,9 +1,9 @@
-Track status, song titles filed under BL (built Mon Dec 7, 3:25 PM PST (23:25 UTC)). Times in UTC.
+Track status, song titles filed under BL (built Mon Dec 7, 3:35 PM PST (23:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Black Diamond — Stratovarius | last aired 2026-12-03 01:00 | normal pick now | request now
 OK   Black Fingernails, Red Wine — Eskimo Joe | last aired 2026-12-04 12:33 | normal pick now | request now
-OK   Black Hole Sun — Soundgarden | last aired 2026-12-03 22:47 | normal pick now | request now
+WAIT Black Hole Sun — Soundgarden | last aired 2026-12-07 23:27 | normal pick from 2026-12-09 11:27 | request from 2026-12-08 19:27
 OK   Black Magic Woman — Percy Faith & His Orchestra | last aired 2026-12-03 15:00 | normal pick now | request now
 WAIT Black Magic Woman — Santana | last aired 2026-12-07 05:42 | normal pick from 2026-12-09 05:42 | request from 2026-12-09 05:42
 WAIT Black Refraction — Tim Hecker | last aired 2026-12-07 10:32 | normal pick from 2026-12-08 22:32 | request from 2026-12-08 06:32

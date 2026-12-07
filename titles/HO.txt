@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Mon Dec 7, 3:25 PM PST (23:25 UTC)). Times in UTC.
+Track status, song titles filed under HO (built Mon Dec 7, 3:35 PM PST (23:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Holding — Grouper | last aired 2026-12-07 07:49 | normal pick from 2026-12-08 19:49 | request from 2026-12-08 03:49
@@ -20,7 +20,7 @@ WAIT Houdini — Dua Lipa | last aired 2026-12-07 21:07 | normal pick from 2026-
 OK   House of the Rising Sun — Erik Grönwall | last aired 2026-11-24 11:53 | normal pick now | request now
 WAIT House Where Nobody Lives — Tom Waits | last aired 2026-12-06 08:46 | normal pick from 2026-12-08 08:46 | request from 2026-12-08 08:46
 OK   How Deep Is The Ocean — Diana Krall | last aired 2026-12-05 11:16 | normal pick now | request now
-WAIT How Do — Sneaker Pimps | last aired 2026-12-07 03:33 | normal pick from 2026-12-08 15:33 | request from 2026-12-07 23:33
+WAIT How Do — Sneaker Pimps | last aired 2026-12-07 03:33 | normal pick from 2026-12-08 15:33 | request now
 OK   How I Got Over (Live) — Mahalia Jackson | last aired 2026-11-29 08:20 | normal pick now | request now
 OK   How You Remind Me (- LP Mix) — Nickelback | last aired 2026-11-25 21:08 | normal pick now | request now
 OK   The Hokey Pokey — Ray Anthony | last aired 2026-11-28 03:38 | normal pick now | request now
