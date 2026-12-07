@@ -1,12 +1,12 @@
-Track status, song titles filed under AM (built Sun Dec 6, 9:55 PM PST (05:55 UTC Mon)). Times in UTC.
+Track status, song titles filed under AM (built Sun Dec 6, 10:05 PM PST (06:05 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Minha Menina — Os Mutantes | last aired 2026-12-03 16:16 | normal pick now | request now
-WAIT Am Fenster — City | last aired 2026-12-07 02:00 | normal pick from 2026-12-08 14:00 | request from 2026-12-07 22:00
+WAIT Am Fenster — City | last aired 2026-12-07 02:01 | normal pick from 2026-12-08 14:01 | request from 2026-12-07 22:01
 WAIT Amar pelos Dois — Salvador Sobral | last aired 2026-12-05 20:17 | normal pick from 2026-12-07 20:17 | request from 2026-12-07 20:17
 WAIT Amaze Amaze Amaze (Life on Erid) (from "Project Hail Mary") — Daniel Pemberton | last aired 2026-12-05 23:07 | normal pick from 2026-12-07 11:07 | request now
 OK   Amazing Grace — The Blind Boys Of Alabama | last aired 2026-12-04 08:31 | normal pick now | request now
-WAIT Ambre — Nils Frahm | last aired 2026-12-07 01:51 | normal pick from 2026-12-09 01:51 | request from 2026-12-09 01:51
+WAIT Ambre — Nils Frahm | last aired 2026-12-07 01:52 | normal pick from 2026-12-09 01:52 | request from 2026-12-09 01:52
 OK   Amen Brother — The Winstons | last aired 2026-12-02 03:32 | normal pick now | request now
 WAIT American Girl — Tom Petty & The Heartbreakers | last aired 2026-12-06 13:33 | normal pick from 2026-12-08 13:33 | request from 2026-12-08 13:33
 WAIT American Idiot (Album Version) — Green Day | last aired 2026-12-06 00:06 | normal pick from 2026-12-08 00:06 | request from 2026-12-08 00:06
