@@ -1,4 +1,4 @@
-Track status, song titles filed under DA (built Mon Dec 7, 2:35 AM PST (10:35 UTC)). Times in UTC.
+Track status, song titles filed under DA (built Mon Dec 7, 2:55 AM PST (10:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D.A.N.C.E. — Justice | last aired 2026-12-05 18:37 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   D.A.V.E. — Ben Allison | last aired 2026-11-30 06:26 | normal pick now | 
 OK   Damascus (feat. Omar Souleyman and Yasiin Bey) — Gorillaz | last aired 2026-12-05 00:46 | normal pick now | request now
 OK   Damn Right, I've Got the Blues — Buddy Guy | last aired 2026-11-04 23:19 | normal pick now | request now
 OK   Dance Me to the End of Love — Leonard Cohen | last aired 2026-12-05 05:17 | normal pick now | request now
-WAIT Dance The Pain Away — Haute & Freddy | last aired 2026-12-05 22:49 | normal pick from 2026-12-07 10:49 | request now
+OK   Dance The Pain Away — Haute & Freddy | last aired 2026-12-05 22:49 | normal pick now | request now
 OK   Dancing Barefoot — Patti Smith Group | last aired 2026-12-05 02:56 | normal pick now | request now
 OK   Dancing in the Street (2002 Remaster) — David Bowie | last aired 2026-12-01 14:15 | normal pick now | request now
 OK   Dancing Lasha Tumbai — Verka Serduchka | last aired 2026-11-30 20:49 | normal pick now | request now
@@ -16,7 +16,7 @@ WAIT Danger Zone (From "Top Gun" Original Soundtrack) — Kenny Loggins | last a
 OK   Dansevise — Grethe & Jørgen Ingmann | last aired 2026-12-05 20:44 | normal pick now | request now
 OK   Darkest Dreaming — David Sylvian | last aired 2026-12-03 22:22 | normal pick now | request now
 WAIT Das Model — Kraftwerk | last aired 2026-12-06 22:56 | normal pick from 2026-12-08 10:56 | request from 2026-12-07 18:56
-WAIT Day Dreaming (Album Version) — Aretha Franklin | last aired 2026-12-05 10:36 | normal pick from 2026-12-07 10:36 | request from 2026-12-07 10:36
+OK   Day Dreaming (Album Version) — Aretha Franklin | last aired 2026-12-05 10:36 | normal pick now | request now
 OK   Daydream In Blue — I Monster | last aired 2026-12-04 22:54 | normal pick now | request now
 WAIT daydreams — Hard Life | last aired 2026-12-07 08:18 | normal pick from 2026-12-08 20:18 | request from 2026-12-08 04:18
 WAIT Dayvan Cowboy — Boards of Canada | last aired 2026-12-06 04:43 | normal pick from 2026-12-08 04:43 | request from 2026-12-08 04:43
