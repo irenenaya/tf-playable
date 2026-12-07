@@ -1,4 +1,4 @@
-Track status, artists filed under TO (built Sun Dec 6, 8:35 PM PST (04:35 UTC Mon)). Times in UTC.
+Track status, artists filed under TO (built Sun Dec 6, 8:45 PM PST (04:45 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   toe — Goodbye (Live) | last aired 2026-11-25 20:57 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Tom Konkle — Life Without The Living | last aired 2026-12-02 03:38 | norm
 OK   Tom Konkle — Light Bulb In My Head | last aired 2026-11-16 22:41 | normal pick now | request now
 OK   Tom Konkle — Losing Faith | last aired 2026-11-21 19:28 | normal pick now | request now
 OK   Tom Konkle — Manipulation (The Dance) | last aired 2026-11-14 09:16 | normal pick now | request now
-WAIT Tom Konkle — Name On A Screen | last aired 2026-12-05 16:38 | normal pick from 2026-12-07 04:38 | request now
+OK   Tom Konkle — Name On A Screen | last aired 2026-12-05 16:38 | normal pick now | request now
 OK   Tom Konkle — One Last Time | last aired 2026-11-23 14:04 | normal pick now | request now
 OK   Tom Konkle — When Did Love Become A Test | last aired 2026-12-01 05:54 | normal pick now | request now
 OK   Tom Lehrer — Poisoning Pigeons in the Park | last aired 2026-11-30 02:18 | normal pick now | request now
