@@ -1,7 +1,7 @@
-Track status, song titles filed under ST (built Mon Dec 7, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, song titles filed under ST (built Mon Dec 7, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT S.T.A.Y. — Hans Zimmer | last aired 2026-12-06 21:00 | normal pick from 2026-12-08 09:00 | request from 2026-12-07 17:00
+WAIT S.T.A.Y. — Hans Zimmer | last aired 2026-12-06 21:00 | normal pick from 2026-12-08 09:00 | request now
 OK   St. James Infirmary — Jim James | last aired 2026-11-20 22:40 | normal pick now | request now
 OK   Stacy's Mom — Fountains Of Wayne | last aired 2026-12-05 13:10 | normal pick now | request now
 OK   Stairway to Heaven (Remaster) — Led Zeppelin | last aired 2026-12-05 23:52 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Star Fruit Surf Rider (Damon Albarn Remix) — Cornelius | last aired 2026-
 OK   Starboy — The Weeknd | last aired 2026-12-05 13:33 | normal pick now | request now
 OK   Stardust — Bobby Hutcherson | last aired 2026-11-29 03:22 | normal pick now | request now
 OK   Starman (2012 Remaster) — David Bowie | last aired 2026-12-03 09:31 | normal pick now | request now
-OK   Starry Night — Peggy Gou | last aired 2026-11-28 04:03 | normal pick now | request now
+WAIT Starry Night — Peggy Gou | last aired 2026-12-07 16:53 | normal pick from 2026-12-09 04:53 | request from 2026-12-08 12:53
 OK   Start Shootin' — Little People | last aired 2026-10-29 21:58 | normal pick now | request now
 WAIT Starálfur — Sigur Rós | last aired 2026-12-06 07:28 | normal pick from 2026-12-08 07:28 | request from 2026-12-08 07:28
 WAIT Static on the Radio — Jim White | last aired 2026-12-07 11:49 | normal pick from 2026-12-08 23:49 | request from 2026-12-08 07:49
