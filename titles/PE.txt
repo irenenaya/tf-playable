@@ -1,4 +1,4 @@
-Track status, song titles filed under PE (built Sun Dec 6, 9:05 PM PST (05:05 UTC Mon)). Times in UTC.
+Track status, song titles filed under PE (built Sun Dec 6, 9:15 PM PST (05:15 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   pe$o$ — Evan Fong | last aired 2026-11-23 14:28 | normal pick now | request now
@@ -16,4 +16,4 @@ WAIT Perfekte Welle — Juli | last aired 2026-12-05 18:33 | normal pick from 20
 OK   Perform This Way (Parody of "Born This Way" by Lady Gaga) — Weird Al Yankovic | last aired 2026-11-09 21:52 | normal pick now | request now
 WAIT Perhaps You'll Wonder Why (The Paris Sessions) — Melody Gardot | last aired 2026-12-06 08:11 | normal pick from 2026-12-07 20:11 | request now
 OK   Perpetuum Mobile — Penguin Cafe Orchestra | last aired 2026-11-27 19:19 | normal pick now | request now
-OK   Petit pays — Cesária Evora | last aired 2026-12-04 17:58 | normal pick now | request now
+WAIT Petit pays — Cesária Evora | last aired 2026-12-07 05:08 | normal pick from 2026-12-08 17:08 | request from 2026-12-08 01:08

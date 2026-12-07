@@ -1,4 +1,4 @@
-Track status, artists filed under MI (built Sun Dec 6, 9:05 PM PST (05:05 UTC Mon)). Times in UTC.
+Track status, artists filed under MI (built Sun Dec 6, 9:15 PM PST (05:15 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Mica Levi — Love | last aired 2026-12-06 21:10 | normal pick from 2026-12-08 21:10 | request from 2026-12-08 21:10
@@ -9,7 +9,7 @@ OK   Michael Hedges — Aerial Boundaries | last aired 2026-12-03 13:22 | normal
 OK   Michael Hutchence — Slide Away | last aired 2026-12-05 02:42 | normal pick now | request now
 WAIT Michael Jackson — Jam | last aired 2026-12-05 22:25 | normal pick from 2026-12-07 10:25 | request now
 OK   Michael Jackson — Morphine (Album Version) | last aired 2026-11-19 10:52 | normal pick now | request now
-WAIT Michael Jackson — Rock with You (Single Version) | last aired 2026-12-05 17:14 | normal pick from 2026-12-07 05:14 | request now
+OK   Michael Jackson — Rock with You (Single Version) | last aired 2026-12-05 17:14 | normal pick now | request now
 OK   Michael Jackson — Stranger in Moscow | last aired 2026-12-05 10:44 | normal pick now | request now
 OK   Michael Jackson — Thriller | last aired 2026-11-17 18:46 | normal pick now | request now
 OK   Michael Jackson — Who Is It | last aired 2026-11-18 23:59 | normal pick now | request now
