@@ -1,4 +1,4 @@
-Track status, artists filed under SA (built Mon Dec 7, 2:15 AM PST (10:15 UTC)). Times in UTC.
+Track status, artists filed under SA (built Mon Dec 7, 2:25 AM PST (10:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabaton — The Last Stand | last aired 2026-12-02 23:59 | normal pick now | request now
@@ -17,7 +17,7 @@ OK   Saindra — Mil Besos | last aired 2026-12-02 21:43 | normal pick now | req
 OK   Saint Etienne — Only Love Can Break Your Heart | last aired 2026-12-03 12:52 | normal pick now | request now
 WAIT Salvador Sobral — Amar pelos Dois | last aired 2026-12-05 20:17 | normal pick from 2026-12-07 20:17 | request from 2026-12-07 20:17
 WAIT Sam Cooke — A Change Is Gonna Come | last aired 2026-12-06 13:37 | normal pick from 2026-12-08 13:37 | request from 2026-12-08 13:37
-OK   Sampha — (No One Knows Me) Like the Piano | last aired 2026-12-01 10:05 | normal pick now | request now
+WAIT Sampha — (No One Knows Me) Like the Piano | last aired 2026-12-07 10:19 | normal pick from 2026-12-09 10:19 | request from 2026-12-09 10:19
 WAIT Santana — Black Magic Woman | last aired 2026-12-07 05:42 | normal pick from 2026-12-09 05:42 | request from 2026-12-09 05:42
 OK   Santana — Maria Maria | last aired 2026-12-04 14:13 | normal pick now | request now
 OK   Santana — Oye Como Va | last aired 2026-12-03 12:26 | normal pick now | request now
