@@ -1,4 +1,4 @@
-Track status, artists filed under AM (built Sun Dec 6, 6:35 PM PST (02:35 UTC Mon)). Times in UTC.
+Track status, artists filed under AM (built Sun Dec 6, 6:45 PM PST (02:45 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Amadou & Mariam — M' Bife | last aired 2026-11-29 04:41 | normal pick now | request now
@@ -6,4 +6,4 @@ OK   Ambrosia — Biggest Part of Me (Album Version) | last aired 2026-11-29 04:
 OK   Amy Macdonald — This Is The Life | last aired 2026-12-03 19:51 | normal pick now | request now
 OK   Amy Winehouse — I Saw Mommy Kissing Santa Claus (Live At Union Chapel / BBC Radio 2) | last aired 2026-12-04 10:25 | normal pick now | request now
 WAIT Amy Winehouse — Rehab | last aired 2026-12-06 02:44 | normal pick from 2026-12-08 02:44 | request from 2026-12-08 02:44
-OK   Amália Rodrigues — Barco negro | last aired 2026-12-04 05:50 | normal pick now | request now
+WAIT Amália Rodrigues — Barco negro | last aired 2026-12-07 02:40 | normal pick from 2026-12-09 02:40 | request from 2026-12-09 02:40
