@@ -1,4 +1,4 @@
-Track status, song titles filed under HA (built Sun Dec 6, 9:15 PM PST (05:15 UTC Mon)). Times in UTC.
+Track status, song titles filed under HA (built Sun Dec 6, 9:25 PM PST (05:25 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Halah — Mazzy Star | last aired 2026-12-06 04:36 | normal pick from 2026-12-08 04:36 | request from 2026-12-08 04:36
@@ -21,7 +21,7 @@ OK   Haru No Iutoori — indigo la End | last aired 2026-12-03 23:02 | normal pi
 WAIT Harvest Moon (Album Version) — Neil Young | last aired 2026-12-05 19:17 | normal pick from 2026-12-07 19:17 | request from 2026-12-07 19:17
 OK   Hate Yourself — TV Girl | last aired 2026-11-21 22:47 | normal pick now | request now
 OK   Haunted When the Minutes Drag — Love and Rockets | last aired 2026-12-05 15:23 | normal pick now | request now
-OK   Haus am See — Peter Fox | last aired 2026-12-04 11:08 | normal pick now | request now
+WAIT Haus am See — Peter Fox | last aired 2026-12-07 05:16 | normal pick from 2026-12-08 17:16 | request from 2026-12-08 01:16
 OK   Have a Cigar — Pink Floyd | last aired 2026-12-03 15:17 | normal pick now | request now
 WAIT Have Yourself A Merry Little Christmas (Remastered 1999) — Frank Sinatra | last aired 2026-12-07 02:44 | normal pick from 2026-12-08 14:44 | request from 2026-12-07 22:44
 WAIT The Hand That Feeds — Nine Inch Nails | last aired 2026-12-05 18:49 | normal pick from 2026-12-07 06:49 | request now
