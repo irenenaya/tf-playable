@@ -1,4 +1,4 @@
-Track status, song titles filed under YO (built Mon Dec 7, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, song titles filed under YO (built Mon Dec 7, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   You and I — Papooz | last aired 2026-12-05 03:17 | normal pick now | request now
@@ -21,7 +21,7 @@ WAIT You're The One That I Want — Angus & Julia Stone | last aired 2026-12-07 
 WAIT Young And Beautiful — Lana Del Rey | last aired 2026-12-06 06:31 | normal pick from 2026-12-08 06:31 | request from 2026-12-08 06:31
 OK   Young Lady, You're Scaring Me — Ron Gallo | last aired 2026-11-19 13:31 | normal pick now | request now
 WAIT Your Flag Decal Won't Get You into Heaven Anymore — John Prine | last aired 2026-12-06 22:02 | normal pick from 2026-12-08 10:02 | request from 2026-12-07 18:02
-OK   Your Hand in Mine — Explosions In The Sky | last aired 2026-12-02 19:30 | normal pick now | request now
+WAIT Your Hand in Mine — Explosions In The Sky | last aired 2026-12-07 09:58 | normal pick from 2026-12-08 21:58 | request from 2026-12-08 05:58
 OK   Your Latest Trick — Dire Straits | last aired 2026-12-02 02:55 | normal pick now | request now
 OK   Your Love Is King — Serge Clivio | last aired 2026-10-21 15:15 | normal pick now | request now
 OK   Your Mrs — JAY1 | last aired 2026-11-19 08:48 | normal pick now | request now
