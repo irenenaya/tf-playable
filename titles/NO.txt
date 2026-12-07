@@ -1,4 +1,4 @@
-Track status, song titles filed under NO (built Mon Dec 7, 12:25 AM PST (08:25 UTC)). Times in UTC.
+Track status, song titles filed under NO (built Mon Dec 7, 12:45 AM PST (08:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (No One Knows Me) Like the Piano — Sampha | last aired 2026-12-01 10:05 | normal pick now | request now
@@ -24,4 +24,4 @@ OK   Nothing’s Special — Oneohtrix Point Never | last aired 2026-12-04 23:38
 OK   Notorious (2010 Remaster) — Duran Duran | last aired 2026-12-03 05:55 | normal pick now | request now
 WAIT Nova Zora (Eurovision 2026) — Tamara Živković | last aired 2026-12-05 20:47 | normal pick from 2026-12-07 08:47 | request now
 OK   November Rain — Guns N' Roses | last aired 2026-12-05 14:11 | normal pick now | request now
-WAIT Novi Val — Joker Out | last aired 2026-12-05 20:37 | normal pick from 2026-12-07 08:37 | request now
+OK   Novi Val — Joker Out | last aired 2026-12-05 20:37 | normal pick now | request now
