@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Mon Dec 7, 9:15 AM PST (17:15 UTC)). Times in UTC.
+Track status, artists filed under BE (built Mon Dec 7, 9:25 AM PST (17:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-12-06 09:59 | normal pick from 2026-12-08 09:59 | request from 2026-12-08 09:59
@@ -15,7 +15,7 @@ OK   Becky Levi and the Nightjars — Wake Me Up | last aired 2026-10-22 06:23 |
 OK   Bee Gees — Night Fever (From "Saturday Night Fever" Soundtrack) | last aired 2026-11-30 06:09 | normal pick now | request now
 OK   Beenie Man — Feel It Boy | last aired 2026-11-20 19:30 | normal pick now | request now
 OK   Belcea Quartet — Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato | last aired 2026-11-29 17:50 | normal pick now | request now
-OK   Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-12-05 08:09 | normal pick now | request now
+WAIT Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-12-07 17:20 | normal pick from 2026-12-09 17:20 | request from 2026-12-09 17:20
 OK   Ben Allison — D.A.V.E. | last aired 2026-11-30 06:26 | normal pick now | request now
 WAIT Ben E. King — Stand By Me | last aired 2026-12-06 15:14 | normal pick from 2026-12-08 15:14 | request from 2026-12-08 15:14
 WAIT Ben Harper — Yard Sale | last aired 2026-12-06 15:17 | normal pick from 2026-12-08 15:17 | request from 2026-12-08 15:17
