@@ -1,8 +1,8 @@
-Track status, song titles filed under MA (built Sun Dec 6, 4:35 PM PST (00:35 UTC Mon)). Times in UTC.
+Track status, song titles filed under MA (built Sun Dec 6, 4:45 PM PST (00:45 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Mad World — Gary Jules | last aired 2026-12-05 11:07 | normal pick from 2026-12-07 11:07 | request from 2026-12-07 11:07
-OK   Mad World — Tears For Fears | last aired 2026-12-04 00:48 | normal pick now | request now
+WAIT Mad World — Tears For Fears | last aired 2026-12-07 00:33 | normal pick from 2026-12-08 12:33 | request from 2026-12-07 20:33
 OK   Madder — Groove Armada | last aired 2026-12-01 10:00 | normal pick now | request now
 OK   Madwoman — Laufey | last aired 2026-12-02 17:45 | normal pick now | request now
 OK   Magic Wanda — Daikaiju | last aired 2026-12-04 05:58 | normal pick now | request now
