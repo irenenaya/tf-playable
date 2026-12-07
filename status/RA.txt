@@ -1,4 +1,4 @@
-Track status, artists filed under RA (built Sun Dec 6, 10:05 PM PST (06:05 UTC Mon)). Times in UTC.
+Track status, artists filed under RA (built Sun Dec 6, 10:15 PM PST (06:15 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Radiohead — Paranoid Android | last aired 2026-11-30 09:00 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Raquel Tavares — Como É Grande o Meu Amor por Você | last aired 2026-12
 OK   Ray Anthony — The Hokey Pokey | last aired 2026-11-28 03:38 | normal pick now | request now
 OK   Ray Parker Junior — Ghostbusters (Album Version) | last aired 2026-12-05 01:19 | normal pick now | request now
 OK   Rayland Baxter — Objects In The Mirror | last aired 2026-11-28 02:32 | normal pick now | request now
-OK   The Rah Band — Clouds Across the Moon | last aired 2026-11-26 19:56 | normal pick now | request now
+WAIT The Rah Band — Clouds Across the Moon | last aired 2026-12-07 06:07 | normal pick from 2026-12-08 18:07 | request from 2026-12-08 02:07
 OK   The Rah Band — Messages from the Stars (Remaster) | last aired 2026-11-28 02:41 | normal pick now | request now
 OK   The Ray Charles Singers — Sweet Little Mountain Bird | last aired 2026-11-26 12:42 | normal pick now | request now
 OK   The Ray Conniff Singers — Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) | last aired 2026-11-26 19:53 | normal pick now | request now
