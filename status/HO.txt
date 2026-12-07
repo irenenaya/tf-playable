@@ -1,4 +1,4 @@
-Track status, artists filed under HO (built Mon Dec 7, 11:45 AM PST (19:45 UTC)). Times in UTC.
+Track status, artists filed under HO (built Mon Dec 7, 12:15 PM PST (20:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Hollie Col — The Gambler | last aired 2026-12-07 17:05 | normal pick from 2026-12-09 05:05 | request from 2026-12-08 13:05
@@ -8,7 +8,7 @@ WAIT Hooverphonic — 2 Wicky | last aired 2026-12-07 04:03 | normal pick from 2
 OK   Horace Silver — Opus De Funk (Remastered 1998/Rudy Van Gelder Edition) | last aired 2026-12-05 01:03 | normal pick now | request now
 OK   Horace Silver Quintet — Peace | last aired 2026-11-28 22:57 | normal pick now | request now
 OK   Hotel Ugly — Mice City | last aired 2026-12-03 10:56 | normal pick now | request now
-OK   Howard Shore — Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired 2026-11-29 00:52 | normal pick now | request now
+WAIT Howard Shore — Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fraser) | last aired 2026-12-07 19:58 | normal pick from 2026-12-09 07:58 | request from 2026-12-08 15:58
 OK   Howlin' Wolf — Smokestack Lightnin' | last aired 2026-12-06 01:44 | normal pick now | request now
 WAIT Hozier — Angel Of Small Death & The Codeine Scene | last aired 2026-12-06 09:39 | normal pick from 2026-12-07 21:39 | request now
 WAIT Hozier — Cherry Wine (Live) | last aired 2026-12-06 12:04 | normal pick from 2026-12-08 00:04 | request now
