@@ -1,4 +1,4 @@
-Track status, artists filed under MU (built Mon Dec 7, 3:35 PM PST (23:35 UTC)). Times in UTC.
+Track status, artists filed under MU (built Mon Dec 7, 3:45 PM PST (23:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Muddy Waters — Mannish Boy | last aired 2026-12-06 01:47 | normal pick from 2026-12-08 01:47 | request from 2026-12-08 01:47
@@ -8,4 +8,4 @@ WAIT Mumford & Sons — Awake My Soul | last aired 2026-12-06 12:35 | normal pic
 OK   Murray Gold — A Good Man? (Twelve's Theme) | last aired 2026-11-28 21:47 | normal pick now | request now
 OK   Murray Head — One Night In Bangkok (From “Chess” / Remastered 2016) | last aired 2026-12-03 09:18 | normal pick now | request now
 OK   Muse — Feeling Good | last aired 2026-12-05 00:13 | normal pick now | request now
-OK   Muse — Won’t Stand Down | last aired 2026-12-06 00:55 | normal pick now | request now
+WAIT Muse — Won’t Stand Down | last aired 2026-12-07 23:40 | normal pick from 2026-12-09 11:40 | request from 2026-12-08 19:40

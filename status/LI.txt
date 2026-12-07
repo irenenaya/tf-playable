@@ -1,4 +1,4 @@
-Track status, artists filed under LI (built Mon Dec 7, 3:35 PM PST (23:35 UTC)). Times in UTC.
+Track status, artists filed under LI (built Mon Dec 7, 3:45 PM PST (23:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Impératrice — Sonate Pacifique | last aired 2026-11-29 05:27 | normal pick now | request now
@@ -8,8 +8,8 @@ OK   Lianne La Havas — Unstoppable | last aired 2026-11-29 03:31 | normal pick
 WAIT Lil Jon — Get Low [Explicit] | last aired 2026-12-07 19:50 | normal pick from 2026-12-09 07:50 | request from 2026-12-08 15:50
 OK   Limp Bizkit — Rollin' (Air Raid Vehicle) | last aired 2026-10-29 19:59 | normal pick now | request now
 OK   Lindsey Buckingham — Trouble | last aired 2026-12-03 20:49 | normal pick now | request now
-OK   Linkin Park — In the End | last aired 2026-11-20 18:08 | normal pick now | request now
-OK   Linkin Park — Numb | last aired 2026-11-15 23:09 | normal pick now | request now
+WAIT Linkin Park — In the End | last aired 2026-12-07 23:33 | normal pick from 2026-12-09 11:33 | request from 2026-12-08 19:33
+WAIT Linkin Park — Numb | last aired 2026-12-07 23:37 | normal pick from 2026-12-09 11:37 | request from 2026-12-08 19:37
 OK   Lionel Richie — You Are | last aired 2026-12-05 17:43 | normal pick now | request now
 WAIT Lisa Gerrard — Sanvean - I Am Your Shadow | last aired 2026-12-07 02:17 | normal pick from 2026-12-08 14:17 | request now
 OK   Lisa Gerrard — Symphony No. 3, Op. 36: II. Lento E Largo — Tranquillissimo | last aired 2026-11-29 06:58 | normal pick now | request now
