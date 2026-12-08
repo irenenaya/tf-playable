@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Tue Dec 8, 10:45 AM PST (18:45 UTC)). Times in UTC.
+Track status, artists filed under JO (built Tue Dec 8, 10:55 AM PST (18:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -23,7 +23,7 @@ OK   Johann Johannsson — Flight From The City - Jóhannsson: Flight from the C
 OK   John Carpenter — Halloween Theme | last aired 2026-11-21 20:25 | normal pick now | request now
 WAIT John Coltrane — Lush Life | last aired 2026-12-07 03:24 | normal pick from 2026-12-09 03:24 | request from 2026-12-09 03:24
 OK   John Coltrane — My Favorite Things | last aired 2026-11-30 03:05 | normal pick now | request now
-OK   John Denver — Take Me Home, Country Roads | last aired 2026-12-06 16:08 | normal pick now | request now
+WAIT John Denver — Take Me Home, Country Roads | last aired 2026-12-08 18:45 | normal pick from 2026-12-10 18:45 | request from 2026-12-10 18:45
 OK   John Lee Hooker — Boom Boom | last aired 2026-12-06 01:13 | normal pick now | request now
 OK   John Lee Hooker — I Cover the Waterfront | last aired 2026-11-30 12:00 | normal pick now | request now
 OK   John Lennon — Give Peace A Chance (Remastered 2010) | last aired 2026-11-24 15:18 | normal pick now | request now
@@ -38,7 +38,7 @@ OK   John Williams — Theme From Superman (Concert Version) | last aired 2026-1
 OK   Johnny Cash — Folsom Prison Blues | last aired 2026-12-06 01:37 | normal pick now | request now
 OK   Johnny Cash — Hurt (Album Version) | last aired 2026-12-06 17:29 | normal pick now | request now
 OK   Johnny Cash — Redemption Day (Album Version) | last aired 2026-12-05 08:04 | normal pick now | request now
-OK   Johnny Cash — Ring of Fire | last aired 2026-12-04 00:59 | normal pick now | request now
+WAIT Johnny Cash — Ring of Fire | last aired 2026-12-08 18:48 | normal pick from 2026-12-10 06:48 | request from 2026-12-09 14:48
 OK   Johnny Flynn — Detectorists (Original Soundtrack from the TV Series) | last aired 2026-12-05 05:56 | normal pick now | request now
 OK   Johnny Mathis — Wonderful! Wonderful! | last aired 2026-11-30 11:32 | normal pick now | request now
 OK   Joker Out — Novi Val | last aired 2026-12-05 20:37 | normal pick now | request now
