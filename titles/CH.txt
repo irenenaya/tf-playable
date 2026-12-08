@@ -1,4 +1,4 @@
-Track status, song titles filed under CH (built Tue Dec 8, 7:05 AM PST (15:05 UTC)). Times in UTC.
+Track status, song titles filed under CH (built Tue Dec 8, 7:15 AM PST (15:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
@@ -6,7 +6,7 @@ WAIT Chaiyya Chaiyya — Sukhwinder Singh | last aired 2026-12-08 05:58 | normal
 WAIT Chamber Of Reflection — Mac DeMarco | last aired 2026-12-06 19:48 | normal pick from 2026-12-08 19:48 | request from 2026-12-08 19:48
 OK   Chameleon — Herbie Hancock | last aired 2026-11-28 11:58 | normal pick now | request now
 WAIT Champs-Elysées — Zaz | last aired 2026-12-07 11:11 | normal pick from 2026-12-08 23:11 | request now
-OK   Chan Chan — Buena Vista Social Club | last aired 2026-12-06 05:10 | normal pick now | request now
+WAIT Chan Chan — Buena Vista Social Club | last aired 2026-12-08 15:10 | normal pick from 2026-12-10 15:10 | request from 2026-12-10 15:10
 OK   Chances — Joel Pott | last aired 2026-10-26 11:28 | normal pick now | request now
 OK   Change (In the House of Flies) — Deftones | last aired 2026-11-26 01:49 | normal pick now | request now
 OK   Change the World — Eric Clapton | last aired 2026-12-06 01:24 | normal pick now | request now
