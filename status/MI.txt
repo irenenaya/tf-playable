@@ -1,4 +1,4 @@
-Track status, artists filed under MI (built Mon Dec 7, 4:05 PM PST (00:05 UTC Tue)). Times in UTC.
+Track status, artists filed under MI (built Mon Dec 7, 4:15 PM PST (00:15 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Mica Levi — Love | last aired 2026-12-06 21:10 | normal pick from 2026-12-08 21:10 | request from 2026-12-08 21:10
@@ -14,7 +14,7 @@ OK   Michael Jackson — Stranger in Moscow | last aired 2026-12-05 10:44 | norm
 OK   Michael Jackson — Thriller | last aired 2026-11-17 18:46 | normal pick now | request now
 OK   Michael Jackson — Who Is It | last aired 2026-11-18 23:59 | normal pick now | request now
 WAIT Michael Jackson — You Are Not Alone | last aired 2026-12-07 15:33 | normal pick from 2026-12-09 03:33 | request from 2026-12-08 11:33
-OK   Michael McDonald — I Keep Forgettin' (Every Time You're Near) | last aired 2026-12-02 16:37 | normal pick now | request now
+WAIT Michael McDonald — I Keep Forgettin' (Every Time You're Near) | last aired 2026-12-08 00:04 | normal pick from 2026-12-09 12:04 | request from 2026-12-08 20:04
 OK   MIKA — Grace Kelly | last aired 2026-12-03 19:22 | normal pick now | request now
 OK   Mike Marshall — Big Country (Instrumental) | last aired 2026-11-23 16:40 | normal pick now | request now
 OK   Mike Oldfield — Moonlight Shadow | last aired 2026-11-29 11:17 | normal pick now | request now
