@@ -1,4 +1,4 @@
-Track status, song titles filed under FR (built Tue Dec 8, 7:45 AM PST (15:45 UTC)). Times in UTC.
+Track status, song titles filed under FR (built Tue Dec 8, 7:55 AM PST (15:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Fragile — Scott Carlin | last aired 2026-12-03 22:29 | normal pick now | request now
@@ -8,4 +8,4 @@ OK   Freak — HYD | last aired 2026-12-02 04:23 | normal pick now | request now
 OK   Friday Morning — Khruangbin | last aired 2026-12-06 16:38 | normal pick now | request now
 WAIT From Eden — Hozier | last aired 2026-12-07 22:10 | normal pick from 2026-12-09 10:10 | request from 2026-12-08 18:10
 OK   Front Line (action) — Liam Comerford | last aired 2026-11-10 19:39 | normal pick now | request now
-OK   アシタカとサン (from 'Princess Mononoke') — Joe Hisaishi | last aired 2026-12-02 10:27 | normal pick now | request now
+WAIT アシタカとサン (from 'Princess Mononoke') — Joe Hisaishi | last aired 2026-12-08 15:51 | normal pick from 2026-12-10 03:51 | request from 2026-12-09 11:51
