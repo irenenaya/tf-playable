@@ -1,4 +1,4 @@
-Track status, song titles filed under TH (built Tue Dec 8, 1:25 PM PST (21:25 UTC)). Times in UTC.
+Track status, song titles filed under TH (built Tue Dec 8, 1:35 PM PST (21:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (They Long To Be) Close To You — The Carpenters | last aired 2026-12-05 01:31 | normal pick now | request now
@@ -29,4 +29,4 @@ OK   Through The Fire And Flames — Dragonforce | last aired 2026-11-23 02:32 |
 OK   Thrown Away — VAST | last aired 2026-11-27 13:36 | normal pick now | request now
 OK   Thunder Road — Bruce Springsteen | last aired 2026-12-05 12:24 | normal pick now | request now
 OK   Thunderstruck — 2CELLOS | last aired 2026-12-04 08:54 | normal pick now | request now
-OK   Thunderstruck — AC/DC | last aired 2026-11-13 10:11 | normal pick now | request now
+WAIT Thunderstruck — AC/DC | last aired 2026-12-08 21:32 | normal pick from 2026-12-10 09:32 | request from 2026-12-09 17:32
