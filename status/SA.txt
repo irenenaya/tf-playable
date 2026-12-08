@@ -1,4 +1,4 @@
-Track status, artists filed under SA (built Tue Dec 8, 4:35 AM PST (12:35 UTC)). Times in UTC.
+Track status, artists filed under SA (built Tue Dec 8, 4:45 AM PST (12:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabaton — The Last Stand | last aired 2026-12-02 23:59 | normal pick now | request now
@@ -25,5 +25,5 @@ WAIT Santana — Put Your Lights On | last aired 2026-12-07 11:06 | normal pick 
 WAIT Santana — Samba Pa Ti | last aired 2026-12-06 16:51 | normal pick from 2026-12-08 16:51 | request from 2026-12-08 16:51
 WAIT Sarah McLachlan — Building a Mystery | last aired 2026-12-07 02:52 | normal pick from 2026-12-09 02:52 | request from 2026-12-09 02:52
 WAIT Sarah McLachlan — Fallen (Album Mix) | last aired 2026-12-07 02:48 | normal pick from 2026-12-09 02:48 | request from 2026-12-09 02:48
-WAIT Sarah McLachlan — Sweet Surrender (Album Version) | last aired 2026-12-06 12:39 | normal pick from 2026-12-08 12:39 | request from 2026-12-08 12:39
+OK   Sarah McLachlan — Sweet Surrender (Album Version) | last aired 2026-12-06 12:39 | normal pick now | request now
 WAIT Savath & Savalas — Te Quiero Pero Por Otro Lado. | last aired 2026-12-07 10:27 | normal pick from 2026-12-09 10:27 | request from 2026-12-09 10:27
