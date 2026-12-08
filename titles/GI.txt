@@ -1,4 +1,4 @@
-Track status, song titles filed under GI (built Tue Dec 8, 2:25 PM PST (22:25 UTC)). Times in UTC.
+Track status, song titles filed under GI (built Tue Dec 8, 2:35 PM PST (22:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Gilded Lily — Cults | last aired 2026-12-06 06:08 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Gimme Chocolate!! — BABYMETAL | last aired 2026-11-29 01:10 | normal pick
 OK   Gimme Some More — Busta Rhymes | last aired 2026-11-22 20:54 | normal pick now | request now
 OK   Gimme! Gimme! Gimme! (A Man After Midnight) — ABBA | last aired 2026-12-04 09:55 | normal pick now | request now
 OK   Girl (Remastered) — The Beatles | last aired 2026-12-01 18:59 | normal pick now | request now
-WAIT Girl from the North Country — Bob Dylan | last aired 2026-12-06 22:34 | normal pick from 2026-12-08 22:34 | request from 2026-12-08 22:34
+OK   Girl from the North Country — Bob Dylan | last aired 2026-12-06 22:34 | normal pick now | request now
 WAIT Girls Just Want to Have Fun — Cyndi Lauper | last aired 2026-12-08 19:12 | normal pick from 2026-12-10 07:12 | request from 2026-12-09 15:12
 OK   Give Peace A Chance (Remastered 2010) — John Lennon | last aired 2026-11-24 15:18 | normal pick now | request now
 WAIT Give Up The Funk (Tear The Roof Off The Sucker) — Parliament | last aired 2026-12-08 21:26 | normal pick from 2026-12-10 09:26 | request from 2026-12-09 17:26
