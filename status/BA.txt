@@ -1,4 +1,4 @@
-Track status, artists filed under BA (built Tue Dec 8, 1:15 AM PST (09:15 UTC)). Times in UTC.
+Track status, artists filed under BA (built Tue Dec 8, 1:25 AM PST (09:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Baby Face Willette — At Last | last aired 2026-12-06 13:59 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Bachman-Turner Overdrive — Takin' Care Of Business | last aired 2026-12-0
 OK   Backstreet Boys — I Want It That Way | last aired 2026-12-04 00:55 | normal pick now | request now
 OK   Backyard Babies — Minus Celsius | last aired 2026-11-19 12:18 | normal pick now | request now
 OK   Bad Religion — 21st Century (Digital Boy) | last aired 2026-12-06 00:24 | normal pick now | request now
-OK   Ballaké Sissoko — Regret - À Kader Barry | last aired 2026-12-04 23:16 | normal pick now | request now
+WAIT Ballaké Sissoko — Regret - À Kader Barry | last aired 2026-12-08 09:18 | normal pick from 2026-12-09 21:18 | request from 2026-12-09 05:18
 OK   Banners — Shine A Light | last aired 2026-12-05 01:56 | normal pick now | request now
 OK   Barbara Pravi — Voilà | last aired 2026-12-05 20:27 | normal pick now | request now
 OK   Barbra Streisand — Woman in Love (Album Version) | last aired 2026-12-01 15:59 | normal pick now | request now
