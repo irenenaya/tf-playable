@@ -1,8 +1,8 @@
-Track status, song titles filed under HO (built Tue Dec 8, 8:35 AM PST (16:35 UTC)). Times in UTC.
+Track status, song titles filed under HO (built Tue Dec 8, 8:45 AM PST (16:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Holding — Grouper | last aired 2026-12-07 07:49 | normal pick from 2026-12-08 19:49 | request now
-WAIT Holding Out for a Hero (From "Footloose" Soundtrack) — Bonnie Tyler | last aired 2026-12-07 20:37 | normal pick from 2026-12-09 08:37 | request from 2026-12-08 16:37
+WAIT Holding Out for a Hero (From "Footloose" Soundtrack) — Bonnie Tyler | last aired 2026-12-07 20:37 | normal pick from 2026-12-09 08:37 | request now
 OK   Holiday (Remastered 2015) — Scorpions | last aired 2026-11-19 22:21 | normal pick now | request now
 OK   Holiday — Madonna | last aired 2026-11-26 17:47 | normal pick now | request now
 WAIT Holocene — Bon Iver | last aired 2026-12-08 07:47 | normal pick from 2026-12-10 07:47 | request from 2026-12-10 07:47
