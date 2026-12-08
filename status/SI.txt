@@ -1,4 +1,4 @@
-Track status, artists filed under SI (built Tue Dec 8, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, artists filed under SI (built Tue Dec 8, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Siddhartha — 00:00 | last aired 2026-12-02 01:02 | normal pick now | request now
@@ -13,7 +13,7 @@ WAIT Simon & Garfunkel — Scarborough Fair (Live at Central Park, New York, NY 
 WAIT Simon & Garfunkel — The Boxer | last aired 2026-12-08 13:42 | normal pick from 2026-12-10 13:42 | request from 2026-12-10 13:42
 OK   Simon & Garfunkel — The Sound of Silence (Acoustic Version) | last aired 2026-12-06 11:35 | normal pick now | request now
 OK   Simon Trpčeski — Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired 2026-12-06 20:15 | normal pick now | request now
-WAIT Simple Minds — Alive And Kicking (Remastered 2002) | last aired 2026-12-08 02:56 | normal pick from 2026-12-09 14:56 | request from 2026-12-08 22:56
+WAIT Simple Minds — Alive And Kicking (Remastered 2002) | last aired 2026-12-08 02:56 | normal pick from 2026-12-09 14:56 | request now
 OK   Simple Minds — Don't You (Forget About Me) | last aired 2026-12-06 21:33 | normal pick now | request now
 OK   Simple Minds — Someone Somewhere (In Summertime) | last aired 2026-12-04 01:57 | normal pick now | request now
 OK   Simple Plan — Untitled (How Could This Happen to Me?) | last aired 2026-12-06 00:20 | normal pick now | request now
