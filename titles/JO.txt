@@ -1,10 +1,10 @@
-Track status, song titles filed under JO (built Tue Dec 8, 5:25 AM PST (13:25 UTC)). Times in UTC.
+Track status, song titles filed under JO (built Tue Dec 8, 5:35 AM PST (13:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joe Hisaishi: Spring — Lang Lang | last aired 2026-12-06 10:54 | normal pick now | request now
 OK   Johnny B. Goode — Chuck Berry | last aired 2026-12-02 13:33 | normal pick now | request now
 WAIT JoJo (2023 Remaster) — Boz Scaggs | last aired 2026-12-07 10:55 | normal pick from 2026-12-08 22:55 | request now
-WAIT Jolene — Dolly Parton | last aired 2026-12-07 01:28 | normal pick from 2026-12-08 13:28 | request now
+OK   Jolene — Dolly Parton | last aired 2026-12-07 01:28 | normal pick now | request now
 OK   Journey In Satchidananda — Alice Coltrane | last aired 2026-11-29 09:43 | normal pick now | request now
 OK   The Joke — Brandi Carlile | last aired 2026-12-06 11:50 | normal pick now | request now
 OK   The Joker — Steve Miller Band | last aired 2026-11-28 06:21 | normal pick now | request now
