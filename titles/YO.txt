@@ -1,10 +1,10 @@
-Track status, song titles filed under YO (built Tue Dec 8, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, song titles filed under YO (built Tue Dec 8, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   You and I — Papooz | last aired 2026-12-05 03:17 | normal pick now | request now
 WAIT You Are — Lionel Richie | last aired 2026-12-08 00:26 | normal pick from 2026-12-09 12:26 | request from 2026-12-08 20:26
 WAIT You Are Not Alone — Michael Jackson | last aired 2026-12-07 15:33 | normal pick from 2026-12-09 03:33 | request now
-WAIT You Are So Beautiful — Charles Lloyd | last aired 2026-12-06 18:45 | normal pick from 2026-12-08 18:45 | request from 2026-12-08 18:45
+OK   You Are So Beautiful — Charles Lloyd | last aired 2026-12-06 18:45 | normal pick now | request now
 OK   You Are So Beautiful — Charles Lloyd & The Marvels | last aired 2026-11-30 23:09 | normal pick now | request now
 OK   You Belong to Me (2016 Remaster) — The Doobie Brothers | last aired 2026-12-03 00:13 | normal pick now | request now
 WAIT You Can Call Me Al — Paul Simon | last aired 2026-12-06 14:37 | normal pick from 2026-12-08 14:37 | request from 2026-12-08 14:37
@@ -18,7 +18,7 @@ OK   You Know Me Better Than I Know Myself — Cult With No Name | last aired 20
 OK   You Know, You Know (Album Version) — John McLaughlin | last aired 2026-11-26 15:56 | normal pick now | request now
 OK   You — The Jetzons | last aired 2026-11-21 22:32 | normal pick now | request now
 WAIT You're The One That I Want — Angus & Julia Stone | last aired 2026-12-07 01:48 | normal pick from 2026-12-09 01:48 | request from 2026-12-09 01:48
-OK   Young And Beautiful — Lana Del Rey | last aired 2026-12-06 06:31 | normal pick now | request now
+WAIT Young And Beautiful — Lana Del Rey | last aired 2026-12-08 11:57 | normal pick from 2026-12-10 11:57 | request from 2026-12-10 11:57
 OK   Young Lady, You're Scaring Me — Ron Gallo | last aired 2026-11-19 13:31 | normal pick now | request now
 OK   Your Flag Decal Won't Get You into Heaven Anymore — John Prine | last aired 2026-12-06 22:02 | normal pick now | request now
 WAIT Your Hand in Mine — Explosions In The Sky | last aired 2026-12-07 09:59 | normal pick from 2026-12-08 21:59 | request now
