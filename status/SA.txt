@@ -1,4 +1,4 @@
-Track status, artists filed under SA (built Tue Dec 8, 3:05 PM PST (23:05 UTC)). Times in UTC.
+Track status, artists filed under SA (built Tue Dec 8, 3:15 PM PST (23:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabaton — The Last Stand | last aired 2026-12-02 23:59 | normal pick now | request now
@@ -21,7 +21,7 @@ WAIT Sampha — (No One Knows Me) Like the Piano | last aired 2026-12-07 10:19 |
 WAIT Santana — Black Magic Woman | last aired 2026-12-07 05:42 | normal pick from 2026-12-09 05:42 | request from 2026-12-09 05:42
 OK   Santana — Maria Maria | last aired 2026-12-04 14:13 | normal pick now | request now
 OK   Santana — Oye Como Va | last aired 2026-12-03 12:26 | normal pick now | request now
-WAIT Santana — Put Your Lights On | last aired 2026-12-07 11:06 | normal pick from 2026-12-08 23:06 | request now
+OK   Santana — Put Your Lights On | last aired 2026-12-07 11:06 | normal pick now | request now
 OK   Santana — Samba Pa Ti | last aired 2026-12-06 16:51 | normal pick now | request now
 WAIT Sarah McLachlan — Building a Mystery | last aired 2026-12-07 02:52 | normal pick from 2026-12-09 02:52 | request from 2026-12-09 02:52
 WAIT Sarah McLachlan — Fallen (Album Mix) | last aired 2026-12-07 02:48 | normal pick from 2026-12-09 02:48 | request from 2026-12-09 02:48
