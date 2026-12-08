@@ -1,4 +1,4 @@
-Track status, artists filed under TO (built Mon Dec 7, 7:55 PM PST (03:55 UTC Tue)). Times in UTC.
+Track status, artists filed under TO (built Mon Dec 7, 8:05 PM PST (04:05 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   toe — Goodbye (Live) | last aired 2026-11-25 20:57 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Tom Konkle — Children of No Horizon | last aired 2026-11-19 00:15 | norma
 OK   Tom Konkle — Fail Upward For A Change | last aired 2026-11-19 14:09 | normal pick now | request now
 OK   Tom Konkle — Life Without The Living | last aired 2026-12-02 03:38 | normal pick now | request now
 WAIT Tom Konkle — Light Bulb In My Head | last aired 2026-12-08 01:15 | normal pick from 2026-12-09 13:15 | request from 2026-12-08 21:15
-WAIT Tom Konkle — Losing Faith | last aired 2026-12-08 00:54 | normal pick from 2026-12-09 12:54 | request from 2026-12-08 20:54
+WAIT Tom Konkle — Losing Faith | last aired 2026-12-08 00:55 | normal pick from 2026-12-09 12:55 | request from 2026-12-08 20:55
 OK   Tom Konkle — Manipulation (The Dance) | last aired 2026-11-14 09:16 | normal pick now | request now
 WAIT Tom Konkle — Name On A Screen | last aired 2026-12-08 00:48 | normal pick from 2026-12-09 12:48 | request from 2026-12-08 20:48
 OK   Tom Konkle — One Last Time | last aired 2026-11-23 14:04 | normal pick now | request now
@@ -33,6 +33,6 @@ OK   Tori Amos — A Sorta Fairytale (2023 Remaster) | last aired 2026-11-30 01:
 OK   Tori Amos — Rattlesnakes | last aired 2026-12-05 05:58 | normal pick now | request now
 WAIT Tori Amos — Winter | last aired 2026-12-06 20:23 | normal pick from 2026-12-08 20:23 | request from 2026-12-08 20:23
 WAIT Toto — Africa | last aired 2026-12-06 17:51 | normal pick from 2026-12-08 05:51 | request now
-WAIT Toto — Georgy Porgy (album version) | last aired 2026-12-08 00:00 | normal pick from 2026-12-10 00:00 | request from 2026-12-10 00:00
+WAIT Toto — Georgy Porgy (album version) | last aired 2026-12-08 00:01 | normal pick from 2026-12-10 00:01 | request from 2026-12-10 00:01
 OK   Toto — Rosanna (Album Version) | last aired 2026-11-29 15:40 | normal pick now | request now
 OK   Tove Lo — No One Dies From Love | last aired 2026-12-04 05:55 | normal pick now | request now

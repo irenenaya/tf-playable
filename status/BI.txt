@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Mon Dec 7, 7:55 PM PST (03:55 UTC Tue)). Times in UTC.
+Track status, artists filed under BI (built Mon Dec 7, 8:05 PM PST (04:05 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Bicep — Apricots | last aired 2026-12-04 19:39 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Big Foot Mama — Led s severa | last aired 2026-11-19 18:14 | normal pick 
 OK   Big Foot Mama — Obseden z njo | last aired 2026-11-25 15:31 | normal pick now | request now
 WAIT Big Thief — Mary | last aired 2026-12-07 03:09 | normal pick from 2026-12-09 03:09 | request from 2026-12-09 03:09
 OK   Bikini Kill — Rebel Girl | last aired 2026-11-25 15:43 | normal pick now | request now
-WAIT Bill Callahan — Riding For The Feeling | last aired 2026-12-08 02:18 | normal pick from 2026-12-09 14:18 | request from 2026-12-08 22:18
+WAIT Bill Callahan — Riding For The Feeling | last aired 2026-12-08 02:19 | normal pick from 2026-12-09 14:19 | request from 2026-12-08 22:19
 OK   Bill Evans — Peace Piece (Album Version) | last aired 2026-12-01 02:26 | normal pick now | request now
 OK   Bill Monroe & His Blue Grass Boys — Blue Moon Of Kentucky | last aired 2026-11-29 23:55 | normal pick now | request now
 OK   Bill Withers — Ain't No Sunshine (Album Version) | last aired 2026-11-30 03:43 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Billie Eilish — What Was I Made For? [From The Motion Picture "Barbie"] |
 OK   Billie Eilish — when the party's over | last aired 2026-12-05 21:41 | normal pick now | request now
 OK   Billy Crystal — If I Didn't Have You (From "Monsters, Inc."/Soundtrack Version) | last aired 2026-10-26 05:08 | normal pick now | request now
 OK   Billy Joel — Get It Right the First Time (Album Version) | last aired 2026-12-03 10:52 | normal pick now | request now
-WAIT Billy Joel — Honesty (Album Version) | last aired 2026-12-08 00:30 | normal pick from 2026-12-09 12:30 | request from 2026-12-08 20:30
+WAIT Billy Joel — Honesty (Album Version) | last aired 2026-12-08 00:31 | normal pick from 2026-12-10 00:31 | request from 2026-12-10 00:31
 OK   Billy Joel — Scenes from an Italian Restaurant (Album Version) | last aired 2026-11-14 01:42 | normal pick now | request now
 OK   Billy Joel — The River of Dreams (Album Version) | last aired 2026-12-06 14:42 | normal pick now | request now
 WAIT Billy Joel — Vienna (Album Version) | last aired 2026-12-06 13:45 | normal pick from 2026-12-08 13:45 | request from 2026-12-08 13:45
