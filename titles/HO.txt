@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Mon Dec 7, 9:25 PM PST (05:25 UTC Tue)). Times in UTC.
+Track status, song titles filed under HO (built Mon Dec 7, 9:35 PM PST (05:35 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Holding — Grouper | last aired 2026-12-07 07:49 | normal pick from 2026-12-08 19:49 | request now
@@ -11,7 +11,7 @@ OK   Home At Last — Steely Dan | last aired 2026-11-28 05:43 | normal pick now
 WAIT Honesty (Album Version) — Billy Joel | last aired 2026-12-08 00:31 | normal pick from 2026-12-10 00:31 | request from 2026-12-10 00:31
 OK   Honey Bones — Dope Lemon | last aired 2026-12-01 08:56 | normal pick now | request now
 WAIT Hong Kong — Gorillaz | last aired 2026-12-08 01:59 | normal pick from 2026-12-09 13:59 | request from 2026-12-08 21:59
-WAIT Hope Road (A-Z Route) — Anne Clark | last aired 2026-12-07 09:33 | normal pick from 2026-12-08 21:33 | request from 2026-12-08 05:33
+WAIT Hope Road (A-Z Route) — Anne Clark | last aired 2026-12-07 09:33 | normal pick from 2026-12-08 21:33 | request now
 WAIT Hopopono — GoGo Penguin | last aired 2026-12-06 18:25 | normal pick from 2026-12-08 18:25 | request from 2026-12-08 18:25
 OK   Hoppípolla — Sigur Rós | last aired 2026-12-06 04:39 | normal pick now | request now
 OK   HOT TO GO! — Chappell Roan | last aired 2026-12-04 06:39 | normal pick now | request now
@@ -21,7 +21,7 @@ OK   House of the Rising Sun — Erik Grönwall | last aired 2026-11-24 11:53 | 
 WAIT House Where Nobody Lives — Tom Waits | last aired 2026-12-06 08:46 | normal pick from 2026-12-08 08:46 | request from 2026-12-08 08:46
 OK   How Deep Is The Ocean — Diana Krall | last aired 2026-12-05 11:16 | normal pick now | request now
 WAIT How Do — Sneaker Pimps | last aired 2026-12-07 03:33 | normal pick from 2026-12-08 15:33 | request now
-OK   How I Got Over (Live) — Mahalia Jackson | last aired 2026-11-29 08:20 | normal pick now | request now
+WAIT How I Got Over (Live) — Mahalia Jackson | last aired 2026-12-08 05:26 | normal pick from 2026-12-10 05:26 | request from 2026-12-10 05:26
 OK   How You Remind Me (- LP Mix) — Nickelback | last aired 2026-11-25 21:08 | normal pick now | request now
 OK   The Hokey Pokey — Ray Anthony | last aired 2026-11-28 03:38 | normal pick now | request now
 OK   The Holly and the Ivy (Live) — Loreena McKennitt | last aired 2026-11-30 03:45 | normal pick now | request now
