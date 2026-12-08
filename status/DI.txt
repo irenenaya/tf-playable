@@ -1,4 +1,4 @@
-Track status, artists filed under DI (built Tue Dec 8, 7:25 AM PST (15:25 UTC)). Times in UTC.
+Track status, artists filed under DI (built Tue Dec 8, 7:35 AM PST (15:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Diana Krall — A Case Of You (Live) | last aired 2026-12-07 01:11 | normal pick now | request now
@@ -13,4 +13,4 @@ OK   Dire Straits — Money for Nothing | last aired 2026-12-02 02:36 | normal p
 OK   Dire Straits — Sultans of Swing | last aired 2026-12-02 02:13 | normal pick now | request now
 OK   Dire Straits — Your Latest Trick | last aired 2026-12-02 02:55 | normal pick now | request now
 OK   Disclosure — Help Me Lose My Mind | last aired 2026-12-04 06:25 | normal pick now | request now
-WAIT Disturbed — Won't Back Down | last aired 2026-12-07 19:26 | normal pick from 2026-12-09 07:26 | request from 2026-12-08 15:26
+WAIT Disturbed — Won't Back Down | last aired 2026-12-07 19:26 | normal pick from 2026-12-09 07:26 | request now
