@@ -1,4 +1,4 @@
-Track status, song titles filed under SE (built Tue Dec 8, 2:55 AM PST (10:55 UTC)). Times in UTC.
+Track status, song titles filed under SE (built Tue Dec 8, 3:05 AM PST (11:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Secrets — The Weeknd | last aired 2026-12-02 17:58 | normal pick now | request now
@@ -11,5 +11,5 @@ OK   Senza Una Donna (Remastered 2007) — Zucchero | last aired 2026-11-27 15:0
 WAIT September — Earth, Wind & Fire | last aired 2026-12-07 15:11 | normal pick from 2026-12-09 15:11 | request from 2026-12-09 15:11
 OK   Set Me Free — Armin van Buuren | last aired 2026-11-21 00:47 | normal pick now | request now
 OK   Seven Nation Army — The White Stripes | last aired 2026-12-05 03:21 | normal pick now | request now
-OK   Sexual Healing (Album Version) — Marvin Gaye | last aired 2026-12-06 17:06 | normal pick now | request now
+WAIT Sexual Healing (Album Version) — Marvin Gaye | last aired 2026-12-08 10:52 | normal pick from 2026-12-09 22:52 | request from 2026-12-09 06:52
 OK   Sé Lest — Sigur Rós | last aired 2026-12-01 09:22 | normal pick now | request now
