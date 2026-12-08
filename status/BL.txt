@@ -1,4 +1,4 @@
-Track status, artists filed under BL (built Mon Dec 7, 5:45 PM PST (01:45 UTC Tue)). Times in UTC.
+Track status, artists filed under BL (built Mon Dec 7, 5:55 PM PST (01:55 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Black Sabbath — Paranoid | last aired 2026-12-04 01:49 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT Blondie — Call Me | last aired 2026-12-07 20:43 | normal pick from 2026-1
 OK   Bloodhound Gang — Mope (Album Version) | last aired 2026-12-01 00:21 | normal pick now | request now
 WAIT Blossom Dearie — It Amazes Me | last aired 2026-12-06 17:56 | normal pick from 2026-12-08 05:56 | request now
 OK   Blue Murder — Still Of The Night (Live In Tokyo, Japan / 1993) | last aired 2026-11-21 15:21 | normal pick now | request now
-OK   Blue Öyster Cult — (Don't Fear) The Reaper | last aired 2026-11-22 04:08 | normal pick now | request now
+WAIT Blue Öyster Cult — (Don't Fear) The Reaper | last aired 2026-12-08 01:45 | normal pick from 2026-12-09 13:45 | request from 2026-12-08 21:45
 OK   Blur — Song 2 | last aired 2026-11-17 23:18 | normal pick now | request now
 WAIT Blur — The Universal | last aired 2026-12-07 23:20 | normal pick from 2026-12-09 11:20 | request from 2026-12-08 19:20
 OK   The Blind Boys Of Alabama — Amazing Grace | last aired 2026-12-04 08:31 | normal pick now | request now
