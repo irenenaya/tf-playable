@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Mon Dec 7, 8:35 PM PST (04:35 UTC Tue)). Times in UTC.
+Track status, artists filed under LE (built Mon Dec 7, 8:45 PM PST (04:45 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-11-27 22:17 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Lebanon Hanover — Babes of the 80s (She Past Away) | last aired 2026-11-1
 WAIT Led Zeppelin — Going to California (Remaster) | last aired 2026-12-06 17:41 | normal pick from 2026-12-08 17:41 | request from 2026-12-08 17:41
 WAIT Led Zeppelin — Over the Hills and Far Away (Remaster) | last aired 2026-12-07 12:54 | normal pick from 2026-12-09 00:54 | request from 2026-12-08 08:54
 OK   Led Zeppelin — Stairway to Heaven (Remaster) | last aired 2026-12-05 23:52 | normal pick now | request now
-OK   Led Zeppelin — Whole Lotta Love (Remaster) | last aired 2026-12-05 14:57 | normal pick now | request now
+WAIT Led Zeppelin — Whole Lotta Love (Remaster) | last aired 2026-12-08 04:32 | normal pick from 2026-12-09 16:32 | request from 2026-12-09 00:32
 OK   Ledward Kaapana — Salomila (Live) | last aired 2026-12-02 15:06 | normal pick now | request now
 OK   Lemon Jelly — Ramblin' Man | last aired 2026-11-27 22:07 | normal pick now | request now
 WAIT Leon Bridges — Coming Home | last aired 2026-12-06 12:00 | normal pick from 2026-12-08 12:00 | request from 2026-12-08 12:00
