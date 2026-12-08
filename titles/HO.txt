@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Mon Dec 7, 10:35 PM PST (06:35 UTC Tue)). Times in UTC.
+Track status, song titles filed under HO (built Mon Dec 7, 10:45 PM PST (06:45 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Holding — Grouper | last aired 2026-12-07 07:49 | normal pick from 2026-12-08 19:49 | request now
@@ -17,7 +17,7 @@ OK   Hoppípolla — Sigur Rós | last aired 2026-12-06 04:39 | normal pick now 
 OK   HOT TO GO! — Chappell Roan | last aired 2026-12-04 06:39 | normal pick now | request now
 OK   Hotel California (2013 Remaster) — Eagles | last aired 2026-12-02 02:45 | normal pick now | request now
 WAIT Houdini — Dua Lipa | last aired 2026-12-07 21:07 | normal pick from 2026-12-09 21:07 | request from 2026-12-09 21:07
-OK   House of the Rising Sun — Erik Grönwall | last aired 2026-11-24 11:53 | normal pick now | request now
+WAIT House of the Rising Sun — Erik Grönwall | last aired 2026-12-08 06:35 | normal pick from 2026-12-09 18:35 | request from 2026-12-09 02:35
 WAIT House Where Nobody Lives — Tom Waits | last aired 2026-12-06 08:46 | normal pick from 2026-12-08 08:46 | request from 2026-12-08 08:46
 OK   How Deep Is The Ocean — Diana Krall | last aired 2026-12-05 11:16 | normal pick now | request now
 WAIT How Do — Sneaker Pimps | last aired 2026-12-07 03:33 | normal pick from 2026-12-08 15:33 | request now
