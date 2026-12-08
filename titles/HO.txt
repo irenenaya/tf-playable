@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Mon Dec 7, 5:55 PM PST (01:55 UTC Tue)). Times in UTC.
+Track status, song titles filed under HO (built Mon Dec 7, 6:05 PM PST (02:05 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Holding — Grouper | last aired 2026-12-07 07:49 | normal pick from 2026-12-08 19:49 | request from 2026-12-08 03:49
@@ -10,7 +10,7 @@ WAIT Holy Water (Album Version) — Soundgarden | last aired 2026-12-08 01:03 | 
 OK   Home At Last — Steely Dan | last aired 2026-11-28 05:43 | normal pick now | request now
 WAIT Honesty (Album Version) — Billy Joel | last aired 2026-12-08 00:30 | normal pick from 2026-12-09 12:30 | request from 2026-12-08 20:30
 OK   Honey Bones — Dope Lemon | last aired 2026-12-01 08:56 | normal pick now | request now
-OK   Hong Kong — Gorillaz | last aired 2026-11-29 03:05 | normal pick now | request now
+WAIT Hong Kong — Gorillaz | last aired 2026-12-08 01:58 | normal pick from 2026-12-09 13:58 | request from 2026-12-08 21:58
 WAIT Hope Road (A-Z Route) — Anne Clark | last aired 2026-12-07 09:33 | normal pick from 2026-12-08 21:33 | request from 2026-12-08 05:33
 WAIT Hopopono — GoGo Penguin | last aired 2026-12-06 18:25 | normal pick from 2026-12-08 18:25 | request from 2026-12-08 18:25
 WAIT Hoppípolla — Sigur Rós | last aired 2026-12-06 04:39 | normal pick from 2026-12-08 04:39 | request from 2026-12-08 04:39

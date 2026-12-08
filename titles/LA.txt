@@ -1,4 +1,4 @@
-Track status, song titles filed under LA (built Mon Dec 7, 5:55 PM PST (01:55 UTC Tue)). Times in UTC.
+Track status, song titles filed under LA (built Mon Dec 7, 6:05 PM PST (02:05 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Amour Looks Something Like You (2018 Remaster) — Kate Bush | last aired 2026-11-16 19:32 | normal pick now | request now
@@ -33,5 +33,5 @@ OK   Lateralus — TOOL | last aired 2026-11-28 01:21 | normal pick now | reques
 OK   Layla (40th Anniversary Version / 2010 Remastered) — Derek & The Dominos | last aired 2026-11-23 09:46 | normal pick now | request now
 OK   Layla — Derek & The Dominos | last aired 2026-10-29 09:21 | normal pick now | request now
 OK   Lazing On a Sunday Afternoon — The Czech Philharmonic and Theatre | last aired 2026-11-23 02:44 | normal pick now | request now
-OK   The Last Day Of Summer — The Cure | last aired 2026-11-21 02:52 | normal pick now | request now
+WAIT The Last Day Of Summer — The Cure | last aired 2026-12-08 01:52 | normal pick from 2026-12-09 13:52 | request from 2026-12-08 21:52
 OK   The Last Stand — Sabaton | last aired 2026-12-02 23:59 | normal pick now | request now
