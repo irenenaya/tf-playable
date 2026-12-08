@@ -1,14 +1,14 @@
-Track status, artists filed under FL (built Tue Dec 8, 3:25 AM PST (11:25 UTC)). Times in UTC.
+Track status, artists filed under FL (built Tue Dec 8, 3:35 AM PST (11:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Fleet Foxes — Helplessness Blues | last aired 2026-12-06 11:26 | normal pick from 2026-12-08 11:26 | request from 2026-12-08 11:26
+OK   Fleet Foxes — Helplessness Blues | last aired 2026-12-06 11:26 | normal pick now | request now
 OK   Fleet Foxes — Mykonos | last aired 2026-12-06 11:22 | normal pick now | request now
 WAIT Fleet Foxes — White Winter Hymnal | last aired 2026-12-06 20:29 | normal pick from 2026-12-08 20:29 | request from 2026-12-08 20:29
 WAIT Fleetwood Mac — Albatross | last aired 2026-12-06 17:10 | normal pick from 2026-12-08 17:10 | request from 2026-12-08 17:10
 OK   Fleetwood Mac — Dreams (2001 Remaster) | last aired 2026-12-01 18:42 | normal pick now | request now
 WAIT Fleetwood Mac — Dreams (2004 Remaster) | last aired 2026-12-06 13:05 | normal pick from 2026-12-08 13:05 | request from 2026-12-08 13:05
 WAIT Fleetwood Mac — Go Your Own Way (2004 Remaster) | last aired 2026-12-06 13:02 | normal pick from 2026-12-08 13:02 | request from 2026-12-08 13:02
-WAIT Fleetwood Mac — I Know I'm Not Wrong | last aired 2026-12-07 15:30 | normal pick from 2026-12-09 03:30 | request from 2026-12-08 11:30
+WAIT Fleetwood Mac — I Know I'm Not Wrong | last aired 2026-12-07 15:30 | normal pick from 2026-12-09 03:30 | request now
 OK   Fleetwood Mac — Sara | last aired 2026-11-30 18:42 | normal pick now | request now
 OK   Fleetwood Mac — That's All for Everyone | last aired 2026-12-06 09:32 | normal pick now | request now
 WAIT Fleetwood Mac — The Ledge | last aired 2026-12-07 02:21 | normal pick from 2026-12-08 14:21 | request now
