@@ -1,8 +1,8 @@
-Track status, artists filed under SH (built Mon Dec 7, 9:15 PM PST (05:15 UTC Tue)). Times in UTC.
+Track status, artists filed under SH (built Mon Dec 7, 9:25 PM PST (05:25 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Shaboozey — A Bar Song (Tipsy) | last aired 2026-11-28 18:30 | normal pick now | request now
-OK   Shakatak — Night Birds | last aired 2026-11-28 18:24 | normal pick now | request now
+WAIT Shakatak — Night Birds | last aired 2026-12-08 05:19 | normal pick from 2026-12-09 17:19 | request from 2026-12-09 01:19
 OK   Shakespears Sister — Stay | last aired 2026-11-28 18:20 | normal pick now | request now
 OK   Shearwater — Empty Orchestra | last aired 2026-12-03 08:41 | normal pick now | request now
 WAIT Shellac — The End of Radio | last aired 2026-12-07 21:50 | normal pick from 2026-12-09 09:50 | request from 2026-12-08 17:50
