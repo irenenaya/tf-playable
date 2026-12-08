@@ -1,4 +1,4 @@
-Track status, artists filed under SO (built Tue Dec 8, 11:25 AM PST (19:25 UTC)). Times in UTC.
+Track status, artists filed under SO (built Tue Dec 8, 11:35 AM PST (19:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Soda Stereo — De Música Ligera (Remasterizado 2007) | last aired 2026-12-04 22:27 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Soda Stereo — En La Ciudad De La Furia (MTV Unplugged) | last aired 2026-
 OK   Soda Stereo — Luna Roja (Remasterizado 2007) | last aired 2026-11-30 20:24 | normal pick now | request now
 OK   Soft Cell — Tainted Love | last aired 2026-12-03 17:50 | normal pick now | request now
 OK   Sol Gabetta — Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired 2026-11-28 12:33 | normal pick now | request now
-WAIT Solange — Cranes in the Sky | last aired 2026-12-06 19:30 | normal pick from 2026-12-08 19:30 | request from 2026-12-08 19:30
+OK   Solange — Cranes in the Sky | last aired 2026-12-06 19:30 | normal pick now | request now
 WAIT Solarstone — Evensong | last aired 2026-12-07 14:25 | normal pick from 2026-12-09 02:25 | request now
 WAIT Solisti e Orchestre del Cinema Italiano — L'uomo dell'armonica | last aired 2026-12-07 17:29 | normal pick from 2026-12-09 05:29 | request now
 OK   Sons Of Apollo — Desolate July | last aired 2026-11-28 12:57 | normal pick now | request now
@@ -14,7 +14,7 @@ WAIT Sophie Hunger — Le vent nous portera | last aired 2026-12-07 12:46 | norm
 OK   Sophie Hunger — Shape | last aired 2026-12-05 02:00 | normal pick now | request now
 OK   Sophie Hunger — Supermoon | last aired 2026-11-28 08:10 | normal pick now | request now
 OK   Soul Coughing — Screenwriter's Blues | last aired 2026-11-30 23:53 | normal pick now | request now
-WAIT Soundgarden — Black Hole Sun | last aired 2026-12-07 23:28 | normal pick from 2026-12-09 11:28 | request from 2026-12-08 19:28
+WAIT Soundgarden — Black Hole Sun | last aired 2026-12-07 23:28 | normal pick from 2026-12-09 11:28 | request now
 OK   Soundgarden — Fell On Black Days (Album Version) | last aired 2026-11-28 12:52 | normal pick now | request now
 WAIT Soundgarden — Holy Water (Album Version) | last aired 2026-12-08 01:04 | normal pick from 2026-12-09 13:04 | request from 2026-12-08 21:04
 OK   The Soul Stirrers — Touch The Hem Of His Garment | last aired 2026-11-08 12:14 | normal pick now | request now
