@@ -1,4 +1,4 @@
-Track status, song titles filed under PL (built Tue Dec 8, 8:05 PM PST (04:05 UTC Wed)). Times in UTC.
+Track status, song titles filed under PL (built Tue Dec 8, 8:15 PM PST (04:15 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Plainsong (Remastered) — The Cure | last aired 2026-12-07 15:55 | normal pick now | request now
@@ -9,5 +9,5 @@ OK   please don't call (333) — Khalid | last aired 2026-11-24 08:35 | normal p
 OK   Please Don't Leave Me — P!nk | last aired 2026-10-09 03:01 | normal pick now | request now
 OK   Please Please Please — Sabrina Carpenter | last aired 2026-12-04 02:21 | normal pick now | request now
 WAIT Please Read The Letter — Robert Plant | last aired 2026-12-08 01:36 | normal pick from 2026-12-09 13:36 | request now
-OK   Pleasure Model (Rohaan Remix) — Noisia | last aired 2026-11-09 03:03 | normal pick now | request now
+WAIT Pleasure Model (Rohaan Remix) — Noisia | last aired 2026-12-09 04:05 | normal pick from 2026-12-10 16:05 | request from 2026-12-10 00:05
 OK   Plegaria para un Niño Dormido — Almendra | last aired 2026-12-04 23:51 | normal pick now | request now
