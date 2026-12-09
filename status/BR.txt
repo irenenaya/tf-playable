@@ -1,4 +1,4 @@
-Track status, artists filed under BR (built Tue Dec 8, 7:35 PM PST (03:35 UTC Wed)). Times in UTC.
+Track status, artists filed under BR (built Tue Dec 8, 7:45 PM PST (03:45 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Brainstory — Mnemophobia | last aired 2026-12-01 18:27 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT Breakbot — Baby I'm Yours | last aired 2026-12-08 22:23 | normal pick fro
 OK   Breakestra — Back At The Boathouse | last aired 2026-12-02 18:36 | normal pick now | request now
 OK   Brenda Lee — Rockin' Around The Christmas Tree | last aired 2026-12-02 23:02 | normal pick now | request now
 WAIT Brian Eno — An Ending (Ascent) (Remastered 2019) | last aired 2026-12-08 07:02 | normal pick from 2026-12-10 07:02 | request from 2026-12-10 07:02
-WAIT Brian Eno — Capsule | last aired 2026-12-07 03:44 | normal pick from 2026-12-09 03:44 | request from 2026-12-09 03:44
+OK   Brian Eno — Capsule | last aired 2026-12-07 03:44 | normal pick now | request now
 WAIT Brian Eno — Deep Blue Day (Remastered 2019) | last aired 2026-12-07 18:09 | normal pick from 2026-12-09 18:09 | request from 2026-12-09 18:09
 OK   Brian Eno — Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired 2026-12-07 07:01 | normal pick now | request now
 OK   Brian Eno — Spinning Away | last aired 2026-12-07 06:49 | normal pick now | request now
