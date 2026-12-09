@@ -1,4 +1,4 @@
-Track status, artists filed under GO (built Wed Dec 9, 1:55 PM PST (21:55 UTC)). Times in UTC.
+Track status, artists filed under GO (built Wed Dec 9, 2:05 PM PST (22:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go_A — SHUM | last aired 2026-12-05 20:30 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   GoGo Penguin — Hopopono | last aired 2026-12-06 18:25 | normal pick now |
 OK   GoGo Penguin — Raven | last aired 2026-12-05 14:41 | normal pick now | request now
 OK   Golden Earring — Radar Love | last aired 2026-12-04 03:17 | normal pick now | request now
 WAIT Goldmund — Threnody | last aired 2026-12-09 11:30 | normal pick from 2026-12-11 11:30 | request from 2026-12-11 11:30
-WAIT Gonzales — Gogol | last aired 2026-12-09 02:00 | normal pick from 2026-12-10 14:00 | request from 2026-12-09 22:00
+WAIT Gonzales — Gogol | last aired 2026-12-09 02:00 | normal pick from 2026-12-10 14:00 | request now
 OK   Gordon Lightfoot — Wherefore and Why (LP Version) | last aired 2026-11-29 02:54 | normal pick now | request now
 OK   Gorillaz — Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired 2026-12-05 00:46 | normal pick now | request now
 OK   Gorillaz — Empire Ants (feat. Little Dragon) | last aired 2026-12-03 13:37 | normal pick now | request now
@@ -16,6 +16,6 @@ OK   Gorillaz — Pac-Man (feat. ScHoolboy Q) | last aired 2026-12-07 15:23 | no
 OK   Gorillaz — Rock the House | last aired 2026-12-07 15:19 | normal pick now | request now
 OK   Gorillaz — Souk Eye | last aired 2026-12-01 00:41 | normal pick now | request now
 OK   Gorillaz — The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired 2026-12-05 11:58 | normal pick now | request now
-WAIT Gotan Project — Queremos paz | last aired 2026-12-09 19:27 | normal pick from 2026-12-11 07:27 | request from 2026-12-10 15:27
-WAIT Gotan Project — Santa María (del Buen Ayre) | last aired 2026-12-09 19:05 | normal pick from 2026-12-11 07:05 | request from 2026-12-10 15:05
+WAIT Gotan Project — Queremos paz | last aired 2026-12-09 19:28 | normal pick from 2026-12-11 19:28 | request from 2026-12-11 19:28
+WAIT Gotan Project — Santa María (del Buen Ayre) | last aired 2026-12-09 19:05 | normal pick from 2026-12-11 19:05 | request from 2026-12-11 19:05
 WAIT The Good, The Bad & The Queen — History Song | last aired 2026-12-09 01:33 | normal pick from 2026-12-10 13:33 | request now
