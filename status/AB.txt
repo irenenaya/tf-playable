@@ -1,4 +1,4 @@
-Track status, artists filed under AB (built Tue Dec 8, 8:45 PM PST (04:45 UTC Wed)). Times in UTC.
+Track status, artists filed under AB (built Tue Dec 8, 8:55 PM PST (04:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   ABBA — Dancing Queen | last aired 2026-12-04 02:31 | normal pick now | request now
@@ -6,5 +6,5 @@ WAIT ABBA — Don't Shut Me Down | last aired 2026-12-08 20:26 | normal pick fro
 OK   ABBA — Gimme! Gimme! Gimme! (A Man After Midnight) | last aired 2026-12-04 09:55 | normal pick now | request now
 WAIT ABBA — I Wonder (Departure) | last aired 2026-12-08 20:30 | normal pick from 2026-12-10 08:30 | request from 2026-12-09 16:30
 WAIT ABBA — Waterloo (English Version) | last aired 2026-12-08 19:59 | normal pick from 2026-12-10 07:59 | request from 2026-12-09 15:59
-WAIT Abdullah Ibrahim — Water From An Ancient Well | last aired 2026-12-08 08:52 | normal pick from 2026-12-09 20:52 | request from 2026-12-09 04:52
+WAIT Abdullah Ibrahim — Water From An Ancient Well | last aired 2026-12-08 08:52 | normal pick from 2026-12-09 20:52 | request now
 OK   Abor & Tynna — Baller | last aired 2026-12-03 10:17 | normal pick now | request now
