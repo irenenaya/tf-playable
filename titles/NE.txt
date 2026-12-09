@@ -1,4 +1,4 @@
-Track status, song titles filed under NE (built Wed Dec 9, 3:45 PM PST (23:45 UTC)). Times in UTC.
+Track status, song titles filed under NE (built Wed Dec 9, 3:55 PM PST (23:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Near Dark — Burial | last aired 2026-12-04 11:04 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Never Gonna Give You Up — Rick Astley | last aired 2026-12-05 02:04 | nor
 OK   NEVER — Neuro-sama | last aired 2026-11-21 15:30 | normal pick now | request now
 OK   Never Tear Us Apart — INXS | last aired 2026-12-04 14:06 | normal pick now | request now
 OK   New Grass — Talk Talk | last aired 2026-12-07 10:35 | normal pick now | request now
-WAIT New Light — John Mayer | last aired 2026-12-07 23:52 | normal pick from 2026-12-09 23:52 | request from 2026-12-09 23:52
+OK   New Light — John Mayer | last aired 2026-12-07 23:52 | normal pick now | request now
 OK   New Music Machine (Buffalo Daughter Remix) — Cornelius | last aired 2026-11-30 22:45 | normal pick now | request now
 OK   New Orleans Is Sinking — The Tragically Hip | last aired 2026-12-01 00:14 | normal pick now | request now
 OK   New Year's Day (Remastered 2008) — U2 | last aired 2026-12-05 15:31 | normal pick now | request now
