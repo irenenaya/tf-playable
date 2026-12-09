@@ -1,4 +1,4 @@
-Track status, song titles filed under ST (built Wed Dec 9, 2:45 PM PST (22:45 UTC)). Times in UTC.
+Track status, song titles filed under ST (built Wed Dec 9, 2:55 PM PST (22:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT S.T.A.Y. — Hans Zimmer | last aired 2026-12-09 20:15 | normal pick from 2026-12-11 08:15 | request from 2026-12-10 16:15
@@ -20,7 +20,7 @@ OK   Steal Away — Robbie Dupree | last aired 2026-12-05 01:23 | normal pick no
 OK   Steep Hills of Vicodin Tears — A Winged Victory For The Sullen | last aired 2026-12-07 18:25 | normal pick now | request now
 OK   Steppe — René Aubry | last aired 2026-11-28 18:06 | normal pick now | request now
 OK   Stick Season — Noah Kahan | last aired 2026-12-06 22:05 | normal pick now | request now
-OK   Still Life (2015 Remaster) — Iron Maiden | last aired 2026-11-23 17:40 | normal pick now | request now
+WAIT Still Life (2015 Remaster) — Iron Maiden | last aired 2026-12-09 22:50 | normal pick from 2026-12-11 10:50 | request from 2026-12-10 18:50
 WAIT Still Loving You (2011 Version) — Scorpions | last aired 2026-12-09 04:33 | normal pick from 2026-12-10 16:33 | request from 2026-12-10 00:33
 OK   Still Of The Night (2018 Remaster) — Whitesnake | last aired 2026-12-07 19:06 | normal pick now | request now
 OK   Still Of The Night (Live In Tokyo, Japan / 1993) — Blue Murder | last aired 2026-11-21 15:21 | normal pick now | request now
