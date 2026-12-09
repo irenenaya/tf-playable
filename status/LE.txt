@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Wed Dec 9, 5:25 AM PST (13:25 UTC)). Times in UTC.
+Track status, artists filed under LE (built Wed Dec 9, 5:35 AM PST (13:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT LeAnn Rimes — Blue | last aired 2026-12-09 00:06 | normal pick from 2026-12-10 12:06 | request from 2026-12-09 20:06
@@ -9,7 +9,7 @@ OK   Led Zeppelin — Stairway to Heaven (Remaster) | last aired 2026-12-05 23:5
 WAIT Led Zeppelin — Whole Lotta Love (Remaster) | last aired 2026-12-08 04:33 | normal pick from 2026-12-09 16:33 | request now
 OK   Ledward Kaapana — Salomila (Live) | last aired 2026-12-02 15:06 | normal pick now | request now
 WAIT Lemon Jelly — Ramblin' Man | last aired 2026-12-08 10:20 | normal pick from 2026-12-10 10:20 | request from 2026-12-10 10:20
-WAIT Leon Bridges — Coming Home | last aired 2026-12-08 14:09 | normal pick from 2026-12-10 14:09 | request from 2026-12-10 14:09
+WAIT Leon Bridges — Coming Home | last aired 2026-12-09 13:25 | normal pick from 2026-12-11 13:25 | request from 2026-12-11 13:25
 OK   Leon Larregui — Brillas | last aired 2026-11-26 08:04 | normal pick now | request now
 OK   Leon Larregui — Locos | last aired 2026-12-01 22:35 | normal pick now | request now
 OK   Leonard Bernstein — Candide: Overture | last aired 2026-11-25 15:27 | normal pick now | request now
