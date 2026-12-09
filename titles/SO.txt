@@ -1,11 +1,11 @@
-Track status, song titles filed under SO (built Wed Dec 9, 9:55 AM PST (17:55 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Wed Dec 9, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
 OK   So Far Away — Carole King | last aired 2026-12-06 13:14 | normal pick now | request now
 WAIT So Long, Marianne — Leonard Cohen | last aired 2026-12-08 15:21 | normal pick from 2026-12-10 03:21 | request now
 OK   So Real — Jeff Buckley | last aired 2026-11-16 15:40 | normal pick now | request now
-WAIT So What — Miles Davis | last aired 2026-12-09 14:03 | normal pick from 2026-12-11 02:03 | request from 2026-12-10 10:03
+WAIT So What — Miles Davis | last aired 2026-12-09 14:04 | normal pick from 2026-12-11 02:04 | request from 2026-12-10 10:04
 OK   So What — P!nk | last aired 2026-12-02 06:18 | normal pick now | request now
 OK   Sodade — Cesária Evora | last aired 2026-12-06 04:57 | normal pick now | request now
 OK   Solidarity Forever — Pete Seeger | last aired 2026-12-01 22:55 | normal pick now | request now
@@ -25,7 +25,7 @@ OK   Song To The Siren — This Mortal Coil | last aired 2026-12-04 20:05 | norm
 OK   Songbird — Kenny G | last aired 2026-10-11 11:23 | normal pick now | request now
 WAIT Soon It Will Be Cold Enough to Build Fires — Emancipator | last aired 2026-12-09 08:49 | normal pick from 2026-12-10 20:49 | request from 2026-12-10 04:49
 OK   Souk Eye — Gorillaz | last aired 2026-12-01 00:41 | normal pick now | request now
-WAIT Soukora — Ali Farka Touré | last aired 2026-12-09 15:55 | normal pick from 2026-12-11 03:55 | request from 2026-12-10 11:55
+WAIT Soukora — Ali Farka Touré | last aired 2026-12-09 15:55 | normal pick from 2026-12-11 15:55 | request from 2026-12-11 15:55
 OK   Sound and Vision (2017 Remaster) — David Bowie | last aired 2026-12-06 17:18 | normal pick now | request now
 OK   Soundtrack to Me and You — Swan Dive | last aired 2026-12-05 01:15 | normal pick now | request now
 WAIT Sour Flower — Lianne La Havas | last aired 2026-12-09 13:47 | normal pick from 2026-12-11 13:47 | request from 2026-12-11 13:47
