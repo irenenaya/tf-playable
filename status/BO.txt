@@ -1,7 +1,7 @@
-Track status, artists filed under BO (built Tue Dec 8, 9:45 PM PST (05:45 UTC Wed)). Times in UTC.
+Track status, artists filed under BO (built Tue Dec 8, 9:55 PM PST (05:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Boards of Canada — Blood In The Labyrinth | last aired 2026-12-07 05:49 | normal pick from 2026-12-09 05:49 | request from 2026-12-09 05:49
+OK   Boards of Canada — Blood In The Labyrinth | last aired 2026-12-07 05:49 | normal pick now | request now
 WAIT Boards of Canada — Dayvan Cowboy | last aired 2026-12-08 07:52 | normal pick from 2026-12-10 07:52 | request from 2026-12-10 07:52
 WAIT Boards of Canada — Olson | last aired 2026-12-08 06:58 | normal pick from 2026-12-09 18:58 | request now
 WAIT Boards of Canada — Roygbiv | last aired 2026-12-08 07:44 | normal pick from 2026-12-09 19:44 | request now
@@ -23,7 +23,7 @@ OK   Boney M. — Gotta Go Home | last aired 2026-12-04 00:40 | normal pick now 
 OK   Boney M. — Sunny | last aired 2026-12-04 03:31 | normal pick now | request now
 WAIT Bonnie Tyler — Holding Out for a Hero (From "Footloose" Soundtrack) | last aired 2026-12-07 20:37 | normal pick from 2026-12-09 08:37 | request now
 WAIT Bonnie Tyler — Total Eclipse of the Heart | last aired 2026-12-08 23:56 | normal pick from 2026-12-10 11:56 | request from 2026-12-09 19:56
-WAIT Bonobo — Cirrus | last aired 2026-12-07 17:54 | normal pick from 2026-12-09 05:54 | request now
+OK   Bonobo — Cirrus | last aired 2026-12-07 17:54 | normal pick now | request now
 OK   Bonobo — Kiara | last aired 2026-12-06 09:50 | normal pick now | request now
 WAIT Bonobo — Kong | last aired 2026-12-08 17:39 | normal pick from 2026-12-10 05:39 | request from 2026-12-09 13:39
 WAIT Bonobo — Terrapin | last aired 2026-12-09 03:18 | normal pick from 2026-12-11 03:18 | request from 2026-12-11 03:18
