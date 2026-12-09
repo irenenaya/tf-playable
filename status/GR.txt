@@ -1,10 +1,10 @@
-Track status, artists filed under GR (built Tue Dec 8, 4:45 PM PST (00:45 UTC Wed)). Times in UTC.
+Track status, artists filed under GR (built Tue Dec 8, 4:55 PM PST (00:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   G.Rag & die Landlergschwister — Odessa | last aired 2026-12-05 22:43 | normal pick now | request now
 OK   Grace Jones — I've Seen That Face Before (Libertango) | last aired 2026-12-04 05:15 | normal pick now | request now
 WAIT Grace Jones — Slave To The Rhythm (Hot Blooded Version) | last aired 2026-12-08 02:48 | normal pick from 2026-12-09 14:48 | request now
-WAIT Grand Corps Malade — Mais je t'aime | last aired 2026-12-07 12:49 | normal pick from 2026-12-09 00:49 | request now
+OK   Grand Corps Malade — Mais je t'aime | last aired 2026-12-07 12:49 | normal pick now | request now
 OK   Grateful Dead — Eyes of the World | last aired 2026-12-02 02:31 | normal pick now | request now
 OK   Green Day — American Idiot (Album Version) | last aired 2026-12-06 00:06 | normal pick now | request now
 OK   Greg Shilling — Shampoo | last aired 2026-12-02 00:54 | normal pick now | request now
@@ -17,5 +17,5 @@ OK   Groove Armada — My Friend (Album Version) | last aired 2026-11-28 02:57 |
 OK   Grossstadtgeflüster — Fickt-Euch-Allee | last aired 2026-09-18 10:29 | normal pick now | request now
 WAIT Grouper — Alien Observer | last aired 2026-12-07 07:45 | normal pick from 2026-12-09 07:45 | request from 2026-12-09 07:45
 OK   Grouper — Holding | last aired 2026-12-07 07:49 | normal pick now | request now
-WAIT Grover Washington Jr. — Mister Magic | last aired 2026-12-08 04:55 | normal pick from 2026-12-09 16:55 | request from 2026-12-09 00:55
+WAIT Grover Washington Jr. — Mister Magic | last aired 2026-12-08 04:55 | normal pick from 2026-12-09 16:55 | request now
 OK   The Green — Love I | last aired 2026-10-30 15:06 | normal pick now | request now
