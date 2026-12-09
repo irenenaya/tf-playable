@@ -1,8 +1,8 @@
-Track status, song titles filed under LI (built Wed Dec 9, 10:55 AM PST (18:55 UTC)). Times in UTC.
+Track status, song titles filed under LI (built Wed Dec 9, 11:05 AM PST (19:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Li Beirut (after Joaquín Rodrigo) — Karim Sulayman | last aired 2026-12-07 09:15 | normal pick now | request now
-OK   Libertango (Arr. Yamamoto for Piano 4-Hands) — Beatrice Rana | last aired 2026-12-06 11:04 | normal pick now | request now
+WAIT Libertango (Arr. Yamamoto for Piano 4-Hands) — Beatrice Rana | last aired 2026-12-09 18:56 | normal pick from 2026-12-11 06:56 | request from 2026-12-10 14:56
 WAIT Libertango — Al Di Meola | last aired 2026-12-09 01:18 | normal pick from 2026-12-10 13:18 | request from 2026-12-09 21:18
 OK   Libertango — Rodrigo y Gabriela | last aired 2026-12-06 05:33 | normal pick now | request now
 OK   Libertango — Yo-Yo Ma | last aired 2026-12-06 10:57 | normal pick now | request now
