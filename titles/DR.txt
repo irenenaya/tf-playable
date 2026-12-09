@@ -1,4 +1,4 @@
-Track status, song titles filed under DR (built Wed Dec 9, 2:25 PM PST (22:25 UTC)). Times in UTC.
+Track status, song titles filed under DR (built Wed Dec 9, 2:35 PM PST (22:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   DRAW THE LINE — From Fall to Spring | last aired 2026-12-04 12:51 | normal pick now | request now
@@ -9,6 +9,6 @@ OK   Dreamin' (Album Version) — George Benson | last aired 2026-12-01 08:11 | 
 WAIT Dreams (2001 Remaster) — Fleetwood Mac | last aired 2026-12-09 21:06 | normal pick from 2026-12-11 09:06 | request from 2026-12-10 17:06
 WAIT Dreams (2004 Remaster) — Fleetwood Mac | last aired 2026-12-08 13:30 | normal pick from 2026-12-10 13:30 | request from 2026-12-10 13:30
 OK   Dreams — The Cranberries | last aired 2026-12-05 05:38 | normal pick now | request now
-OK   Drink — Alestorm | last aired 2026-12-04 00:19 | normal pick now | request now
+WAIT Drink — Alestorm | last aired 2026-12-09 22:26 | normal pick from 2026-12-11 10:26 | request from 2026-12-10 18:26
 WAIT Drops of Jupiter (Tell Me) — Train | last aired 2026-12-08 16:46 | normal pick from 2026-12-10 16:46 | request from 2026-12-10 16:46
 WAIT The Drugs Don't Work (Remastered 2016) — The Verve | last aired 2026-12-08 20:52 | normal pick from 2026-12-10 08:52 | request now
