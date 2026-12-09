@@ -1,4 +1,4 @@
-Track status, song titles filed under SO (built Wed Dec 9, 11:05 AM PST (19:05 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Wed Dec 9, 11:15 AM PST (19:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT So Long, Marianne — Leonard Cohen | last aired 2026-12-08 15:21 | normal 
 OK   So Real — Jeff Buckley | last aired 2026-11-16 15:40 | normal pick now | request now
 WAIT So What — Miles Davis | last aired 2026-12-09 14:04 | normal pick from 2026-12-11 02:04 | request from 2026-12-10 10:04
 OK   So What — P!nk | last aired 2026-12-02 06:18 | normal pick now | request now
-OK   Sodade — Cesária Evora | last aired 2026-12-06 04:57 | normal pick now | request now
+WAIT Sodade — Cesária Evora | last aired 2026-12-09 19:11 | normal pick from 2026-12-11 07:11 | request from 2026-12-10 15:11
 OK   Solidarity Forever — Pete Seeger | last aired 2026-12-01 22:55 | normal pick now | request now
 OK   Solitude — Geoffrey Oryema | last aired 2026-12-05 00:42 | normal pick now | request now
 OK   Some Place We Called Home — Piotr Musial | last aired 2026-12-04 18:22 | normal pick now | request now
