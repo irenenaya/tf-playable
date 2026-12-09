@@ -1,7 +1,7 @@
-Track status, artists filed under FO (built Tue Dec 8, 7:45 PM PST (03:45 UTC Wed)). Times in UTC.
+Track status, artists filed under FO (built Tue Dec 8, 7:55 PM PST (03:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Foo Fighters — Everlong | last aired 2026-12-07 21:32 | normal pick from 2026-12-09 09:32 | request now
-WAIT Foster The People — Sit Next to Me | last aired 2026-12-07 15:51 | normal pick from 2026-12-09 03:51 | request now
+OK   Foster The People — Sit Next to Me | last aired 2026-12-07 15:51 | normal pick now | request now
 OK   Fountains Of Wayne — Stacy's Mom | last aired 2026-12-05 13:10 | normal pick now | request now
 WAIT Four Tet — Two Thousand and Seventeen | last aired 2026-12-08 17:35 | normal pick from 2026-12-10 17:35 | request from 2026-12-10 17:35

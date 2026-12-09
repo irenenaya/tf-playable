@@ -1,7 +1,7 @@
-Track status, song titles filed under SP (built Tue Dec 8, 7:45 PM PST (03:45 UTC Wed)). Times in UTC.
+Track status, song titles filed under SP (built Tue Dec 8, 7:55 PM PST (03:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Space Jam — Quad City DJ's | last aired 2026-11-23 17:20 | normal pick now | request now
+WAIT Space Jam — Quad City DJ's | last aired 2026-12-09 03:49 | normal pick from 2026-12-10 15:49 | request from 2026-12-09 23:49
 OK   Space Lion — Seatbelts | last aired 2026-12-06 08:59 | normal pick now | request now
 WAIT Space Oddity — David Bowie | last aired 2026-12-07 18:53 | normal pick from 2026-12-09 06:53 | request now
 OK   Space Song — Beach House | last aired 2026-12-07 02:57 | normal pick now | request now
