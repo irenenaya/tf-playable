@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Tue Dec 8, 5:45 PM PST (01:45 UTC Wed)). Times in UTC.
+Track status, artists filed under BE (built Tue Dec 8, 5:55 PM PST (01:55 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Beach House — Bluebird | last aired 2026-12-06 09:59 | normal pick now | request now
@@ -44,7 +44,7 @@ OK   The Beatles — Girl (Remastered) | last aired 2026-12-01 18:59 | normal pi
 OK   The Beatles — Golden Slumbers (Remastered) | last aired 2026-11-29 16:55 | normal pick now | request now
 OK   The Beatles — Here Comes The Sun (2019 Mix) | last aired 2026-12-05 05:47 | normal pick now | request now
 OK   The Beatles — Lucy In The Sky With Diamonds (Remastered 2009) | last aired 2026-12-04 14:35 | normal pick now | request now
-WAIT The Beatles — Octopus's Garden (Remastered) | last aired 2026-12-07 13:55 | normal pick from 2026-12-09 01:55 | request now
+OK   The Beatles — Octopus's Garden (Remastered) | last aired 2026-12-07 13:55 | normal pick now | request now
 WAIT The Beatles — Rain (Remastered) | last aired 2026-12-07 16:50 | normal pick from 2026-12-09 04:50 | request now
 OK   The Beatles — Revolution 9 (Remastered 2009) | last aired 2026-11-09 21:05 | normal pick now | request now
 OK   The Beatles — Strawberry Fields Forever | last aired 2026-12-04 11:58 | normal pick now | request now
