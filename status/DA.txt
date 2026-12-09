@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Wed Dec 9, 12:15 PM PST (20:15 UTC)). Times in UTC.
+Track status, artists filed under DA (built Wed Dec 9, 12:25 PM PST (20:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-09 05:19 | normal pick from 2026-12-10 17:19 | request from 2026-12-10 01:19
@@ -32,7 +32,7 @@ OK   David Bowie — Rebel Rebel | last aired 2026-12-01 22:01 | normal pick now
 OK   David Bowie — Slip Away | last aired 2026-12-07 04:24 | normal pick now | request now
 OK   David Bowie — Slow Burn | last aired 2026-12-05 04:07 | normal pick now | request now
 OK   David Bowie — Sound and Vision (2017 Remaster) | last aired 2026-12-06 17:18 | normal pick now | request now
-OK   David Bowie — Space Oddity | last aired 2026-12-07 18:53 | normal pick now | request now
+WAIT David Bowie — Space Oddity | last aired 2026-12-09 20:21 | normal pick from 2026-12-11 08:21 | request from 2026-12-10 16:21
 OK   David Bowie — Starman (2012 Remaster) | last aired 2026-12-03 09:31 | normal pick now | request now
 OK   David Bowie — Subterraneans (2017 Remaster) | last aired 2026-12-02 19:46 | normal pick now | request now
 WAIT David Bowie — Warszawa (2017 Remaster) | last aired 2026-12-08 21:01 | normal pick from 2026-12-10 09:01 | request now
