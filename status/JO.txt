@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Wed Dec 9, 11:45 AM PST (19:45 UTC)). Times in UTC.
+Track status, artists filed under JO (built Wed Dec 9, 11:55 AM PST (19:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -48,7 +48,7 @@ OK   Jonathan Parecki — Senbonzakura (Hatsune Miku) | last aired 2026-12-04 19
 WAIT Joni Mitchell — A Case of You | last aired 2026-12-09 12:22 | normal pick from 2026-12-11 12:22 | request from 2026-12-11 12:22
 OK   Joni Mitchell — At Last (LP Version) | last aired 2026-12-07 21:59 | normal pick now | request now
 WAIT Joni Mitchell — River | last aired 2026-12-09 11:53 | normal pick from 2026-12-11 11:53 | request from 2026-12-11 11:53
-OK   Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-02 11:53 | normal pick now | request now
+WAIT Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-09 19:42 | normal pick from 2026-12-11 07:42 | request from 2026-12-10 15:42
 OK   Josh Rouse — 1972 | last aired 2026-12-04 19:06 | normal pick now | request now
 OK   Josh Rouse — Street Lights | last aired 2026-12-03 23:48 | normal pick now | request now
 WAIT José González — Heartbeats | last aired 2026-12-09 13:22 | normal pick from 2026-12-11 13:22 | request from 2026-12-11 13:22
