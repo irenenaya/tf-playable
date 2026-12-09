@@ -1,4 +1,4 @@
-Track status, song titles filed under SP (built Wed Dec 9, 2:55 AM PST (10:55 UTC)). Times in UTC.
+Track status, song titles filed under SP (built Wed Dec 9, 3:15 AM PST (11:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Space Jam — Quad City DJ's | last aired 2026-12-09 03:50 | normal pick from 2026-12-10 15:50 | request from 2026-12-09 23:50
@@ -6,10 +6,10 @@ OK   Space Lion — Seatbelts | last aired 2026-12-06 08:59 | normal pick now | 
 OK   Space Oddity — David Bowie | last aired 2026-12-07 18:53 | normal pick now | request now
 WAIT Space Song — Beach House | last aired 2026-12-09 09:22 | normal pick from 2026-12-11 09:22 | request from 2026-12-11 09:22
 OK   SPACEDOG (OhtoPlaya Remix) — OhtoPlaya | last aired 2026-11-21 15:01 | normal pick now | request now
-WAIT Spanish Caravan — The Doors | last aired 2026-12-08 15:00 | normal pick from 2026-12-10 03:00 | request from 2026-12-09 11:00
+WAIT Spanish Caravan — The Doors | last aired 2026-12-08 15:00 | normal pick from 2026-12-10 03:00 | request now
 OK   Spanish Castles In Space — The Orb | last aired 2026-11-26 15:16 | normal pick now | request now
 OK   Spellbound — Siouxsie & The Banshees | last aired 2026-11-22 23:41 | normal pick now | request now
-OK   Spiegel im spiegel — Arvo Pärt | last aired 2026-12-03 06:57 | normal pick now | request now
+WAIT Spiegel im spiegel — Arvo Pärt | last aired 2026-12-09 10:54 | normal pick from 2026-12-10 22:54 | request from 2026-12-10 06:54
 OK   Spinning Around — Kylie Minogue | last aired 2026-12-05 13:41 | normal pick now | request now
 OK   Spinning Away — Brian Eno | last aired 2026-12-07 06:49 | normal pick now | request now
 OK   SPIRITS — Nothing More | last aired 2026-12-05 15:59 | normal pick now | request now
