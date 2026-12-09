@@ -1,4 +1,4 @@
-Track status, artists filed under LA (built Wed Dec 9, 2:05 AM PST (10:05 UTC)). Times in UTC.
+Track status, artists filed under LA (built Wed Dec 9, 2:15 AM PST (10:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   La Fenice — Le Chant des oiseaux | last aired 2026-11-26 11:56 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Laibach — The Whistleblowers | last aired 2026-12-05 04:30 | normal pick 
 OK   Laith Al-Deen — Dein Lied | last aired 2026-12-03 20:33 | normal pick now | request now
 WAIT Lamb — Bonfire | last aired 2026-12-08 11:18 | normal pick from 2026-12-10 11:18 | request from 2026-12-10 11:18
 WAIT Lamb — Gorecki | last aired 2026-12-09 05:59 | normal pick from 2026-12-11 05:59 | request from 2026-12-11 05:59
-WAIT Lana Del Rey — Diet Mountain Dew | last aired 2026-12-07 22:06 | normal pick from 2026-12-09 10:06 | request now
+OK   Lana Del Rey — Diet Mountain Dew | last aired 2026-12-07 22:06 | normal pick now | request now
 WAIT Lana Del Rey — Heroin | last aired 2026-12-08 13:01 | normal pick from 2026-12-10 01:01 | request now
 WAIT Lana Del Rey — Salvatore | last aired 2026-12-08 02:14 | normal pick from 2026-12-09 14:14 | request now
 WAIT Lana Del Rey — Venice Bitch | last aired 2026-12-08 08:38 | normal pick from 2026-12-09 20:38 | request now
