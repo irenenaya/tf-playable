@@ -1,9 +1,9 @@
-Track status, song titles filed under AF (built Tue Dec 8, 4:05 PM PST (00:05 UTC Wed)). Times in UTC.
+Track status, song titles filed under AF (built Tue Dec 8, 4:15 PM PST (00:15 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Forest — The Cure | last aired 2026-12-02 17:00 | normal pick now | request now
 OK   affection — BETWEEN FRIENDS | last aired 2026-12-01 19:13 | normal pick now | request now
-WAIT Affirmation (Album Version) — George Benson | last aired 2026-12-07 12:07 | normal pick from 2026-12-09 00:07 | request now
+OK   Affirmation (Album Version) — George Benson | last aired 2026-12-07 12:07 | normal pick now | request now
 OK   Africa — Perpetuum Jazzile | last aired 2026-12-06 18:53 | normal pick now | request now
 WAIT Africa — Toto | last aired 2026-12-08 09:02 | normal pick from 2026-12-10 09:02 | request from 2026-12-10 09:02
 OK   After Dark — Mr.Kitty | last aired 2026-12-07 11:44 | normal pick now | request now
