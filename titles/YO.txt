@@ -1,4 +1,4 @@
-Track status, song titles filed under YO (built Thu Dec 10, 3:45 AM PST (11:45 UTC)). Times in UTC.
+Track status, song titles filed under YO (built Thu Dec 10, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   You and I — Papooz | last aired 2026-12-05 03:17 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   You Are — Lionel Richie | last aired 2026-12-08 00:26 | normal pick now |
 OK   You Are Not Alone — Michael Jackson | last aired 2026-12-07 15:33 | normal pick now | request now
 OK   You Are So Beautiful — Charles Lloyd | last aired 2026-12-06 18:45 | normal pick now | request now
 OK   You Are So Beautiful — Charles Lloyd & The Marvels | last aired 2026-11-30 23:09 | normal pick now | request now
-WAIT You Belong to Me (2016 Remaster) — The Doobie Brothers | last aired 2026-12-09 15:52 | normal pick from 2026-12-11 03:52 | request from 2026-12-10 11:52
+WAIT You Belong to Me (2016 Remaster) — The Doobie Brothers | last aired 2026-12-09 15:52 | normal pick from 2026-12-11 03:52 | request now
 WAIT You Can Call Me Al — Paul Simon | last aired 2026-12-08 16:10 | normal pick from 2026-12-10 16:10 | request from 2026-12-10 16:10
 OK   You Can Have It All — Yo La Tengo | last aired 2026-12-07 08:42 | normal pick now | request now
 OK   You Can't Always Get What You Want — The Rolling Stones | last aired 2026-11-14 05:54 | normal pick now | request now
@@ -18,7 +18,7 @@ OK   You Know Me Better Than I Know Myself — Cult With No Name | last aired 20
 OK   You Know, You Know (Album Version) — John McLaughlin | last aired 2026-11-26 15:56 | normal pick now | request now
 OK   You — The Jetzons | last aired 2026-11-21 22:32 | normal pick now | request now
 WAIT You're The One That I Want — Angus & Julia Stone | last aired 2026-12-09 16:17 | normal pick from 2026-12-11 16:17 | request from 2026-12-11 16:17
-WAIT Young And Beautiful — Lana Del Rey | last aired 2026-12-08 11:57 | normal pick from 2026-12-10 11:57 | request from 2026-12-10 11:57
+OK   Young And Beautiful — Lana Del Rey | last aired 2026-12-08 11:57 | normal pick now | request now
 OK   Young Lady, You're Scaring Me — Ron Gallo | last aired 2026-11-19 13:31 | normal pick now | request now
 OK   Your Flag Decal Won't Get You into Heaven Anymore — John Prine | last aired 2026-12-06 22:02 | normal pick now | request now
 OK   Your Hand in Mine — Explosions In The Sky | last aired 2026-12-07 09:59 | normal pick now | request now
