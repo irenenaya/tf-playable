@@ -1,4 +1,4 @@
-Track status, artists filed under AS (built Thu Dec 10, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, artists filed under AS (built Thu Dec 10, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ashley Tisdale — Bop to the Top | last aired 2026-10-19 22:50 | normal pick now | request now
@@ -6,5 +6,5 @@ OK   Ashra — Kazoo | last aired 2026-11-22 16:14 | normal pick now | request n
 OK   Ashra — Midnight On Mars | last aired 2026-12-01 01:22 | normal pick now | request now
 OK   Ashra — Sunrain | last aired 2026-12-02 19:38 | normal pick now | request now
 OK   Aster Aweke — Tizita | last aired 2026-12-05 02:47 | normal pick now | request now
-WAIT Astor Piazzolla — Adiós Nonino | last aired 2026-12-10 20:47 | normal pick from 2026-12-12 08:47 | request from 2026-12-11 16:47
+WAIT Astor Piazzolla — Adiós Nonino | last aired 2026-12-10 20:48 | normal pick from 2026-12-12 08:48 | request from 2026-12-11 16:48
 WAIT Astor Piazzolla — Milonga Del Angel | last aired 2026-12-10 20:15 | normal pick from 2026-12-12 08:15 | request from 2026-12-11 16:15
