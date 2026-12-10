@@ -1,4 +1,4 @@
-Track status, artists filed under GI (built Thu Dec 10, 10:15 AM PST (18:15 UTC)). Times in UTC.
+Track status, artists filed under GI (built Thu Dec 10, 10:25 AM PST (18:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Gianna Nannini — La differenza (Gold) | last aired 2026-12-08 06:08 | normal pick now | request now
@@ -6,6 +6,6 @@ OK   Giant Squid — Versus the Siren (2023 Remaster) | last aired 2026-12-05 11
 OK   Gigi Perez — Sailor Song | last aired 2026-12-04 22:50 | normal pick now | request now
 OK   Gilbert Bécaud — Le Pianiste de Varsovie | last aired 2026-12-03 12:33 | normal pick now | request now
 OK   Gilbert Bécaud — Nathalie | last aired 2026-12-04 04:02 | normal pick now | request now
-OK   Gilberto Gil — Aquele Abraço | last aired 2026-12-06 22:47 | normal pick now | request now
+WAIT Gilberto Gil — Aquele Abraço | last aired 2026-12-10 18:14 | normal pick from 2026-12-12 06:14 | request from 2026-12-11 14:14
 OK   Gipsy Kings — Bamboleo | last aired 2026-12-08 15:33 | normal pick now | request now
 OK   Girls' Generation — Gee | last aired 2026-12-02 20:52 | normal pick now | request now
