@@ -1,4 +1,4 @@
-Track status, song titles filed under HE (built Wed Dec 9, 4:55 PM PST (00:55 UTC Thu)). Times in UTC.
+Track status, song titles filed under HE (built Wed Dec 9, 5:05 PM PST (01:05 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   "Heroes" (2017 Remaster) — David Bowie | last aired 2026-12-01 09:02 | normal pick now | request now
@@ -24,5 +24,5 @@ OK   Her Yerde Sen (Akustik) — Zeynep Bastık | last aired 2026-12-07 09:12 | 
 OK   Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) — Robert Fripp | last aired 2026-12-08 06:32 | normal pick now | request now
 WAIT Here Comes The Sun (2019 Mix) — The Beatles | last aired 2026-12-09 13:37 | normal pick from 2026-12-11 13:37 | request from 2026-12-11 13:37
 OK   Heresy (Nine Inch Noize Version) — Nine Inch Nails | last aired 2026-11-23 02:40 | normal pick now | request now
-WAIT Heroin — Lana Del Rey | last aired 2026-12-08 13:01 | normal pick from 2026-12-10 01:01 | request now
+OK   Heroin — Lana Del Rey | last aired 2026-12-08 13:01 | normal pick now | request now
 OK   Hey Joe (Live At Winterland, San Francisco, CA) — Jimi Hendrix | last aired 2026-12-07 14:44 | normal pick now | request now

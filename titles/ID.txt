@@ -1,6 +1,6 @@
-Track status, song titles filed under ID (built Wed Dec 9, 4:55 PM PST (00:55 UTC Thu)). Times in UTC.
+Track status, song titles filed under ID (built Wed Dec 9, 5:05 PM PST (01:05 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   I Don't Feel It Anymore (Song of the Sparrow) (Remastered) — William Fitzsimmons | last aired 2026-12-07 16:09 | normal pick now | request now
 OK   I Dreamed About Elvis — Dolly Parton | last aired 2026-12-06 22:08 | normal pick now | request now
-OK   I'd Rather Go Blind — Etta James | last aired 2026-12-06 01:21 | normal pick now | request now
+WAIT I'd Rather Go Blind — Etta James | last aired 2026-12-10 00:57 | normal pick from 2026-12-11 12:57 | request from 2026-12-10 20:57
