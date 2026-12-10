@@ -1,4 +1,4 @@
-Track status, song titles filed under FA (built Thu Dec 10, 11:55 AM PST (19:55 UTC)). Times in UTC.
+Track status, song titles filed under FA (built Thu Dec 10, 12:35 PM PST (20:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Face to Face — Daft Punk | last aired 2026-12-06 23:00 | normal pick now | request now
@@ -7,9 +7,9 @@ WAIT Fade Into You — Mazzy Star | last aired 2026-12-10 08:47 | normal pick fr
 OK   Fade To Grey — Visage | last aired 2026-12-01 23:37 | normal pick now | request now
 OK   Fado Vadio (Má Fama) — Ana Sofia Varela | last aired 2026-12-02 15:33 | normal pick now | request now
 OK   Fail Upward For A Change — Tom Konkle | last aired 2026-11-19 14:09 | normal pick now | request now
-WAIT Fairytale — Alexander Rybak | last aired 2026-12-08 20:09 | normal pick from 2026-12-10 20:09 | request from 2026-12-10 20:09
+OK   Fairytale — Alexander Rybak | last aired 2026-12-08 20:09 | normal pick now | request now
 OK   Fait Accompli — Curve | last aired 2026-12-04 02:59 | normal pick now | request now
-WAIT Fake Tales Of San Francisco — Arctic Monkeys | last aired 2026-12-10 00:23 | normal pick from 2026-12-11 12:23 | request from 2026-12-10 20:23
+WAIT Fake Tales Of San Francisco — Arctic Monkeys | last aired 2026-12-10 00:23 | normal pick from 2026-12-11 12:23 | request now
 OK   Fallen (Album Mix) — Sarah McLachlan | last aired 2026-12-07 02:48 | normal pick now | request now
 WAIT Fallen Star — Djivan Gasparyan | last aired 2026-12-10 19:45 | normal pick from 2026-12-12 19:45 | request from 2026-12-12 19:45
 WAIT Fallin' (Album Version) — Alicia Keys | last aired 2026-12-09 05:44 | normal pick from 2026-12-11 05:44 | request from 2026-12-11 05:44
