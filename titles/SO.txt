@@ -1,13 +1,13 @@
-Track status, song titles filed under SO (built Thu Dec 10, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Thu Dec 10, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
 WAIT So Far Away — Carole King | last aired 2026-12-09 21:02 | normal pick from 2026-12-11 21:02 | request from 2026-12-11 21:02
 OK   So Long, Marianne — Leonard Cohen | last aired 2026-12-08 15:21 | normal pick now | request now
 OK   So Real — Jeff Buckley | last aired 2026-11-16 15:40 | normal pick now | request now
-WAIT So What — Miles Davis | last aired 2026-12-09 14:04 | normal pick from 2026-12-11 02:04 | request from 2026-12-10 10:04
+WAIT So What — Miles Davis | last aired 2026-12-09 14:04 | normal pick from 2026-12-11 02:04 | request now
 OK   So What — P!nk | last aired 2026-12-02 06:18 | normal pick now | request now
-WAIT Sodade — Cesária Evora | last aired 2026-12-10 06:26 | normal pick from 2026-12-11 18:26 | request from 2026-12-11 02:26
+WAIT Sodade — Cesária Evora | last aired 2026-12-10 06:26 | normal pick from 2026-12-12 06:26 | request from 2026-12-12 06:26
 OK   Solidarity Forever — Pete Seeger | last aired 2026-12-01 22:55 | normal pick now | request now
 OK   Solitude — Geoffrey Oryema | last aired 2026-12-05 00:42 | normal pick now | request now
 OK   Some Place We Called Home — Piotr Musial | last aired 2026-12-04 18:22 | normal pick now | request now
@@ -25,7 +25,7 @@ OK   Song To The Siren — This Mortal Coil | last aired 2026-12-04 20:05 | norm
 OK   Songbird — Kenny G | last aired 2026-10-11 11:23 | normal pick now | request now
 WAIT Soon It Will Be Cold Enough to Build Fires — Emancipator | last aired 2026-12-09 08:49 | normal pick from 2026-12-10 20:49 | request now
 OK   Souk Eye — Gorillaz | last aired 2026-12-01 00:41 | normal pick now | request now
-WAIT Soukora — Ali Farka Touré | last aired 2026-12-10 06:10 | normal pick from 2026-12-12 06:10 | request from 2026-12-12 06:10
+WAIT Soukora — Ali Farka Touré | last aired 2026-12-10 06:11 | normal pick from 2026-12-12 06:11 | request from 2026-12-12 06:11
 OK   Sound and Vision (2017 Remaster) — David Bowie | last aired 2026-12-06 17:18 | normal pick now | request now
 OK   Soundtrack to Me and You — Swan Dive | last aired 2026-12-05 01:15 | normal pick now | request now
 WAIT Sour Flower — Lianne La Havas | last aired 2026-12-09 13:47 | normal pick from 2026-12-11 13:47 | request from 2026-12-11 13:47
