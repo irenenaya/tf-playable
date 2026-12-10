@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Wed Dec 9, 5:35 PM PST (01:35 UTC Thu)). Times in UTC.
+Track status, artists filed under BI (built Wed Dec 9, 5:45 PM PST (01:45 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Bicep — Apricots | last aired 2026-12-04 19:39 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT Bikini Kill — Rebel Girl | last aired 2026-12-09 04:09 | normal pick from
 WAIT Bill Callahan — Riding For The Feeling | last aired 2026-12-09 21:35 | normal pick from 2026-12-11 09:35 | request from 2026-12-10 17:35
 WAIT Bill Evans — Peace Piece (Album Version) | last aired 2026-12-09 03:23 | normal pick from 2026-12-11 03:23 | request from 2026-12-11 03:23
 OK   Bill Monroe & His Blue Grass Boys — Blue Moon Of Kentucky | last aired 2026-11-29 23:55 | normal pick now | request now
-OK   Bill Withers — Ain't No Sunshine (Album Version) | last aired 2026-11-30 03:43 | normal pick now | request now
+WAIT Bill Withers — Ain't No Sunshine (Album Version) | last aired 2026-12-10 01:41 | normal pick from 2026-12-11 13:41 | request from 2026-12-10 21:41
 WAIT Bill Withers — Lovely Day | last aired 2026-12-10 00:59 | normal pick from 2026-12-12 00:59 | request from 2026-12-12 00:59
 WAIT Billie Eilish — BIRDS OF A FEATHER | last aired 2026-12-08 16:29 | normal pick from 2026-12-10 04:29 | request now
 OK   Billie Eilish — Lo Vas A Olvidar | last aired 2026-12-07 03:30 | normal pick now | request now
