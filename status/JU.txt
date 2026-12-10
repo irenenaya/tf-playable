@@ -1,4 +1,4 @@
-Track status, artists filed under JU (built Wed Dec 9, 4:15 PM PST (00:15 UTC Thu)). Times in UTC.
+Track status, artists filed under JU (built Wed Dec 9, 4:25 PM PST (00:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Judas Priest — Breaking the Law | last aired 2026-11-26 01:24 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Julian Lage — Emily | last aired 2026-12-07 14:08 | normal pick now | req
 OK   Julie London — Cry Me A River | last aired 2026-12-06 18:00 | normal pick now | request now
 OK   Julien Baker — Hardline | last aired 2026-12-04 15:07 | normal pick now | request now
 OK   Julio Iglesias — Quiero | last aired 2026-12-06 23:41 | normal pick now | request now
-WAIT Jungle — Busy Earnin' | last aired 2026-12-08 00:18 | normal pick from 2026-12-10 00:18 | request from 2026-12-10 00:18
+OK   Jungle — Busy Earnin' | last aired 2026-12-08 00:18 | normal pick now | request now
 OK   Jungle — Keep Moving | last aired 2026-12-06 03:00 | normal pick now | request now
 OK   Junior H — Ella | last aired 2026-10-25 14:19 | normal pick now | request now
 WAIT Junkie XL — Brothers In Arms | last aired 2026-12-08 23:37 | normal pick from 2026-12-10 11:37 | request now
