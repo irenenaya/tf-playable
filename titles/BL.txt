@@ -1,4 +1,4 @@
-Track status, song titles filed under BL (built Wed Dec 9, 4:05 PM PST (00:05 UTC Thu)). Times in UTC.
+Track status, song titles filed under BL (built Wed Dec 9, 4:15 PM PST (00:15 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Black Diamond — Stratovarius | last aired 2026-12-03 01:00 | normal pick now | request now
@@ -16,7 +16,7 @@ OK   Blessed with a Curse — Bring Me The Horizon | last aired 2026-12-05 23:29
 OK   Blinding Lights — The Weeknd | last aired 2026-12-06 03:13 | normal pick now | request now
 OK   Blitzkrieg Bop — Ramones | last aired 2026-11-28 03:36 | normal pick now | request now
 OK   Blood In The Labyrinth — Boards of Canada | last aired 2026-12-07 05:49 | normal pick now | request now
-OK   Bloodbuzz Ohio (Live in Rome) — The National | last aired 2026-12-07 22:31 | normal pick now | request now
+WAIT Bloodbuzz Ohio (Live in Rome) — The National | last aired 2026-12-10 00:04 | normal pick from 2026-12-11 12:04 | request from 2026-12-10 20:04
 OK   Bloom — Airiel | last aired 2026-12-02 14:26 | normal pick now | request now
 OK   Blue (Flume Remix) — Eiffel 65 | last aired 2026-12-01 00:26 | normal pick now | request now
 WAIT Blue Hotel (Remastered Album Version) — Chris Isaak | last aired 2026-12-08 11:46 | normal pick from 2026-12-10 11:46 | request from 2026-12-10 11:46
