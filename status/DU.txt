@@ -1,4 +1,4 @@
-Track status, artists filed under DU (built Thu Dec 10, 12:15 AM PST (08:15 UTC)). Times in UTC.
+Track status, artists filed under DU (built Thu Dec 10, 12:25 AM PST (08:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Dua Lipa — Don't Start Now | last aired 2026-12-07 15:05 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Dua Lipa — Future Nostalgia | last aired 2026-12-08 16:58 | normal pick n
 OK   Dua Lipa — Houdini | last aired 2026-12-07 21:07 | normal pick now | request now
 OK   Dua Lipa — Training Season | last aired 2026-12-03 11:29 | normal pick now | request now
 WAIT Duke Ellington — In A Sentimental Mood | last aired 2026-12-10 02:17 | normal pick from 2026-12-12 02:17 | request from 2026-12-12 02:17
-WAIT Duncan Laurence — Arcade (feat. FLETCHER) | last aired 2026-12-08 20:20 | normal pick from 2026-12-10 08:20 | request now
+OK   Duncan Laurence — Arcade (feat. FLETCHER) | last aired 2026-12-08 20:20 | normal pick now | request now
 OK   Duncan Sheik — Barely Breathing | last aired 2026-12-03 17:57 | normal pick now | request now
 OK   Duran Duran — Notorious (2010 Remaster) | last aired 2026-12-03 05:55 | normal pick now | request now
 OK   Duran Duran — Ordinary World | last aired 2026-12-05 14:46 | normal pick now | request now
