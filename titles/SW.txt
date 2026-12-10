@@ -1,4 +1,4 @@
-Track status, song titles filed under SW (built Wed Dec 9, 9:25 PM PST (05:25 UTC Thu)). Times in UTC.
+Track status, song titles filed under SW (built Wed Dec 9, 9:35 PM PST (05:35 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato — Mstislav Rostropovich | last aired 2026-12-09 02:02 | normal pick from 2026-12-10 14:02 | request now
@@ -13,5 +13,5 @@ WAIT Sweet Sounds Of Heaven — The Rolling Stones | last aired 2026-12-09 00:09
 OK   Sweet Surrender (Album Version) — Sarah McLachlan | last aired 2026-12-06 12:39 | normal pick now | request now
 OK   Sweet Transvestite — Tim Curry | last aired 2026-10-25 12:34 | normal pick now | request now
 OK   Switched-on Wendy — Luca Di Sabatino | last aired 2026-12-04 18:14 | normal pick now | request now
-OK   The Sweetest Taboo (Remastered Version) — Sade | last aired 2026-12-07 20:20 | normal pick now | request now
+WAIT The Sweetest Taboo (Remastered Version) — Sade | last aired 2026-12-10 05:29 | normal pick from 2026-12-12 05:29 | request from 2026-12-12 05:29
 OK   The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] — Bart&Baker | last aired 2026-12-07 20:25 | normal pick now | request now
