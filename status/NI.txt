@@ -1,4 +1,4 @@
-Track status, artists filed under NI (built Wed Dec 9, 8:15 PM PST (04:15 UTC Thu)). Times in UTC.
+Track status, artists filed under NI (built Wed Dec 9, 8:25 PM PST (04:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Nick Cave & The Bad Seeds — (I'll Love You) Till The End Of The World | last aired 2026-11-30 07:14 | normal pick now | request now
@@ -20,5 +20,5 @@ OK   Nine Inch Nails — Heresy (Nine Inch Noize Version) | last aired 2026-11-2
 WAIT Nine Inch Nails — Hurt | last aired 2026-12-09 04:55 | normal pick from 2026-12-10 16:55 | request now
 OK   Nine Inch Nails — Less Than | last aired 2026-11-26 15:06 | normal pick now | request now
 OK   Nine Inch Nails — The Hand That Feeds | last aired 2026-12-05 18:49 | normal pick now | request now
-WAIT Nirvana — Heart-Shaped Box (Album Version) | last aired 2026-12-08 04:18 | normal pick from 2026-12-10 04:18 | request from 2026-12-10 04:18
+OK   Nirvana — Heart-Shaped Box (Album Version) | last aired 2026-12-08 04:18 | normal pick now | request now
 OK   Nirvana — Smells Like Teen Spirit | last aired 2026-11-30 17:21 | normal pick now | request now
