@@ -1,7 +1,7 @@
-Track status, artists filed under RA (built Thu Dec 10, 4:05 AM PST (12:05 UTC)). Times in UTC.
+Track status, artists filed under RA (built Thu Dec 10, 4:15 AM PST (12:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Radiohead — Paranoid Android | last aired 2026-12-08 12:06 | normal pick from 2026-12-10 12:06 | request from 2026-12-10 12:06
+OK   Radiohead — Paranoid Android | last aired 2026-12-08 12:06 | normal pick now | request now
 WAIT Radiohead — Weird Fishes / Arpeggi | last aired 2026-12-10 00:44 | normal pick from 2026-12-12 00:44 | request from 2026-12-12 00:44
 OK   Rammstein — Deutschland | last aired 2026-12-05 17:59 | normal pick now | request now
 OK   Ramones — Blitzkrieg Bop | last aired 2026-11-28 03:36 | normal pick now | request now
