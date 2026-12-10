@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Wed Dec 9, 7:15 PM PST (03:15 UTC Thu)). Times in UTC.
+Track status, artists filed under LE (built Wed Dec 9, 7:25 PM PST (03:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT LeAnn Rimes — Blue | last aired 2026-12-09 00:06 | normal pick from 2026-12-10 12:06 | request now
@@ -20,7 +20,7 @@ OK   Leonard Cohen — Bird on the Wire | last aired 2026-12-03 20:24 | normal p
 OK   Leonard Cohen — Dance Me to the End of Love | last aired 2026-12-05 05:17 | normal pick now | request now
 OK   Leonard Cohen — Famous Blue Raincoat | last aired 2026-12-08 12:32 | normal pick now | request now
 OK   Leonard Cohen — Hallelujah | last aired 2026-12-08 00:35 | normal pick now | request now
-WAIT Leonard Cohen — So Long, Marianne | last aired 2026-12-08 15:21 | normal pick from 2026-12-10 03:21 | request now
+OK   Leonard Cohen — So Long, Marianne | last aired 2026-12-08 15:21 | normal pick now | request now
 WAIT Leonard Cohen — Suzanne | last aired 2026-12-09 16:32 | normal pick from 2026-12-11 04:32 | request from 2026-12-10 12:32
 OK   Leonard Cohen — Treaty | last aired 2026-11-19 05:49 | normal pick now | request now
 OK   Lester Flatt, Earl Scruggs — Foggy Mountain Breakdown | last aired 2026-12-02 20:24 | normal pick now | request now
