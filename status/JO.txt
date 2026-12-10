@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Thu Dec 10, 8:35 AM PST (16:35 UTC)). Times in UTC.
+Track status, artists filed under JO (built Thu Dec 10, 8:45 AM PST (16:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -20,7 +20,7 @@ OK   Joe Hisaishi — The Path of the Wind (from 'My Neighbor Totoro') | last ai
 OK   Joe Hisaishi — アシタカとサン (from 'Princess Mononoke') | last aired 2026-12-08 15:51 | normal pick now | request now
 OK   Joel Pott — Chances | last aired 2026-10-26 11:28 | normal pick now | request now
 WAIT Johann Johannsson — Flight From The City - Jóhannsson: Flight from the City | last aired 2026-12-10 09:25 | normal pick from 2026-12-12 09:25 | request from 2026-12-12 09:25
-WAIT John Carpenter — Halloween Theme | last aired 2026-12-09 04:43 | normal pick from 2026-12-10 16:43 | request now
+OK   John Carpenter — Halloween Theme | last aired 2026-12-09 04:43 | normal pick now | request now
 WAIT John Coltrane — Lush Life | last aired 2026-12-10 02:28 | normal pick from 2026-12-12 02:28 | request from 2026-12-12 02:28
 OK   John Coltrane — My Favorite Things | last aired 2026-11-30 03:05 | normal pick now | request now
 WAIT John Denver — Take Me Home, Country Roads | last aired 2026-12-08 18:45 | normal pick from 2026-12-10 18:45 | request from 2026-12-10 18:45
