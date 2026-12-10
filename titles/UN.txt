@@ -1,4 +1,4 @@
-Track status, song titles filed under UN (built Thu Dec 10, 1:35 PM PST (21:35 UTC)). Times in UTC.
+Track status, song titles filed under UN (built Thu Dec 10, 1:45 PM PST (21:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT - Unknown —  | last aired 2026-12-10 09:21 | normal pick from 2026-12-11 21:21 | request from 2026-12-11 05:21
@@ -15,7 +15,7 @@ OK   Unravel — Björk | last aired 2026-12-06 22:53 | normal pick now | reques
 WAIT Unstoppable — Lianne La Havas | last aired 2026-12-09 13:07 | normal pick from 2026-12-11 01:07 | request now
 OK   Until Death Do Us Part — Filippo Beck Peccoz | last aired 2026-12-09 04:49 | normal pick now | request now
 OK   Until — Swan Dive | last aired 2026-12-03 04:12 | normal pick now | request now
-WAIT Until We Meet Again — Lisa Gerrard | last aired 2026-12-09 09:38 | normal pick from 2026-12-10 21:38 | request now
+OK   Until We Meet Again — Lisa Gerrard | last aired 2026-12-09 09:38 | normal pick now | request now
 OK   Untitled #3 (Samskeyti) — Sigur Rós | last aired 2026-11-30 08:45 | normal pick now | request now
 OK   Untitled (How Could This Happen to Me?) — Simple Plan | last aired 2026-12-06 00:20 | normal pick now | request now
 WAIT Untitled (How Does It Feel) — D'Angelo | last aired 2026-12-10 05:43 | normal pick from 2026-12-11 17:43 | request from 2026-12-11 01:43
