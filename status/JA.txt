@@ -1,8 +1,8 @@
-Track status, artists filed under JA (built Thu Dec 10, 4:25 AM PST (12:25 UTC)). Times in UTC.
+Track status, artists filed under JA (built Thu Dec 10, 4:35 AM PST (12:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Jack Johnson — Better Together | last aired 2026-12-10 12:09 | normal pick from 2026-12-12 12:09 | request from 2026-12-12 12:09
-OK   Jack Johnson — Upside Down | last aired 2026-11-29 21:52 | normal pick now | request now
+WAIT Jack Johnson — Upside Down | last aired 2026-12-10 12:30 | normal pick from 2026-12-12 00:30 | request from 2026-12-11 08:30
 OK   Jacquees — Won't Turn It Down | last aired 2026-11-25 17:59 | normal pick now | request now
 WAIT James Blake — Retrograde | last aired 2026-12-10 03:21 | normal pick from 2026-12-12 03:21 | request from 2026-12-12 03:21
 OK   James Brown — I Got You (I Feel Good) | last aired 2026-12-02 14:19 | normal pick now | request now
