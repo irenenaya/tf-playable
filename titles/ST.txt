@@ -1,4 +1,4 @@
-Track status, song titles filed under ST (built Fri Dec 11, 5:25 AM PST (13:25 UTC)). Times in UTC.
+Track status, song titles filed under ST (built Fri Dec 11, 5:35 AM PST (13:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   S.T.A.Y. — Hans Zimmer | last aired 2026-12-09 20:15 | normal pick now | request now
@@ -13,7 +13,7 @@ OK   Stardust — Bobby Hutcherson | last aired 2026-12-08 05:43 | normal pick n
 OK   Starman (2012 Remaster) — David Bowie | last aired 2026-12-09 20:34 | normal pick now | request now
 OK   Starry Night — Peggy Gou | last aired 2026-12-07 16:53 | normal pick now | request now
 OK   Start Shootin' — Little People | last aired 2026-10-29 21:58 | normal pick now | request now
-OK   Starálfur — Sigur Rós | last aired 2026-12-06 07:28 | normal pick now | request now
+WAIT Starálfur — Sigur Rós | last aired 2026-12-11 13:32 | normal pick from 2026-12-13 01:32 | request from 2026-12-12 09:32
 OK   Static on the Radio — Jim White | last aired 2026-12-07 11:49 | normal pick now | request now
 OK   Stay — Shakespears Sister | last aired 2026-11-28 18:20 | normal pick now | request now
 OK   Steal Away — Robbie Dupree | last aired 2026-12-05 01:23 | normal pick now | request now
