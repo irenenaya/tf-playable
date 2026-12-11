@@ -1,4 +1,4 @@
-Track status, artists filed under SA (built Thu Dec 10, 4:55 PM PST (00:55 UTC Fri)). Times in UTC.
+Track status, artists filed under SA (built Thu Dec 10, 5:05 PM PST (01:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabaton — The Last Stand | last aired 2026-12-02 23:59 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Sabrina Carpenter — Please Please Please | last aired 2026-12-04 02:21 | 
 OK   Sabrina Carpenter — Taste | last aired 2026-12-09 04:40 | normal pick now | request now
 OK   Sade — By Your Side (Remastered Version) | last aired 2026-12-08 00:21 | normal pick now | request now
 OK   Sade — Cherish the Day (Remastered Version) | last aired 2026-12-07 11:14 | normal pick now | request now
-WAIT Sade — Is It a Crime (Remastered Version) | last aired 2026-12-10 04:57 | normal pick from 2026-12-11 16:57 | request from 2026-12-11 00:57
+WAIT Sade — Is It a Crime (Remastered Version) | last aired 2026-12-10 04:57 | normal pick from 2026-12-11 16:57 | request now
 WAIT Sade — Kiss of Life (Remastered Version) | last aired 2026-12-09 14:40 | normal pick from 2026-12-11 14:40 | request from 2026-12-11 14:40
 WAIT Sade — No Ordinary Love (Remastered Version) | last aired 2026-12-10 23:57 | normal pick from 2026-12-12 11:57 | request from 2026-12-11 19:57
 OK   Sade — Smooth Operator (2011 Remastered) (Remastered Version) | last aired 2026-12-06 09:35 | normal pick now | request now
