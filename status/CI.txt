@@ -1,8 +1,8 @@
-Track status, artists filed under CI (built Fri Dec 11, 10:15 AM PST (18:15 UTC)). Times in UTC.
+Track status, artists filed under CI (built Fri Dec 11, 10:25 AM PST (18:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Cibo Matto — Sugar Water (Album Version) | last aired 2026-12-10 19:50 | normal pick from 2026-12-12 19:50 | request from 2026-12-12 19:50
-WAIT Cigarettes After Sex — Apocalypse | last aired 2026-12-09 18:16 | normal pick from 2026-12-11 18:16 | request from 2026-12-11 18:16
+OK   Cigarettes After Sex — Apocalypse | last aired 2026-12-09 18:16 | normal pick now | request now
 WAIT Cigarettes After Sex — Nothing's Gonna Hurt You Baby | last aired 2026-12-09 18:46 | normal pick from 2026-12-11 18:46 | request from 2026-12-11 18:46
 OK   City — Am Fenster | last aired 2026-12-07 02:01 | normal pick now | request now
 WAIT The Cinematic Orchestra — To Build A Home | last aired 2026-12-10 03:45 | normal pick from 2026-12-12 03:45 | request from 2026-12-12 03:45
