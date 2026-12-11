@@ -1,8 +1,8 @@
-Track status, song titles filed under HE (built Fri Dec 11, 4:15 AM PST (12:15 UTC)). Times in UTC.
+Track status, song titles filed under HE (built Fri Dec 11, 4:26 AM PST (12:26 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT "Heroes" (2017 Remaster) — David Bowie | last aired 2026-12-11 01:11 | normal pick from 2026-12-12 13:11 | request from 2026-12-11 21:11
-WAIT Heart of Gold — Neil Young | last aired 2026-12-11 01:49 | normal pick from 2026-12-13 01:49 | request from 2026-12-13 01:49
+WAIT Heart of Gold — Neil Young | last aired 2026-12-11 12:18 | normal pick from 2026-12-13 12:18 | request from 2026-12-13 12:18
 OK   heart on my sleeve — Ghostwriter | last aired 2026-11-23 02:30 | normal pick now | request now
 OK   Heart To Heart — Child Seat | last aired 2026-12-03 08:12 | normal pick now | request now
 OK   Heart-Shaped Box (Album Version) — Nirvana | last aired 2026-12-08 04:18 | normal pick now | request now
@@ -17,7 +17,7 @@ OK   Hell — Squirrel Nut Zippers | last aired 2026-12-05 12:48 | normal pick n
 OK   Hella Good — Dorian Electra | last aired 2026-11-23 00:06 | normal pick now | request now
 OK   Help Me Lose My Mind — Disclosure | last aired 2026-12-04 06:25 | normal pick now | request now
 OK   Help You Ann — Lyres | last aired 2026-12-09 01:06 | normal pick now | request now
-OK   Helpless — Crosby, Stills, Nash & Young | last aired 2026-12-05 06:18 | normal pick now | request now
+WAIT Helpless — Crosby, Stills, Nash & Young | last aired 2026-12-11 12:21 | normal pick from 2026-12-13 12:21 | request from 2026-12-13 12:21
 WAIT Helplessness Blues — Fleet Foxes | last aired 2026-12-11 11:28 | normal pick from 2026-12-13 11:28 | request from 2026-12-13 11:28
 WAIT Henry Lee (Remastered 2011) — Nick Cave & The Bad Seeds | last aired 2026-12-11 08:43 | normal pick from 2026-12-13 08:43 | request from 2026-12-13 08:43
 OK   Her Yerde Sen (Akustik) — Zeynep Bastık | last aired 2026-12-07 09:12 | normal pick now | request now
