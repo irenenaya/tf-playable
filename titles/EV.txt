@@ -1,8 +1,8 @@
-Track status, song titles filed under EV (built Fri Dec 11, 8:25 AM PST (16:25 UTC)). Times in UTC.
+Track status, song titles filed under EV (built Fri Dec 11, 8:35 AM PST (16:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (Every Time I Turn Around) Back In Love Again (Album Version) — L.T.D. | last aired 2026-12-07 00:51 | normal pick now | request now
-OK   Even In The Quietest Moments — Supertramp | last aired 2026-11-29 22:15 | normal pick now | request now
+WAIT Even In The Quietest Moments — Supertramp | last aired 2026-12-11 16:24 | normal pick from 2026-12-13 04:24 | request from 2026-12-12 12:24
 OK   Evensong — Solarstone | last aired 2026-12-07 14:25 | normal pick now | request now
 OK   Eventually — P!nk | last aired 2026-12-03 01:26 | normal pick now | request now
 OK   Everlong — Foo Fighters | last aired 2026-12-07 21:32 | normal pick now | request now
