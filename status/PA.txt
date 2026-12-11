@@ -1,4 +1,4 @@
-Track status, artists filed under PA (built Fri Dec 11, 7:55 AM PST (15:55 UTC)). Times in UTC.
+Track status, artists filed under PA (built Fri Dec 11, 8:05 AM PST (16:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Paco de Lucía — Entre Dos Aguas | last aired 2026-12-10 20:25 | normal pick from 2026-12-12 08:25 | request from 2026-12-11 16:25
@@ -27,6 +27,6 @@ OK   Paul Mauriat — Love Is Blue (Album Version) | last aired 2026-12-08 22:41
 OK   Paul McCartney — Maybe I’m Amazed (2011 Remaster) | last aired 2026-12-07 00:16 | normal pick now | request now
 OK   Paul McCartney — Monkberry Moon Delight (2012 Remaster) | last aired 2026-12-07 17:40 | normal pick now | request now
 OK   Paul Rodgers — Muddy Water Blues | last aired 2026-12-06 01:39 | normal pick now | request now
-WAIT Paul Simon — Further to Fly | last aired 2026-12-11 12:50 | normal pick from 2026-12-13 00:50 | request from 2026-12-12 08:50
+WAIT Paul Simon — Further to Fly | last aired 2026-12-11 12:50 | normal pick from 2026-12-13 12:50 | request from 2026-12-13 12:50
 WAIT Paul Simon — You Can Call Me Al | last aired 2026-12-10 15:33 | normal pick from 2026-12-12 15:33 | request from 2026-12-12 15:33
 OK   Paula Abdul — Straight Up (Single Version) | last aired 2026-12-03 21:19 | normal pick now | request now
