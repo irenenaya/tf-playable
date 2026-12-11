@@ -1,4 +1,4 @@
-Track status, artists filed under ST (built Thu Dec 10, 6:45 PM PST (02:45 UTC Fri)). Times in UTC.
+Track status, artists filed under ST (built Thu Dec 10, 7:15 PM PST (03:15 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-12-08 10:27 | normal pick now | request now
@@ -10,7 +10,7 @@ WAIT Stars of the Lid — Requiem for Dying Mothers, Pt. 2 | last aired 2026-12-
 OK   Stealers Wheel — Stuck In The Middle With You | last aired 2026-12-03 23:56 | normal pick now | request now
 OK   Steely Dan — Almost Gothic (Album Version) | last aired 2026-12-01 02:55 | normal pick now | request now
 OK   Steely Dan — Babylon Sisters | last aired 2026-12-07 00:56 | normal pick now | request now
-WAIT Steely Dan — Home At Last | last aired 2026-12-09 14:51 | normal pick from 2026-12-11 02:51 | request now
+OK   Steely Dan — Home At Last | last aired 2026-12-09 14:51 | normal pick now | request now
 OK   Steely Dan — Jack of Speed (Album Version) | last aired 2026-12-07 11:25 | normal pick now | request now
 OK   Steely Dan — Kid Charlemagne | last aired 2026-12-05 12:16 | normal pick now | request now
 OK   Steely Dan — Peg | last aired 2026-12-07 00:03 | normal pick now | request now
