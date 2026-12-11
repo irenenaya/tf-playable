@@ -1,7 +1,7 @@
-Track status, artists filed under DA (built Thu Dec 10, 7:55 PM PST (03:55 UTC Fri)). Times in UTC.
+Track status, artists filed under DA (built Thu Dec 10, 8:05 PM PST (04:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-11 02:05 | normal pick from 2026-12-12 14:05 | request from 2026-12-11 22:05
+WAIT D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-11 02:06 | normal pick from 2026-12-13 02:06 | request from 2026-12-13 02:06
 OK   Daft Punk — Around the World | last aired 2026-12-08 03:08 | normal pick now | request now
 OK   Daft Punk — Face to Face | last aired 2026-12-06 23:00 | normal pick now | request now
 OK   Daft Punk feat. Julian Casablancas — Instant Crush (feat. Julian Casablancas) | last aired 2026-11-18 23:26 | normal pick now | request now
@@ -28,7 +28,7 @@ OK   David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-
 OK   David Bowie — Dollar Days | last aired 2026-12-03 13:18 | normal pick now | request now
 OK   David Bowie — Let's Dance (2018 Remaster) | last aired 2026-12-05 16:04 | normal pick now | request now
 OK   David Bowie — Moonage Daydream (2012 Remaster) | last aired 2026-12-02 22:23 | normal pick now | request now
-WAIT David Bowie — Rebel Rebel | last aired 2026-12-11 01:39 | normal pick from 2026-12-12 13:39 | request from 2026-12-11 21:39
+WAIT David Bowie — Rebel Rebel | last aired 2026-12-11 01:40 | normal pick from 2026-12-12 13:40 | request from 2026-12-11 21:40
 OK   David Bowie — Slip Away | last aired 2026-12-07 04:24 | normal pick now | request now
 OK   David Bowie — Slow Burn | last aired 2026-12-05 04:07 | normal pick now | request now
 OK   David Bowie — Sound and Vision (2017 Remaster) | last aired 2026-12-06 17:18 | normal pick now | request now
