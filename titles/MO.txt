@@ -1,9 +1,9 @@
-Track status, song titles filed under MO (built Fri Dec 11, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, song titles filed under MO (built Fri Dec 11, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Molitva — Marija Šerifović | last aired 2026-12-08 20:06 | normal pick now | request now
 OK   momentary lovers — Khalid | last aired 2026-12-03 21:27 | normal pick now | request now
-OK   Money for Nothing — Dire Straits | last aired 2026-12-02 02:36 | normal pick now | request now
+WAIT Money for Nothing — Dire Straits | last aired 2026-12-11 17:01 | normal pick from 2026-12-13 05:01 | request from 2026-12-12 13:01
 OK   Money — Pink Floyd | last aired 2026-12-05 23:00 | normal pick now | request now
 OK   Monkberry Moon Delight (2012 Remaster) — Paul McCartney | last aired 2026-12-07 17:40 | normal pick now | request now
 OK   Mood for a Day (2008 Remaster) — Yes | last aired 2026-12-09 21:44 | normal pick now | request now
