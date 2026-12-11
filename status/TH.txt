@@ -1,8 +1,8 @@
-Track status, artists filed under TH (built Thu Dec 10, 7:45 PM PST (03:45 UTC Fri)). Times in UTC.
+Track status, artists filed under TH (built Thu Dec 10, 7:55 PM PST (03:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Thee Sacred Souls — Live For You | last aired 2026-12-05 08:35 | normal pick now | request now
-OK   Thelonious Monk — 'Round Midnight (Remastered 2013) | last aired 2026-12-06 17:26 | normal pick now | request now
+WAIT Thelonious Monk — 'Round Midnight (Remastered 2013) | last aired 2026-12-11 03:45 | normal pick from 2026-12-13 03:45 | request from 2026-12-13 03:45
 WAIT Thievery Corporation — Facing East | last aired 2026-12-09 08:14 | normal pick from 2026-12-11 08:14 | request from 2026-12-11 08:14
 OK   Thievery Corporation — Le Coeur | last aired 2026-12-08 11:54 | normal pick now | request now
 WAIT Thievery Corporation — Lebanese Blonde | last aired 2026-12-10 19:23 | normal pick from 2026-12-12 19:23 | request from 2026-12-12 19:23
