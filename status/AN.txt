@@ -1,4 +1,4 @@
-Track status, artists filed under AN (built Fri Dec 11, 6:05 PM PST (02:05 UTC Sat)). Times in UTC.
+Track status, artists filed under AN (built Fri Dec 11, 6:15 PM PST (02:15 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ana Sofia Varela — Fado Vadio (Má Fama) | last aired 2026-12-02 15:33 | normal pick now | request now
@@ -18,5 +18,5 @@ OK   ANNIE — Heartbeat | last aired 2026-12-05 09:34 | normal pick now | reque
 OK   ANORAQUE — Ivy | last aired 2026-12-03 01:10 | normal pick now | request now
 OK   Antonio Campo — I Need You More and More (Remastered) | last aired 2026-12-01 07:42 | normal pick now | request now
 WAIT Antonio Carlos Jobim — The Girl From Ipanema | last aired 2026-12-11 02:57 | normal pick from 2026-12-12 14:57 | request now
-WAIT Antonio Carlos Jobim — Wave | last aired 2026-12-11 03:11 | normal pick from 2026-12-13 03:11 | request from 2026-12-13 03:11
+WAIT Antonio Carlos Jobim — Wave | last aired 2026-12-12 02:02 | normal pick from 2026-12-14 02:02 | request from 2026-12-14 02:02
 OK   The Animals — The House of the Rising Sun | last aired 2026-09-29 16:09 | normal pick now | request now

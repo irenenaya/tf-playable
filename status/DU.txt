@@ -1,7 +1,7 @@
-Track status, artists filed under DU (built Fri Dec 11, 6:05 PM PST (02:05 UTC Sat)). Times in UTC.
+Track status, artists filed under DU (built Fri Dec 11, 6:15 PM PST (02:15 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Dua Lipa — Don't Start Now | last aired 2026-12-10 14:15 | normal pick from 2026-12-12 02:15 | request now
+OK   Dua Lipa — Don't Start Now | last aired 2026-12-10 14:15 | normal pick now | request now
 OK   Dua Lipa — Future Nostalgia | last aired 2026-12-08 16:58 | normal pick now | request now
 OK   Dua Lipa — Houdini | last aired 2026-12-07 21:07 | normal pick now | request now
 OK   Dua Lipa — Training Season | last aired 2026-12-03 11:29 | normal pick now | request now
