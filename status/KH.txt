@@ -1,4 +1,4 @@
-Track status, artists filed under KH (built Fri Dec 11, 6:45 PM PST (02:45 UTC Sat)). Times in UTC.
+Track status, artists filed under KH (built Fri Dec 11, 6:55 PM PST (02:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Khalid — momentary lovers | last aired 2026-12-03 21:27 | normal pick now | request now
@@ -8,6 +8,6 @@ WAIT Khruangbin — A Calf Born In Winter | last aired 2026-12-11 23:52 | normal
 WAIT Khruangbin — August 10 | last aired 2026-12-11 23:48 | normal pick from 2026-12-13 23:48 | request from 2026-12-13 23:48
 WAIT Khruangbin — Friday Morning | last aired 2026-12-11 13:17 | normal pick from 2026-12-13 13:17 | request from 2026-12-13 13:17
 OK   Khruangbin — May Ninth | last aired 2026-12-10 10:35 | normal pick now | request now
-WAIT Khruangbin — People Everywhere ii | last aired 2026-12-11 06:50 | normal pick from 2026-12-12 18:50 | request from 2026-12-12 02:50
+WAIT Khruangbin — People Everywhere ii | last aired 2026-12-11 06:50 | normal pick from 2026-12-12 18:50 | request now
 WAIT Khruangbin — Time (You and I) | last aired 2026-12-11 06:44 | normal pick from 2026-12-12 18:44 | request now
 WAIT Khruangbin — White Gloves | last aired 2026-12-11 23:21 | normal pick from 2026-12-13 23:21 | request from 2026-12-13 23:21

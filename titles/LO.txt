@@ -1,7 +1,7 @@
-Track status, song titles filed under LO (built Fri Dec 11, 6:45 PM PST (02:45 UTC Sat)). Times in UTC.
+Track status, song titles filed under LO (built Fri Dec 11, 6:55 PM PST (02:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   L-O-V-E — Nat King Cole | last aired 2026-12-06 14:17 | normal pick now | request now
+WAIT L-O-V-E — Nat King Cole | last aired 2026-12-12 02:48 | normal pick from 2026-12-13 14:48 | request from 2026-12-12 22:48
 OK   Lo Vas A Olvidar — Billie Eilish | last aired 2026-12-07 03:30 | normal pick now | request now
 OK   Locos — Leon Larregui | last aired 2026-12-01 22:35 | normal pick now | request now
 OK   Logic — Euology | last aired 2026-10-30 12:08 | normal pick now | request now
