@@ -1,4 +1,4 @@
-Track status, artists filed under BR (built Fri Dec 11, 6:15 PM PST (02:15 UTC Sat)). Times in UTC.
+Track status, artists filed under BR (built Fri Dec 11, 6:25 PM PST (02:25 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Brainstory — Mnemophobia | last aired 2026-12-01 18:27 | normal pick now | request now
@@ -22,7 +22,7 @@ OK   Bruce Springsteen — Streets of Philadelphia (Single Edit) | last aired 20
 OK   Bruce Springsteen — The River | last aired 2026-12-06 22:24 | normal pick now | request now
 WAIT Bruce Springsteen — Thunder Road | last aired 2026-12-11 16:12 | normal pick from 2026-12-13 16:12 | request from 2026-12-13 16:12
 OK   Bruno Battisti D'Amario — Omaggio a giuliani | last aired 2026-11-26 07:00 | normal pick now | request now
-WAIT Bruno Mars — Gorilla | last aired 2026-12-10 14:24 | normal pick from 2026-12-12 02:24 | request now
+OK   Bruno Mars — Gorilla | last aired 2026-12-10 14:24 | normal pick now | request now
 OK   Bruno Mars — I Just Might | last aired 2026-12-08 16:55 | normal pick now | request now
 OK   Bryan Ferry — Reason or Rhyme | last aired 2026-12-06 18:49 | normal pick now | request now
 OK   The Brian Setzer Orchestra — Jump Jive An' Wail (Album Version) | last aired 2026-12-09 04:46 | normal pick now | request now
