@@ -1,11 +1,11 @@
-Track status, song titles filed under DI (built Sat Dec 12, 7:05 AM PST (15:05 UTC)). Times in UTC.
+Track status, song titles filed under DI (built Sat Dec 12, 7:15 AM PST (15:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) — Perrie | last aired 2026-11-23 02:17 | normal pick now | request now
 OK   Diet Mountain Dew — Lana Del Rey | last aired 2026-12-07 22:06 | normal pick now | request now
 OK   Dinner At Eight — Rufus Wainwright | last aired 2026-12-02 10:22 | normal pick now | request now
 OK   Disco Man — Remi Wolf | last aired 2026-12-07 14:41 | normal pick now | request now
-OK   Disco Yes — Tom Misch | last aired 2026-12-10 14:02 | normal pick now | request now
+WAIT Disco Yes — Tom Misch | last aired 2026-12-12 15:03 | normal pick from 2026-12-14 15:03 | request from 2026-12-14 15:03
 OK   Distant Lover — Marvin Gaye | last aired 2026-12-08 11:29 | normal pick now | request now
 OK   Ditch — Gus Dapperton | last aired 2026-12-03 10:13 | normal pick now | request now
 WAIT Dive — Tycho | last aired 2026-12-12 07:35 | normal pick from 2026-12-14 07:35 | request from 2026-12-14 07:35
