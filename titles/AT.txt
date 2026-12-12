@@ -1,12 +1,12 @@
-Track status, song titles filed under AT (built Sat Dec 12, 4:45 AM PST (12:45 UTC)). Times in UTC.
+Track status, song titles filed under AT (built Sat Dec 12, 4:55 AM PST (12:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Taste of Honey — Herb Alpert's Tijuana Brass | last aired 2026-12-06 13:53 | normal pick now | request now
 OK   A Town with an Ocean View (from 'Kiki's Delivery Service') — Joe Hisaishi | last aired 2026-12-06 16:16 | normal pick now | request now
-WAIT At Last (Acoustic) — Eva Cassidy | last aired 2026-12-10 12:53 | normal pick from 2026-12-12 12:53 | request from 2026-12-12 12:53
+OK   At Last (Acoustic) — Eva Cassidy | last aired 2026-12-10 12:53 | normal pick now | request now
 OK   At Last (Album Version) — Cyndi Lauper | last aired 2026-12-08 20:45 | normal pick now | request now
 WAIT At Last (Album Version) — The Temptations | last aired 2026-12-11 19:20 | normal pick from 2026-12-13 07:20 | request from 2026-12-12 15:20
-OK   At Last (LP Version) — Joni Mitchell | last aired 2026-12-07 21:59 | normal pick now | request now
+WAIT At Last (LP Version) — Joni Mitchell | last aired 2026-12-12 12:48 | normal pick from 2026-12-14 00:48 | request from 2026-12-13 08:48
 OK   At Last — Baby Face Willette | last aired 2026-12-06 13:59 | normal pick now | request now
 WAIT At Last — Etta James | last aired 2026-12-11 08:26 | normal pick from 2026-12-12 20:26 | request now
 OK   At Last — Gene Watson | last aired 2026-11-22 02:07 | normal pick now | request now
