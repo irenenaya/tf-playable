@@ -1,4 +1,4 @@
-Track status, song titles filed under SP (built Sat Dec 12, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, song titles filed under SP (built Sat Dec 12, 2:35 AM PST (10:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Space Jam — Quad City DJ's | last aired 2026-12-09 03:50 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT Space Song — Beach House | last aired 2026-12-11 22:08 | normal pick from
 OK   SPACEDOG (OhtoPlaya Remix) — OhtoPlaya | last aired 2026-11-21 15:01 | normal pick now | request now
 OK   Spanish Caravan — The Doors | last aired 2026-12-08 15:00 | normal pick now | request now
 OK   Spanish Castles In Space — The Orb | last aired 2026-11-26 15:16 | normal pick now | request now
-WAIT Spellbound — Siouxsie & The Banshees | last aired 2026-12-10 22:29 | normal pick from 2026-12-12 10:29 | request now
+OK   Spellbound — Siouxsie & The Banshees | last aired 2026-12-10 22:29 | normal pick now | request now
 WAIT Spiegel im spiegel — Arvo Pärt | last aired 2026-12-11 19:58 | normal pick from 2026-12-13 19:58 | request from 2026-12-13 19:58
 WAIT Spinning Around — Kylie Minogue | last aired 2026-12-12 03:52 | normal pick from 2026-12-13 15:52 | request from 2026-12-12 23:52
 OK   Spinning Away — Brian Eno | last aired 2026-12-07 06:49 | normal pick now | request now
