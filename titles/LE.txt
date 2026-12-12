@@ -1,4 +1,4 @@
-Track status, song titles filed under LE (built Sat Dec 12, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, song titles filed under LE (built Sat Dec 12, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Le Chant des oiseaux — La Fenice | last aired 2026-11-26 11:56 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   leavemealone — Fred again.. | last aired 2026-12-03 01:55 | normal pick n
 OK   Leaves — Ben&Ben | last aired 2026-12-04 12:54 | normal pick now | request now
 WAIT Lebanese Blonde — Thievery Corporation | last aired 2026-12-10 19:23 | normal pick from 2026-12-12 19:23 | request from 2026-12-12 19:23
 OK   Led s severa — Big Foot Mama | last aired 2026-11-19 18:14 | normal pick now | request now
-WAIT Left of the Dial (Ed Stasium Mix) — The Replacements | last aired 2026-12-10 21:59 | normal pick from 2026-12-12 09:59 | request now
+OK   Left of the Dial (Ed Stasium Mix) — The Replacements | last aired 2026-12-10 21:59 | normal pick now | request now
 OK   Lemon — Kenshi Yonezu | last aired 2026-12-04 18:49 | normal pick now | request now
 WAIT Les Nuits — Nightmares On Wax | last aired 2026-12-11 23:24 | normal pick from 2026-12-13 23:24 | request from 2026-12-13 23:24
 OK   LesAlpx — Floating Points | last aired 2026-12-06 11:12 | normal pick now | request now
