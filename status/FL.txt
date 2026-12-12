@@ -1,4 +1,4 @@
-Track status, artists filed under FL (built Sat Dec 12, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, artists filed under FL (built Sat Dec 12, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Fleet Foxes — Helplessness Blues | last aired 2026-12-12 08:45 | normal pick from 2026-12-14 08:45 | request from 2026-12-14 08:45
@@ -12,7 +12,7 @@ OK   Fleetwood Mac — I Know I'm Not Wrong | last aired 2026-12-07 15:30 | norm
 WAIT Fleetwood Mac — Sara | last aired 2026-12-12 22:48 | normal pick from 2026-12-14 10:48 | request from 2026-12-13 18:48
 OK   Fleetwood Mac — That's All for Everyone | last aired 2026-12-06 09:32 | normal pick now | request now
 OK   Fleetwood Mac — The Ledge | last aired 2026-12-07 02:21 | normal pick now | request now
-OK   Fleetwood Mac — Tusk | last aired 2026-12-07 15:15 | normal pick now | request now
+WAIT Fleetwood Mac — Tusk | last aired 2026-12-12 23:01 | normal pick from 2026-12-14 11:01 | request from 2026-12-13 19:01
 OK   Floating Points — Birth4000 | last aired 2026-12-06 11:17 | normal pick now | request now
 OK   Floating Points — Last Bloom | last aired 2026-12-08 06:26 | normal pick now | request now
 OK   Floating Points — LesAlpx | last aired 2026-12-06 11:12 | normal pick now | request now
