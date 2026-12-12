@@ -1,4 +1,4 @@
-Track status, song titles filed under LE (built Sat Dec 12, 1:25 AM PST (09:25 UTC)). Times in UTC.
+Track status, song titles filed under LE (built Sat Dec 12, 1:35 AM PST (09:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Le Chant des oiseaux — La Fenice | last aired 2026-11-26 11:56 | normal pick now | request now
@@ -23,4 +23,4 @@ WAIT Let's Groove (Album Version) — Earth, Wind & Fire | last aired 2026-12-12
 WAIT Let's Stay Together — Al Green | last aired 2026-12-11 14:07 | normal pick from 2026-12-13 14:07 | request from 2026-12-13 14:07
 OK   The Ledge — Fleetwood Mac | last aired 2026-12-07 02:21 | normal pick now | request now
 WAIT The Less I Know The Better — Tame Impala | last aired 2026-12-11 15:04 | normal pick from 2026-12-13 15:04 | request from 2026-12-13 15:04
-OK   The Letter (Live At The Fillmore East/1970) — Joe Cocker | last aired 2026-12-06 13:40 | normal pick now | request now
+WAIT The Letter (Live At The Fillmore East/1970) — Joe Cocker | last aired 2026-12-12 09:31 | normal pick from 2026-12-13 21:31 | request from 2026-12-13 05:31
