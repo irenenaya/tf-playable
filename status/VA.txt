@@ -1,11 +1,11 @@
-Track status, artists filed under VA (built Fri Dec 11, 8:25 PM PST (04:25 UTC Sat)). Times in UTC.
+Track status, artists filed under VA (built Fri Dec 11, 8:45 PM PST (04:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Vampire Lestat — Brutal Love | last aired 2026-10-09 15:42 | normal pick now | request now
 OK   The Vampire Lestat — Dancing With Myself | last aired 2026-10-18 03:44 | normal pick now | request now
 OK   The Vampire Lestat — La Fontaine De Sang | last aired 2026-10-26 01:58 | normal pick now | request now
 OK   Van Halen — Jump (2015 Remaster) | last aired 2026-12-07 23:13 | normal pick now | request now
-OK   Vangelis — Conquest of Paradise | last aired 2026-12-07 13:03 | normal pick now | request now
+WAIT Vangelis — Conquest of Paradise | last aired 2026-12-12 04:23 | normal pick from 2026-12-13 16:23 | request from 2026-12-13 00:23
 OK   Vangelis — La petite fille de la mer | last aired 2026-12-06 20:54 | normal pick now | request now
 OK   Vanilla Ice — Ninja Rap | last aired 2026-11-27 13:32 | normal pick now | request now
 OK   Various Interprets — At Last | last aired 2026-12-10 02:24 | normal pick now | request now
