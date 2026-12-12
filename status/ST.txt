@@ -1,4 +1,4 @@
-Track status, artists filed under ST (built Fri Dec 11, 3:55 PM PST (23:55 UTC)). Times in UTC.
+Track status, artists filed under ST (built Fri Dec 11, 4:05 PM PST (00:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-12-08 10:27 | normal pick now | request now
@@ -13,7 +13,7 @@ WAIT Steely Dan — Babylon Sisters | last aired 2026-12-11 14:58 | normal pick 
 WAIT Steely Dan — Home At Last | last aired 2026-12-11 15:42 | normal pick from 2026-12-13 03:42 | request from 2026-12-12 11:42
 OK   Steely Dan — Jack of Speed (Album Version) | last aired 2026-12-07 11:25 | normal pick now | request now
 OK   Steely Dan — Kid Charlemagne | last aired 2026-12-05 12:16 | normal pick now | request now
-WAIT Steely Dan — Peg | last aired 2026-12-11 14:47 | normal pick from 2026-12-13 14:47 | request from 2026-12-13 14:47
+WAIT Steely Dan — Peg | last aired 2026-12-11 23:57 | normal pick from 2026-12-13 23:57 | request from 2026-12-13 23:57
 OK   Steely Dan — Time Out Of Mind | last aired 2026-12-05 21:29 | normal pick now | request now
 WAIT Steve Miller Band — The Joker | last aired 2026-12-11 01:18 | normal pick from 2026-12-12 13:18 | request now
 OK   Steve Roach — Living the Dream | last aired 2026-12-05 07:05 | normal pick now | request now
@@ -45,7 +45,7 @@ OK   Studio Group — Love Me Tender / Can't Help Falling In Love / Always On My
 OK   Styx — Mr. Roboto | last aired 2026-12-09 03:44 | normal pick now | request now
 OK   The Staple Singers — I'll Take You There | last aired 2026-12-03 06:20 | normal pick now | request now
 OK   The Stone Roses — I Wanna Be Adored | last aired 2026-12-08 04:06 | normal pick now | request now
-WAIT The Strokes — Last Nite | last aired 2026-12-10 00:01 | normal pick from 2026-12-12 00:01 | request from 2026-12-12 00:01
+OK   The Strokes — Last Nite | last aired 2026-12-10 00:01 | normal pick now | request now
 OK   The Strokes — Lonely in the Future | last aired 2026-12-07 18:59 | normal pick now | request now
 OK   The Strokes — Ode To The Mets | last aired 2026-11-27 01:51 | normal pick now | request now
 OK   The Style Council — Iwasadoledadstoyboy | last aired 2026-12-01 04:50 | normal pick now | request now
