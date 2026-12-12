@@ -1,4 +1,4 @@
-Track status, artists filed under HE (built Fri Dec 11, 10:15 PM PST (06:15 UTC Sat)). Times in UTC.
+Track status, artists filed under HE (built Fri Dec 11, 10:25 PM PST (06:25 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Heathered Pearls — Pacific Summits (Pulse Version) | last aired 2026-12-06 09:54 | normal pick now | request now
@@ -21,5 +21,5 @@ OK   Herbert Grönemeyer — Was soll das (Remastered 2016) | last aired 2026-12
 WAIT Herbert Waltl — Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro | last aired 2026-12-11 20:19 | normal pick from 2026-12-13 08:19 | request from 2026-12-12 16:19
 WAIT Herbie Hancock — Chameleon | last aired 2026-12-12 00:36 | normal pick from 2026-12-14 00:36 | request from 2026-12-14 00:36
 WAIT Herbie Hancock — Court And Spark | last aired 2026-12-12 00:53 | normal pick from 2026-12-13 12:53 | request from 2026-12-12 20:53
-WAIT Herbie Hancock — River | last aired 2026-12-10 18:20 | normal pick from 2026-12-12 06:20 | request now
+OK   Herbie Hancock — River | last aired 2026-12-10 18:20 | normal pick now | request now
 OK   The Head And The Heart — Down in the Valley | last aired 2026-12-04 17:35 | normal pick now | request now
