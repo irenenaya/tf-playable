@@ -1,12 +1,12 @@
-Track status, artists filed under SA (built Sun Dec 13, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, artists filed under SA (built Sun Dec 13, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabaton — The Last Stand | last aired 2026-12-02 23:59 | normal pick now | request now
 OK   Sabrina Carpenter — Espresso | last aired 2026-12-01 16:19 | normal pick now | request now
 OK   Sabrina Carpenter — Please Please Please | last aired 2026-12-04 02:21 | normal pick now | request now
 OK   Sabrina Carpenter — Taste | last aired 2026-12-09 04:40 | normal pick now | request now
-WAIT Sade — By Your Side (Remastered Version) | last aired 2026-12-13 08:04 | normal pick from 2026-12-15 08:04 | request from 2026-12-15 08:04
-WAIT Sade — Cherish the Day (Remastered Version) | last aired 2026-12-13 08:09 | normal pick from 2026-12-14 20:09 | request from 2026-12-14 04:09
+WAIT Sade — By Your Side (Remastered Version) | last aired 2026-12-13 08:05 | normal pick from 2026-12-15 08:05 | request from 2026-12-15 08:05
+WAIT Sade — Cherish the Day (Remastered Version) | last aired 2026-12-13 08:10 | normal pick from 2026-12-14 20:10 | request from 2026-12-14 04:10
 OK   Sade — Is It a Crime (Remastered Version) | last aired 2026-12-10 04:57 | normal pick now | request now
 WAIT Sade — Kiss of Life (Remastered Version) | last aired 2026-12-12 00:29 | normal pick from 2026-12-14 00:29 | request from 2026-12-14 00:29
 WAIT Sade — No Ordinary Love (Remastered Version) | last aired 2026-12-12 05:25 | normal pick from 2026-12-14 05:25 | request from 2026-12-14 05:25
@@ -19,7 +19,7 @@ OK   Salvador Sobral — Amar pelos Dois | last aired 2026-12-05 20:17 | normal 
 WAIT Sam Cooke — A Change Is Gonna Come | last aired 2026-12-13 04:12 | normal pick from 2026-12-15 04:12 | request from 2026-12-15 04:12
 WAIT Sampha — (No One Knows Me) Like the Piano | last aired 2026-12-12 05:11 | normal pick from 2026-12-14 05:11 | request from 2026-12-14 05:11
 WAIT Santana — Black Magic Woman | last aired 2026-12-13 09:56 | normal pick from 2026-12-15 09:56 | request from 2026-12-15 09:56
-WAIT Santana — Maria Maria | last aired 2026-12-13 09:26 | normal pick from 2026-12-14 21:26 | request from 2026-12-14 05:26
+WAIT Santana — Maria Maria | last aired 2026-12-13 09:27 | normal pick from 2026-12-15 09:27 | request from 2026-12-15 09:27
 OK   Santana — Oye Como Va | last aired 2026-12-03 12:26 | normal pick now | request now
 OK   Santana — Put Your Lights On | last aired 2026-12-07 11:06 | normal pick now | request now
 WAIT Santana — Samba Pa Ti | last aired 2026-12-13 09:17 | normal pick from 2026-12-15 09:17 | request from 2026-12-15 09:17
