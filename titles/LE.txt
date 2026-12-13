@@ -1,8 +1,8 @@
-Track status, song titles filed under LE (built Sun Dec 13, 11:55 AM PST (19:55 UTC)). Times in UTC.
+Track status, song titles filed under LE (built Sun Dec 13, 12:05 PM PST (20:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Le Chant des oiseaux — La Fenice | last aired 2026-11-26 11:56 | normal pick now | request now
-WAIT Le Coeur — Thievery Corporation | last aired 2026-12-11 22:58 | normal pick from 2026-12-13 22:58 | request from 2026-12-13 22:58
+OK   Le Coeur — Thievery Corporation | last aired 2026-12-11 22:58 | normal pick now | request now
 OK   Le onde — Chris Snelling | last aired 2026-12-10 12:19 | normal pick now | request now
 OK   Le Pianiste de Varsovie — Gilbert Bécaud | last aired 2026-12-03 12:33 | normal pick now | request now
 OK   Le vent nous portera — Sophie Hunger | last aired 2026-12-07 12:46 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Less Than — Nine Inch Nails | last aired 2026-11-26 15:06 | normal pick n
 OK   Let You Go — RY X | last aired 2026-12-04 19:15 | normal pick now | request now
 OK   Let's Dance (2018 Remaster) — David Bowie | last aired 2026-12-05 16:04 | normal pick now | request now
 WAIT Let's Get It On — Marvin Gaye | last aired 2026-12-13 19:21 | normal pick from 2026-12-15 07:21 | request from 2026-12-14 15:21
-WAIT Let's Groove (Album Version) — Earth, Wind & Fire | last aired 2026-12-12 14:36 | normal pick from 2026-12-14 14:36 | request from 2026-12-14 14:36
+WAIT Let's Groove (Album Version) — Earth, Wind & Fire | last aired 2026-12-12 14:36 | normal pick from 2026-12-14 02:36 | request now
 WAIT Let's Stay Together — Al Green | last aired 2026-12-13 04:55 | normal pick from 2026-12-15 04:55 | request from 2026-12-15 04:55
 OK   The Ledge — Fleetwood Mac | last aired 2026-12-07 02:21 | normal pick now | request now
 WAIT The Less I Know The Better — Tame Impala | last aired 2026-12-12 18:04 | normal pick from 2026-12-14 18:04 | request from 2026-12-14 18:04
