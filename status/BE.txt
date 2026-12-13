@@ -1,9 +1,9 @@
-Track status, artists filed under BE (built Sun Dec 13, 3:15 AM PST (11:15 UTC)). Times in UTC.
+Track status, artists filed under BE (built Sun Dec 13, 3:25 AM PST (11:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-12-12 18:17 | normal pick from 2026-12-14 18:17 | request from 2026-12-14 18:17
 WAIT Beach House — Space Song | last aired 2026-12-12 18:12 | normal pick from 2026-12-14 18:12 | request from 2026-12-14 18:12
-WAIT Beastie Boys — Sabotage | last aired 2026-12-12 15:18 | normal pick from 2026-12-14 03:18 | request from 2026-12-13 11:18
+WAIT Beastie Boys — Sabotage | last aired 2026-12-12 15:18 | normal pick from 2026-12-14 03:18 | request now
 OK   Beatrice Rana — Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro | last aired 2026-12-09 02:30 | normal pick now | request now
 OK   Beatrice Rana — Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired 2026-12-09 18:57 | normal pick now | request now
 OK   Beats by Luca — 52 CHICKEN NUGGET (McRave) | last aired 2026-11-26 03:28 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-12-10
 OK   Ben Allison — D.A.V.E. | last aired 2026-11-30 06:26 | normal pick now | request now
 OK   Ben E. King — Stand By Me | last aired 2026-12-06 15:14 | normal pick now | request now
 OK   Ben Harper — Yard Sale | last aired 2026-12-10 11:47 | normal pick now | request now
-WAIT Ben Howard — Only Love | last aired 2026-12-11 11:20 | normal pick from 2026-12-13 11:20 | request from 2026-12-13 11:20
+OK   Ben Howard — Only Love | last aired 2026-12-11 11:20 | normal pick now | request now
 OK   Ben&Ben — Leaves | last aired 2026-12-04 12:54 | normal pick now | request now
 OK   Ben&Ben — Maybe The Night | last aired 2026-12-02 10:35 | normal pick now | request now
 OK   Benjamin Francis Leftwich — Ticket To Ride | last aired 2026-12-04 17:49 | normal pick now | request now
