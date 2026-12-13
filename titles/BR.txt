@@ -1,4 +1,4 @@
-Track status, song titles filed under BR (built Sun Dec 13, 9:15 AM PST (17:15 UTC)). Times in UTC.
+Track status, song titles filed under BR (built Sun Dec 13, 9:25 AM PST (17:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro — Herbert Waltl | last aired 2026-12-11 20:19 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Breaking the Law — Judas Priest | last aired 2026-11-26 01:24 | normal pi
 WAIT Breathe (In the Air) — Pink Floyd | last aired 2026-12-12 23:18 | normal pick from 2026-12-14 11:18 | request from 2026-12-13 19:18
 OK   Breathe Again — Pop Evil | last aired 2026-12-04 19:19 | normal pick now | request now
 OK   Breathing Below Surface (Rerecorded) — Jesse Cook | last aired 2026-11-29 11:38 | normal pick now | request now
-OK   Bridges (Travessia) — Milton Nascimento | last aired 2026-12-06 16:04 | normal pick now | request now
+WAIT Bridges (Travessia) — Milton Nascimento | last aired 2026-12-13 17:15 | normal pick from 2026-12-15 17:15 | request from 2026-12-15 17:15
 OK   Brillas — Leon Larregui | last aired 2026-11-26 08:04 | normal pick now | request now
 OK   Bring Me To Life — Evanescence | last aired 2026-12-08 04:51 | normal pick now | request now
 OK   Brothers in Arms — Dire Straits | last aired 2026-12-11 16:54 | normal pick now | request now
