@@ -1,4 +1,4 @@
-Track status, song titles filed under LO (built Sun Dec 13, 11:25 PM PST (07:25 UTC Mon)). Times in UTC.
+Track status, song titles filed under LO (built Sun Dec 13, 11:35 PM PST (07:35 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT L-O-V-E — Nat King Cole | last aired 2026-12-14 05:40 | normal pick from 2026-12-16 05:40 | request from 2026-12-16 05:40
@@ -6,7 +6,7 @@ OK   Lo Vas A Olvidar — Billie Eilish | last aired 2026-12-07 03:30 | normal p
 OK   Locos — Leon Larregui | last aired 2026-12-01 22:35 | normal pick now | request now
 OK   Logic — Euology | last aired 2026-10-30 12:08 | normal pick now | request now
 OK   London Calling — The Clash | last aired 2026-12-12 08:57 | normal pick now | request now
-WAIT Lonely in the Future — The Strokes | last aired 2026-12-12 19:32 | normal pick from 2026-12-14 07:32 | request now
+OK   Lonely in the Future — The Strokes | last aired 2026-12-12 19:32 | normal pick now | request now
 OK   Long Time Running — The Tragically Hip | last aired 2026-12-04 17:06 | normal pick now | request now
 OK   Longing — Nusrat Fateh Ali Khan | last aired 2026-11-24 10:20 | normal pick now | request now
 OK   Loser — Beck | last aired 2026-12-11 15:21 | normal pick now | request now
