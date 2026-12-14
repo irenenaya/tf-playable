@@ -1,4 +1,4 @@
-Track status, song titles filed under WH (built Mon Dec 14, 9:45 AM PST (17:45 UTC)). Times in UTC.
+Track status, song titles filed under WH (built Mon Dec 14, 9:55 AM PST (17:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Whistleblowers — Laibach | last aired 2026-12-05 04:30 | normal pick now | request now
@@ -25,7 +25,7 @@ OK   Where Were You (Live) — Jeff Beck | last aired 2026-12-11 15:39 | normal 
 OK   Wherefore and Why (LP Version) — Gordon Lightfoot | last aired 2026-11-29 02:54 | normal pick now | request now
 OK   Which Side are You On? — Pete Seeger | last aired 2026-12-05 23:24 | normal pick now | request now
 OK   Whirling-In-Rags, 8 AM — Sea Power | last aired 2026-12-07 11:01 | normal pick now | request now
-OK   White Christmas — Bing Crosby | last aired 2026-12-02 18:43 | normal pick now | request now
+WAIT White Christmas — Bing Crosby | last aired 2026-12-14 17:51 | normal pick from 2026-12-16 05:51 | request from 2026-12-15 13:51
 WAIT White Gloves — Khruangbin | last aired 2026-12-14 02:11 | normal pick from 2026-12-15 14:11 | request from 2026-12-14 22:11
 WAIT White Winter Hymnal — Fleet Foxes | last aired 2026-12-13 10:52 | normal pick from 2026-12-15 10:52 | request from 2026-12-15 10:52
 OK   Who Is It — Michael Jackson | last aired 2026-11-18 23:59 | normal pick now | request now
