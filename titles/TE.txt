@@ -1,4 +1,4 @@
-Track status, song titles filed under TE (built Mon Dec 14, 4:45 AM PST (12:45 UTC)). Times in UTC.
+Track status, song titles filed under TE (built Mon Dec 14, 4:55 AM PST (12:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Te Quiero Pero Por Otro Lado. — Savath & Savalas | last aired 2026-12-07 10:27 | normal pick now | request now
@@ -13,5 +13,5 @@ OK   Tennessee Orange — Megan Moroney | last aired 2026-11-29 06:30 | normal p
 OK   Teo Torriatte (Let Us Cling Together) — Louis Clark | last aired 2026-12-07 17:08 | normal pick now | request now
 WAIT Terrapin — Bonobo | last aired 2026-12-14 10:46 | normal pick from 2026-12-16 10:46 | request from 2026-12-16 10:46
 OK   TEXAS HOLD 'EM — Beyoncé | last aired 2026-12-08 19:34 | normal pick now | request now
-OK   Tezeta — Hailu Mergia | last aired 2026-12-08 08:57 | normal pick now | request now
+WAIT Tezeta — Hailu Mergia | last aired 2026-12-14 12:43 | normal pick from 2026-12-16 12:43 | request from 2026-12-16 12:43
 OK   The Tendraam — Fat Bard | last aired 2026-12-07 22:03 | normal pick now | request now
