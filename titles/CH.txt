@@ -1,4 +1,4 @@
-Track status, song titles filed under CH (built Sun Dec 13, 4:45 PM PST (00:45 UTC Mon)). Times in UTC.
+Track status, song titles filed under CH (built Sun Dec 13, 5:05 PM PST (01:05 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
@@ -14,7 +14,7 @@ OK   Chanukah (Shake It Off) — Six13 | last aired 2026-12-07 22:49 | normal pi
 OK   Chateau — Synergy | last aired 2026-12-01 22:12 | normal pick now | request now
 WAIT Chega de Saudade — João Gilberto | last aired 2026-12-13 09:41 | normal pick from 2026-12-15 09:41 | request from 2026-12-15 09:41
 OK   Chemical — Post Malone | last aired 2026-11-12 03:06 | normal pick now | request now
-WAIT Cherish the Day (Remastered Version) — Sade | last aired 2026-12-13 20:45 | normal pick from 2026-12-15 08:45 | request from 2026-12-14 16:45
+WAIT Cherish the Day (Remastered Version) — Sade | last aired 2026-12-13 20:46 | normal pick from 2026-12-15 20:46 | request from 2026-12-15 20:46
 OK   Cherry Twist — The Crystal Method | last aired 2026-12-07 21:27 | normal pick now | request now
 OK   Cherry Waves — Deftones | last aired 2026-12-08 23:16 | normal pick now | request now
 WAIT Cherry Wine (Live) — Hozier | last aired 2026-12-13 11:46 | normal pick from 2026-12-14 23:46 | request from 2026-12-14 07:46
@@ -26,5 +26,5 @@ OK   Children Of The Revolution — T. Rex | last aired 2026-12-08 01:50 | norma
 WAIT Chinatown — Wild Nothing | last aired 2026-12-12 19:08 | normal pick from 2026-12-14 19:08 | request from 2026-12-14 19:08
 OK   Choo Choo Ch'Boogie — Louis Jordan & His Tympany Five | last aired 2026-12-06 14:07 | normal pick now | request now
 OK   Chorus — Holly Herndon | last aired 2026-12-05 22:31 | normal pick now | request now
-WAIT Christmas Time Is Here — Diana Krall | last aired 2026-12-13 22:05 | normal pick from 2026-12-15 10:05 | request from 2026-12-14 18:05
-WAIT The Christmas Waltz — Norah Jones | last aired 2026-12-13 16:46 | normal pick from 2026-12-15 16:46 | request from 2026-12-15 16:46
+WAIT Christmas Time Is Here — Diana Krall | last aired 2026-12-13 22:06 | normal pick from 2026-12-15 10:06 | request from 2026-12-14 18:06
+WAIT The Christmas Waltz — Norah Jones | last aired 2026-12-14 00:44 | normal pick from 2026-12-16 00:44 | request from 2026-12-16 00:44
