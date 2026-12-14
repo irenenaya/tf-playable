@@ -1,4 +1,4 @@
-Track status, artists filed under DJ (built Mon Dec 14, 4:25 AM PST (12:25 UTC)). Times in UTC.
+Track status, artists filed under DJ (built Mon Dec 14, 4:35 AM PST (12:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   DJ Benjii — Aykedashem Lebe | last aired 2026-10-29 11:19 | normal pick now | request now
@@ -7,5 +7,5 @@ OK   DJ Cam Quartet — Everybody Loves the Sunshine | last aired 2026-12-06 15:
 WAIT Djivan Gasparyan — Fallen Star | last aired 2026-12-14 12:07 | normal pick from 2026-12-16 12:07 | request from 2026-12-16 12:07
 WAIT Djivan Gasparyan — Take My Heart | last aired 2026-12-13 20:31 | normal pick from 2026-12-15 08:31 | request from 2026-12-14 16:31
 OK   Djivan Gasparyan — They Took My Love Away | last aired 2026-12-05 21:49 | normal pick now | request now
-WAIT Djivan Gasparyan — Together Forever | last aired 2026-12-13 20:07 | normal pick from 2026-12-15 08:07 | request from 2026-12-14 16:07
+WAIT Djivan Gasparyan — Together Forever | last aired 2026-12-14 12:23 | normal pick from 2026-12-16 00:23 | request from 2026-12-15 08:23
 OK   Djo — End of Beginning | last aired 2026-11-22 18:30 | normal pick now | request now
