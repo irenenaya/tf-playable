@@ -1,4 +1,4 @@
-Track status, song titles filed under WH (built Mon Dec 14, 11:05 AM PST (19:05 UTC)). Times in UTC.
+Track status, song titles filed under WH (built Mon Dec 14, 11:15 AM PST (19:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Whistleblowers — Laibach | last aired 2026-12-05 04:30 | normal pick now | request now
@@ -6,7 +6,7 @@ WAIT Whales Tails — Cocteau Twins | last aired 2026-12-14 08:24 | normal pick 
 OK   What a Fool Believes — The Doobie Brothers | last aired 2026-12-12 00:01 | normal pick now | request now
 OK   What About Us — P!nk | last aired 2026-10-20 23:05 | normal pick now | request now
 WAIT What Cha' Gonna Do for Me — Chaka Khan | last aired 2026-12-13 00:25 | normal pick from 2026-12-15 00:25 | request from 2026-12-15 00:25
-WAIT What I'm Becoming — Cage The Elephant | last aired 2026-12-12 19:12 | normal pick from 2026-12-14 19:12 | request from 2026-12-14 19:12
+OK   What I'm Becoming — Cage The Elephant | last aired 2026-12-12 19:12 | normal pick now | request now
 OK   What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) — Haddaway | last aired 2026-12-03 06:09 | normal pick now | request now
 OK   What Is Love (Lynx & Pico Remix) — Haddaway | last aired 2026-11-18 21:43 | normal pick now | request now
 OK   What Was I Made For? [From The Motion Picture "Barbie"] — Billie Eilish | last aired 2026-12-11 08:20 | normal pick now | request now
@@ -26,7 +26,7 @@ OK   Wherefore and Why (LP Version) — Gordon Lightfoot | last aired 2026-11-29
 OK   Which Side are You On? — Pete Seeger | last aired 2026-12-05 23:24 | normal pick now | request now
 OK   Whirling-In-Rags, 8 AM — Sea Power | last aired 2026-12-07 11:01 | normal pick now | request now
 WAIT White Christmas — Bing Crosby | last aired 2026-12-14 17:51 | normal pick from 2026-12-16 05:51 | request from 2026-12-15 13:51
-WAIT White Gloves — Khruangbin | last aired 2026-12-14 02:11 | normal pick from 2026-12-15 14:11 | request from 2026-12-14 22:11
+WAIT White Gloves — Khruangbin | last aired 2026-12-14 19:06 | normal pick from 2026-12-16 07:06 | request from 2026-12-15 15:06
 WAIT White Winter Hymnal — Fleet Foxes | last aired 2026-12-14 18:18 | normal pick from 2026-12-16 18:18 | request from 2026-12-16 18:18
 OK   Who Is It — Michael Jackson | last aired 2026-11-18 23:59 | normal pick now | request now
 OK   Who Knew (Main Version) — P!nk | last aired 2026-11-29 19:02 | normal pick now | request now
