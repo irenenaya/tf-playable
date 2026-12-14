@@ -1,4 +1,4 @@
-Track status, song titles filed under CH (built Mon Dec 14, 7:15 AM PST (15:15 UTC)). Times in UTC.
+Track status, song titles filed under CH (built Mon Dec 14, 7:25 AM PST (15:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
@@ -26,5 +26,5 @@ OK   Children Of The Revolution — T. Rex | last aired 2026-12-08 01:50 | norma
 WAIT Chinatown — Wild Nothing | last aired 2026-12-12 19:08 | normal pick from 2026-12-14 19:08 | request from 2026-12-14 19:08
 OK   Choo Choo Ch'Boogie — Louis Jordan & His Tympany Five | last aired 2026-12-06 14:07 | normal pick now | request now
 OK   Chorus — Holly Herndon | last aired 2026-12-05 22:31 | normal pick now | request now
-WAIT Christmas Time Is Here — Diana Krall | last aired 2026-12-13 22:06 | normal pick from 2026-12-15 10:06 | request from 2026-12-14 18:06
+WAIT Christmas Time Is Here — Diana Krall | last aired 2026-12-14 15:15 | normal pick from 2026-12-16 03:15 | request from 2026-12-15 11:15
 WAIT The Christmas Waltz — Norah Jones | last aired 2026-12-14 15:11 | normal pick from 2026-12-16 15:11 | request from 2026-12-16 15:11
