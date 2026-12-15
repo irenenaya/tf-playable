@@ -1,4 +1,4 @@
-Track status, song titles filed under CH (built Tue Dec 15, 12:45 PM PST (20:45 UTC)). Times in UTC.
+Track status, song titles filed under CH (built Tue Dec 15, 12:55 PM PST (20:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
@@ -14,7 +14,7 @@ OK   Chanukah (Shake It Off) — Six13 | last aired 2026-12-07 22:49 | normal pi
 OK   Chateau — Synergy | last aired 2026-12-01 22:12 | normal pick now | request now
 WAIT Chega de Saudade — João Gilberto | last aired 2026-12-15 13:49 | normal pick from 2026-12-17 13:49 | request from 2026-12-17 13:49
 OK   Chemical — Post Malone | last aired 2026-11-12 03:06 | normal pick now | request now
-WAIT Cherish the Day (Remastered Version) — Sade | last aired 2026-12-14 04:59 | normal pick from 2026-12-16 04:59 | request from 2026-12-16 04:59
+WAIT Cherish the Day (Remastered Version) — Sade | last aired 2026-12-15 20:45 | normal pick from 2026-12-17 20:45 | request from 2026-12-17 20:45
 OK   Cherry Twist — The Crystal Method | last aired 2026-12-07 21:27 | normal pick now | request now
 OK   Cherry Waves — Deftones | last aired 2026-12-08 23:16 | normal pick now | request now
 OK   Cherry Wine (Live) — Hozier | last aired 2026-12-13 11:46 | normal pick now | request now
