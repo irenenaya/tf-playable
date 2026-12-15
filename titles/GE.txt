@@ -1,4 +1,4 @@
-Track status, song titles filed under GE (built Tue Dec 15, 7:05 AM PST (15:05 UTC)). Times in UTC.
+Track status, song titles filed under GE (built Tue Dec 15, 7:15 AM PST (15:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Gee — Girls' Generation | last aired 2026-12-02 20:52 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Georgy Porgy (album version) — Toto | last aired 2026-12-08 00:01 | norma
 OK   Get Back (2021 Mix) — The Beatles | last aired 2026-12-09 01:03 | normal pick now | request now
 OK   Get Down (Rediscovered) — Blank & Jones | last aired 2026-12-08 23:49 | normal pick now | request now
 OK   Get Down — Still Woozy | last aired 2026-11-28 05:34 | normal pick now | request now
-OK   Get It Right the First Time (Album Version) — Billy Joel | last aired 2026-12-03 10:52 | normal pick now | request now
+WAIT Get It Right the First Time (Album Version) — Billy Joel | last aired 2026-12-15 15:06 | normal pick from 2026-12-17 03:06 | request from 2026-12-16 11:06
 OK   Get Low [Explicit] — Lil Jon | last aired 2026-12-07 19:50 | normal pick now | request now
 OK   Get Out Of My House (2018 Remaster) — Kate Bush | last aired 2026-11-16 17:36 | normal pick now | request now
 OK   Get the Party Started — P!nk | last aired 2026-12-03 21:34 | normal pick now | request now
