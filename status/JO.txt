@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Tue Dec 15, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, artists filed under JO (built Tue Dec 15, 2:35 AM PST (10:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 202
 OK   Joe Cocker — With A Little Help From My Friends | last aired 2026-12-03 20:28 | normal pick now | request now
 OK   Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired 2026-12-06 16:16 | normal pick now | request now
 OK   Joe Hisaishi — a Wish to the Moon | last aired 2026-12-13 18:26 | normal pick now | request now
-WAIT Joe Hisaishi — Asian Dream Song | last aired 2026-12-13 22:26 | normal pick from 2026-12-15 10:26 | request now
+OK   Joe Hisaishi — Asian Dream Song | last aired 2026-12-13 22:26 | normal pick now | request now
 OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-11-15 07:47 | normal pick now | request now
 OK   Joe Hisaishi — Departures (from 'Departures') | last aired 2026-12-13 18:14 | normal pick now | request now
 OK   Joe Hisaishi — Innocent (from 'Castle in the Sky') | last aired 2026-12-13 18:08 | normal pick now | request now
@@ -45,7 +45,7 @@ OK   Joker Out — Novi Val | last aired 2026-12-05 20:37 | normal pick now | re
 WAIT Jon Hopkins — Open Eye Signal (Remaster 2023) | last aired 2026-12-14 01:28 | normal pick from 2026-12-16 01:28 | request from 2026-12-16 01:28
 WAIT Jon Hopkins — Small Memory | last aired 2026-12-14 10:59 | normal pick from 2026-12-16 10:59 | request from 2026-12-16 10:59
 OK   Jonathan Parecki — Senbonzakura (Hatsune Miku) | last aired 2026-12-04 19:10 | normal pick now | request now
-WAIT Joni Mitchell — A Case of You | last aired 2026-12-15 04:21 | normal pick from 2026-12-18 04:21 | request from 2026-12-18 04:21
+WAIT Joni Mitchell — A Case of You | last aired 2026-12-15 10:28 | normal pick from 2026-12-18 10:28 | request from 2026-12-18 10:28
 WAIT Joni Mitchell — At Last (LP Version) | last aired 2026-12-14 21:41 | normal pick from 2026-12-16 21:41 | request from 2026-12-16 21:41
 WAIT Joni Mitchell — River | last aired 2026-12-14 08:54 | normal pick from 2026-12-16 08:54 | request from 2026-12-16 08:54
 OK   Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-09 19:43 | normal pick now | request now
