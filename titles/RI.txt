@@ -1,4 +1,4 @@
-Track status, song titles filed under RI (built Tue Dec 15, 10:25 AM PST (18:25 UTC)). Times in UTC.
+Track status, song titles filed under RI (built Tue Dec 15, 10:35 AM PST (18:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Richter: Shadow Journal — Tilda Swinton | last aired 2026-11-20 11:03 | normal pick now | request now
@@ -9,7 +9,7 @@ WAIT Riders on the Storm — The Doors | last aired 2026-12-15 09:36 | normal pi
 OK   Riding For The Feeling — Bill Callahan | last aired 2026-12-11 21:54 | normal pick now | request now
 OK   Right Down the Line — Gerry Rafferty | last aired 2026-12-03 20:37 | normal pick now | request now
 OK   Right In Front Of Me — Tiny Habits | last aired 2026-12-02 10:02 | normal pick now | request now
-OK   Ring of Fire — Johnny Cash | last aired 2026-12-08 18:48 | normal pick now | request now
+WAIT Ring of Fire — Johnny Cash | last aired 2026-12-15 18:22 | normal pick from 2026-12-17 06:22 | request from 2026-12-16 14:22
 OK   Ring Ring Ring — Tyler, The Creator | last aired 2026-12-12 18:40 | normal pick now | request now
 OK   Rise Like a Phoenix — Conchita Wurst | last aired 2026-12-08 20:16 | normal pick now | request now
 OK   risk — Lace | last aired 2026-11-21 14:57 | normal pick now | request now
