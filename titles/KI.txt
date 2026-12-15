@@ -1,8 +1,8 @@
-Track status, song titles filed under KI (built Tue Dec 15, 7:15 AM PST (15:15 UTC)). Times in UTC.
+Track status, song titles filed under KI (built Tue Dec 15, 7:25 AM PST (15:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Kiara — Bonobo | last aired 2026-12-14 10:14 | normal pick from 2026-12-16 10:14 | request from 2026-12-16 10:14
-OK   Kid Charlemagne — Steely Dan | last aired 2026-12-05 12:16 | normal pick now | request now
+WAIT Kid Charlemagne — Steely Dan | last aired 2026-12-15 15:10 | normal pick from 2026-12-17 03:10 | request from 2026-12-16 11:10
 OK   Kill Bill — SZA | last aired 2026-12-06 02:57 | normal pick now | request now
 OK   Killer — Adamski | last aired 2026-11-21 09:37 | normal pick now | request now
 OK   Killer Queen (Remastered 2011) — Queen | last aired 2026-12-11 17:16 | normal pick now | request now
