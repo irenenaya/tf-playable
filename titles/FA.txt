@@ -1,8 +1,8 @@
-Track status, song titles filed under FA (built Wed Dec 16, 2:25 PM PST (22:25 UTC)). Times in UTC.
+Track status, song titles filed under FA (built Wed Dec 16, 2:45 PM PST (22:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Face to Face — Daft Punk | last aired 2026-12-06 23:00 | normal pick now | request now
-WAIT Facing East — Thievery Corporation | last aired 2026-12-14 22:32 | normal pick from 2026-12-16 22:32 | request from 2026-12-16 22:32
+OK   Facing East — Thievery Corporation | last aired 2026-12-14 22:32 | normal pick now | request now
 WAIT Fade Into You — Mazzy Star | last aired 2026-12-16 13:33 | normal pick from 2026-12-19 13:33 | request from 2026-12-19 13:33
 OK   Fade To Grey — Visage | last aired 2026-12-01 23:37 | normal pick now | request now
 OK   Fado Vadio (Má Fama) — Ana Sofia Varela | last aired 2026-12-02 15:33 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Fait Accompli — Curve | last aired 2026-12-04 02:59 | normal pick now | r
 OK   Fake Tales Of San Francisco — Arctic Monkeys | last aired 2026-12-12 22:27 | normal pick now | request now
 OK   Fallen (Album Mix) — Sarah McLachlan | last aired 2026-12-07 02:48 | normal pick now | request now
 OK   Fallen Star — Djivan Gasparyan | last aired 2026-12-14 20:26 | normal pick now | request now
-OK   Fallin' (Album Version) — Alicia Keys | last aired 2026-12-12 05:18 | normal pick now | request now
+WAIT Fallin' (Album Version) — Alicia Keys | last aired 2026-12-16 22:30 | normal pick from 2026-12-18 22:30 | request from 2026-12-18 22:30
 OK   Falling Slowly (Album Version) — Glen Hansard and Marketa Irglova | last aired 2026-12-05 09:49 | normal pick now | request now
 WAIT Familiar — Nils Frahm | last aired 2026-12-16 13:16 | normal pick from 2026-12-18 13:16 | request from 2026-12-18 13:16
 OK   Family Portrait — P!nk | last aired 2026-11-22 21:22 | normal pick now | request now
