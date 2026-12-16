@@ -1,15 +1,15 @@
-Track status, song titles filed under HA (built Wed Dec 16, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, song titles filed under HA (built Wed Dec 16, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Halah — Mazzy Star | last aired 2026-12-15 02:07 | normal pick from 2026-12-17 02:07 | request from 2026-12-17 02:07
+WAIT Halah — Mazzy Star | last aired 2026-12-16 16:59 | normal pick from 2026-12-18 16:59 | request from 2026-12-18 16:59
 OK   Half Acre (Remastered 2025) — Hem | last aired 2026-12-04 08:39 | normal pick now | request now
 OK   Hall of Fame — The Script feat. will.i.am | last aired 2026-11-19 14:25 | normal pick now | request now
 OK   Hallelujah — Jeff Buckley | last aired 2026-12-14 18:43 | normal pick now | request now
-WAIT Hallelujah — Leonard Cohen | last aired 2026-12-16 03:54 | normal pick from 2026-12-18 03:54 | request from 2026-12-18 03:54
+WAIT Hallelujah — Leonard Cohen | last aired 2026-12-16 03:54 | normal pick from 2026-12-17 15:54 | request from 2026-12-16 23:54
 OK   Halloween Theme — John Carpenter | last aired 2026-12-09 04:43 | normal pick now | request now
 OK   Halo Theme Mjolnir Mix — Halo | last aired 2026-11-19 16:01 | normal pick now | request now
 OK   Hang on Sloopy — The McCoys | last aired 2026-12-03 18:32 | normal pick now | request now
-WAIT Happy Birthday — Stevie Wonder | last aired 2026-12-16 16:37 | normal pick from 2026-12-18 04:37 | request from 2026-12-17 12:37
+WAIT Happy Birthday — Stevie Wonder | last aired 2026-12-16 16:38 | normal pick from 2026-12-18 04:38 | request from 2026-12-17 12:38
 OK   Hard Rock Hallelujah — Lordi | last aired 2026-12-08 20:02 | normal pick now | request now
 OK   Hard Times — The Jetzons | last aired 2026-11-23 14:17 | normal pick now | request now
 WAIT Hard to Say I'M Sorry / Get Away — Chicago | last aired 2026-12-16 00:33 | normal pick from 2026-12-18 00:33 | request from 2026-12-18 00:33
