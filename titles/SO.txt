@@ -1,4 +1,4 @@
-Track status, song titles filed under SO (built Tue Dec 15, 9:55 PM PST (05:55 UTC Wed)). Times in UTC.
+Track status, song titles filed under SO (built Tue Dec 15, 10:05 PM PST (06:05 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
@@ -16,7 +16,7 @@ OK   Somebody to Love (Album Version) — George Michael | last aired 2026-12-03
 OK   Somebody To Love — Queen | last aired 2026-12-07 19:34 | normal pick now | request now
 OK   Someone Somewhere (In Summertime) — Simple Minds | last aired 2026-12-04 01:57 | normal pick now | request now
 WAIT Something About Us — Daft Punk | last aired 2026-12-16 00:38 | normal pick from 2026-12-18 00:38 | request from 2026-12-18 00:38
-WAIT Sometimes It Snows in April (LP Version) — Prince | last aired 2026-12-14 18:01 | normal pick from 2026-12-16 06:01 | request now
+OK   Sometimes It Snows in April (LP Version) — Prince | last aired 2026-12-14 18:01 | normal pick now | request now
 OK   Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) — The Ray Conniff Singers | last aired 2026-12-07 11:36 | normal pick now | request now
 OK   Sonate Pacifique — L'Impératrice | last aired 2026-11-29 05:27 | normal pick now | request now
 OK   Song 2 — Blur | last aired 2026-12-09 03:55 | normal pick now | request now
@@ -25,7 +25,7 @@ OK   Song To The Siren — This Mortal Coil | last aired 2026-12-04 20:05 | norm
 OK   Songbird — Kenny G | last aired 2026-10-11 11:23 | normal pick now | request now
 WAIT Soon It Will Be Cold Enough to Build Fires — Emancipator | last aired 2026-12-14 18:21 | normal pick from 2026-12-16 06:21 | request now
 OK   Souk Eye — Gorillaz | last aired 2026-12-01 00:41 | normal pick now | request now
-WAIT Soukora — Ali Farka Touré | last aired 2026-12-14 06:05 | normal pick from 2026-12-16 06:05 | request from 2026-12-16 06:05
+OK   Soukora — Ali Farka Touré | last aired 2026-12-14 06:05 | normal pick now | request now
 OK   Sound and Vision (2017 Remaster) — David Bowie | last aired 2026-12-06 17:18 | normal pick now | request now
 OK   Soundtrack to Me and You — Swan Dive | last aired 2026-12-05 01:15 | normal pick now | request now
 OK   Sour Flower — Lianne La Havas | last aired 2026-12-13 23:17 | normal pick now | request now
