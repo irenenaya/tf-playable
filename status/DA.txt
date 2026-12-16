@@ -1,11 +1,11 @@
-Track status, artists filed under DA (built Wed Dec 16, 12:05 PM PST (20:05 UTC)). Times in UTC.
+Track status, artists filed under DA (built Wed Dec 16, 12:15 PM PST (20:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-15 00:50 | normal pick from 2026-12-17 00:50 | request from 2026-12-17 00:50
 WAIT Daft Punk — Around the World | last aired 2026-12-16 00:26 | normal pick from 2026-12-17 12:26 | request from 2026-12-16 20:26
 OK   Daft Punk — Face to Face | last aired 2026-12-06 23:00 | normal pick now | request now
 OK   Daft Punk feat. Julian Casablancas — Instant Crush (feat. Julian Casablancas) | last aired 2026-11-18 23:26 | normal pick now | request now
-WAIT Daft Punk — Harder, Better, Faster, Stronger | last aired 2026-12-16 00:10 | normal pick from 2026-12-17 12:10 | request from 2026-12-16 20:10
+WAIT Daft Punk — Harder, Better, Faster, Stronger | last aired 2026-12-16 00:10 | normal pick from 2026-12-17 12:10 | request now
 WAIT Daft Punk — One More Time | last aired 2026-12-16 00:02 | normal pick from 2026-12-17 12:02 | request now
 WAIT Daft Punk — Something About Us | last aired 2026-12-16 00:38 | normal pick from 2026-12-18 00:38 | request from 2026-12-18 00:38
 OK   Daft Punk — Touch It / Technologic | last aired 2026-12-08 03:41 | normal pick now | request now
@@ -14,7 +14,7 @@ OK   Dafuniks — The Dance | last aired 2026-12-01 08:28 | normal pick now | re
 OK   Daikaiju — Magic Wanda | last aired 2026-12-04 05:58 | normal pick now | request now
 OK   Dalida — Paroles paroles (Album Version) | last aired 2026-12-07 09:01 | normal pick now | request now
 WAIT Damien Rice — The Blower's Daughter | last aired 2026-12-16 11:42 | normal pick from 2026-12-19 11:42 | request from 2026-12-19 11:42
-OK   Daniel Barenboim — Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired 2026-12-14 19:54 | normal pick now | request now
+WAIT Daniel Barenboim — Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired 2026-12-16 20:08 | normal pick from 2026-12-18 20:08 | request from 2026-12-18 20:08
 OK   Daniel Pemberton — Amaze Amaze Amaze (Life on Erid) (from "Project Hail Mary") | last aired 2026-12-05 23:07 | normal pick now | request now
 OK   Daniel Quien — Otros Colores | last aired 2026-12-07 12:02 | normal pick now | request now
 OK   Dara — Bangaranga | last aired 2026-12-05 20:41 | normal pick now | request now
