@@ -1,4 +1,4 @@
-Track status, artists filed under CH (built Thu Dec 17, 4:25 AM PST (12:25 UTC)). Times in UTC.
+Track status, artists filed under CH (built Thu Dec 17, 4:35 AM PST (12:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Chaka Khan — What Cha' Gonna Do for Me | last aired 2026-12-13 00:25 | normal pick now | request now
@@ -19,7 +19,7 @@ WAIT Chet Baker — Almost Blue | last aired 2026-12-17 05:02 | normal pick from
 WAIT Chet Baker — My Funny Valentine | last aired 2026-12-16 04:39 | normal pick from 2026-12-18 04:39 | request from 2026-12-18 04:39
 WAIT Chet Baker — You Don't Know What Love Is | last aired 2026-12-17 05:20 | normal pick from 2026-12-19 05:20 | request from 2026-12-19 05:20
 WAIT Chic — Good Times (2018 Remaster) | last aired 2026-12-16 23:02 | normal pick from 2026-12-18 23:02 | request from 2026-12-18 23:02
-WAIT Chicago — Hard to Say I'M Sorry / Get Away | last aired 2026-12-16 00:33 | normal pick from 2026-12-17 12:33 | request now
+OK   Chicago — Hard to Say I'M Sorry / Get Away | last aired 2026-12-16 00:33 | normal pick now | request now
 WAIT Chicane — Saltwater | last aired 2026-12-17 09:38 | normal pick from 2026-12-18 21:38 | request from 2026-12-18 05:38
 OK   Chico Buarque — Construção | last aired 2026-12-07 12:32 | normal pick now | request now
 OK   Child Seat — Heart To Heart | last aired 2026-12-03 08:12 | normal pick now | request now
