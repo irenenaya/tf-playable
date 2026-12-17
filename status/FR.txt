@@ -1,4 +1,4 @@
-Track status, artists filed under FR (built Thu Dec 17, 7:05 AM PST (15:05 UTC)). Times in UTC.
+Track status, artists filed under FR (built Thu Dec 17, 7:15 AM PST (15:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   France Clidat — Pièces froides No.1 "Trois airs à faire fuir" | last aired 2026-11-08 13:04 | normal pick now | request now
@@ -9,7 +9,7 @@ WAIT Frank Sinatra — Have Yourself A Merry Little Christmas (Remastered 1999) 
 OK   Franko Mladen — Jamboree (Remastered) | last aired 2026-11-29 01:57 | normal pick now | request now
 OK   Fraunhofer Diffraction — Kvrt in Space | last aired 2026-12-08 23:21 | normal pick now | request now
 OK   Fred again.. — leavemealone | last aired 2026-12-03 01:55 | normal pick now | request now
-OK   Fred again.. — Victory Lap | last aired 2026-11-29 01:43 | normal pick now | request now
+WAIT Fred again.. — Victory Lap | last aired 2026-12-17 15:04 | normal pick from 2026-12-19 03:04 | request from 2026-12-18 11:04
 OK   Freddie King — Going Down | last aired 2026-12-06 01:05 | normal pick now | request now
 OK   Freddie Mercury — Love Kills | last aired 2026-12-03 17:16 | normal pick now | request now
 OK   Fredo Bang — Oouuh | last aired 2026-10-04 23:20 | normal pick now | request now
