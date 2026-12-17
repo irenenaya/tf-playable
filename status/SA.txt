@@ -1,4 +1,4 @@
-Track status, artists filed under SA (built Thu Dec 17, 3:35 PM PST (23:35 UTC)). Times in UTC.
+Track status, artists filed under SA (built Thu Dec 17, 3:45 PM PST (23:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabaton — The Last Stand | last aired 2026-12-02 23:59 | normal pick now | request now
@@ -10,7 +10,7 @@ OK   Sade — Cherish the Day (Remastered Version) | last aired 2026-12-15 20:45
 OK   Sade — Is It a Crime (Remastered Version) | last aired 2026-12-13 22:31 | normal pick now | request now
 OK   Sade — Kiss of Life (Remastered Version) | last aired 2026-12-13 21:38 | normal pick now | request now
 OK   Sade — No Ordinary Love (Remastered Version) | last aired 2026-12-13 20:38 | normal pick now | request now
-WAIT Sade — Smooth Operator (2011 Remastered) (Remastered Version) | last aired 2026-12-16 15:10 | normal pick from 2026-12-18 15:10 | request from 2026-12-18 15:10
+WAIT Sade — Smooth Operator (2011 Remastered) (Remastered Version) | last aired 2026-12-17 23:36 | normal pick from 2026-12-19 23:36 | request from 2026-12-19 23:36
 WAIT Sade — The Sweetest Taboo (Remastered Version) | last aired 2026-12-16 15:18 | normal pick from 2026-12-18 15:18 | request from 2026-12-18 15:18
 OK   Sadie Jean — WYD Now? | last aired 2026-11-28 01:44 | normal pick now | request now
 OK   Saindra — Mil Besos | last aired 2026-12-02 21:43 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Salvador Sobral — Amar pelos Dois | last aired 2026-12-05 20:17 | normal 
 WAIT Sam Cooke — A Change Is Gonna Come | last aired 2026-12-17 12:22 | normal pick from 2026-12-20 12:22 | request from 2026-12-20 12:22
 OK   Sampha — (No One Knows Me) Like the Piano | last aired 2026-12-12 05:11 | normal pick now | request now
 OK   Santana — Black Magic Woman | last aired 2026-12-15 22:27 | normal pick now | request now
-WAIT Santana — Maria Maria | last aired 2026-12-15 23:44 | normal pick from 2026-12-17 23:44 | request from 2026-12-17 23:44
+OK   Santana — Maria Maria | last aired 2026-12-15 23:44 | normal pick now | request now
 OK   Santana — Oye Como Va | last aired 2026-12-15 22:51 | normal pick now | request now
 OK   Santana — Put Your Lights On | last aired 2026-12-07 11:06 | normal pick now | request now
 OK   Santana — Samba Pa Ti | last aired 2026-12-15 22:41 | normal pick now | request now
