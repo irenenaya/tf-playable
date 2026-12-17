@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Wed Dec 16, 8:45 PM PST (04:45 UTC Thu)). Times in UTC.
+Track status, song titles filed under CO (built Wed Dec 16, 8:55 PM PST (04:55 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Coat of Many Colors — Dolly Parton | last aired 2026-12-11 00:16 | normal pick now | request now
@@ -6,7 +6,7 @@ WAIT Coffee Homeground — Kate Bush | last aired 2026-12-16 19:22 | normal pick
 OK   Colorful Array — Neuro-sama | last aired 2026-11-22 16:20 | normal pick now | request now
 OK   Come On Get Higher — Matt Nathanson | last aired 2026-11-27 22:51 | normal pick now | request now
 OK   Come Tomorrow (Duet With Barry Gibb (Album Version)) — Various Interprets | last aired 2026-10-26 03:00 | normal pick now | request now
-WAIT Comfortably Numb — Pink Floyd | last aired 2026-12-15 16:53 | normal pick from 2026-12-17 04:53 | request now
+OK   Comfortably Numb — Pink Floyd | last aired 2026-12-15 16:53 | normal pick now | request now
 OK   Coming Back to Life — Pink Floyd | last aired 2026-12-12 23:27 | normal pick now | request now
 OK   Coming Down from Love — Bobby Caldwell | last aired 2026-12-02 11:26 | normal pick now | request now
 WAIT Coming Home — Leon Bridges | last aired 2026-12-16 22:20 | normal pick from 2026-12-18 22:20 | request from 2026-12-18 22:20
