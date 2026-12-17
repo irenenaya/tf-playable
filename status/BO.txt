@@ -1,4 +1,4 @@
-Track status, artists filed under BO (built Thu Dec 17, 6:55 AM PST (14:55 UTC)). Times in UTC.
+Track status, artists filed under BO (built Thu Dec 17, 7:05 AM PST (15:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Boards of Canada — Blood In The Labyrinth | last aired 2026-12-07 05:49 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Boards of Canada — Roygbiv | last aired 2026-12-14 01:36 | normal pick no
 WAIT Bob Dylan — Girl from the North Country | last aired 2026-12-16 03:32 | normal pick from 2026-12-18 03:32 | request from 2026-12-18 03:32
 OK   Bob Dylan — The Lonesome Death of Hattie Carroll | last aired 2026-12-14 23:08 | normal pick now | request now
 WAIT Bob Marley & The Wailers — Get Up, Stand Up | last aired 2026-12-15 18:45 | normal pick from 2026-12-17 18:45 | request from 2026-12-17 18:45
-OK   Bobby Caldwell — Coming Down from Love | last aired 2026-12-02 11:26 | normal pick now | request now
+WAIT Bobby Caldwell — Coming Down from Love | last aired 2026-12-17 14:53 | normal pick from 2026-12-19 02:53 | request from 2026-12-18 10:53
 OK   Bobby Caldwell — What You Won't Do for Love | last aired 2026-12-05 09:29 | normal pick now | request now
 OK   Bobby Darin — Beyond the Sea | last aired 2026-12-02 22:03 | normal pick now | request now
 WAIT Bobby Helms — Jingle Bell Rock | last aired 2026-12-16 19:14 | normal pick from 2026-12-18 07:14 | request from 2026-12-17 15:14
@@ -17,7 +17,7 @@ OK   Bobby McFerrin — Common Threads | last aired 2026-12-08 14:29 | normal pi
 WAIT Bobby McFerrin — Don't Worry Be Happy | last aired 2026-12-17 14:32 | normal pick from 2026-12-19 02:32 | request from 2026-12-18 10:32
 OK   Bobby Vinton — Blue Velvet | last aired 2026-12-02 06:33 | normal pick now | request now
 WAIT Bon Iver — Holocene | last aired 2026-12-17 12:37 | normal pick from 2026-12-20 12:37 | request from 2026-12-20 12:37
-WAIT Bon Iver — Skinny Love | last aired 2026-12-17 13:00 | normal pick from 2026-12-19 13:00 | request from 2026-12-19 13:00
+WAIT Bon Iver — Skinny Love | last aired 2026-12-17 13:01 | normal pick from 2026-12-19 13:01 | request from 2026-12-19 13:01
 OK   Bon Jovi — Livin' On A Prayer | last aired 2026-12-07 23:04 | normal pick now | request now
 OK   Bon Jovi — You Give Love A Bad Name | last aired 2026-12-06 23:54 | normal pick now | request now
 OK   Boney M. — Gotta Go Home | last aired 2026-12-04 00:40 | normal pick now | request now
