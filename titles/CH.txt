@@ -1,10 +1,10 @@
-Track status, song titles filed under CH (built Thu Dec 17, 12:35 PM PST (20:35 UTC)). Times in UTC.
+Track status, song titles filed under CH (built Thu Dec 17, 12:45 PM PST (20:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
 OK   Chaiyya Chaiyya — Sukhwinder Singh | last aired 2026-12-08 05:58 | normal pick now | request now
 OK   Chamber Of Reflection — Mac DeMarco | last aired 2026-12-06 19:48 | normal pick now | request now
-WAIT Chameleon — Herbie Hancock | last aired 2026-12-15 20:44 | normal pick from 2026-12-17 20:44 | request from 2026-12-17 20:44
+OK   Chameleon — Herbie Hancock | last aired 2026-12-15 20:44 | normal pick now | request now
 OK   Champs-Elysées — Zaz | last aired 2026-12-07 11:11 | normal pick now | request now
 WAIT Chan Chan — Buena Vista Social Club | last aired 2026-12-17 06:09 | normal pick from 2026-12-19 06:09 | request from 2026-12-19 06:09
 OK   Chances — Joel Pott | last aired 2026-10-26 11:28 | normal pick now | request now
@@ -14,7 +14,7 @@ OK   Chanukah (Shake It Off) — Six13 | last aired 2026-12-07 22:49 | normal pi
 OK   Chateau — Synergy | last aired 2026-12-01 22:12 | normal pick now | request now
 WAIT Chega de Saudade — João Gilberto | last aired 2026-12-16 20:52 | normal pick from 2026-12-18 20:52 | request from 2026-12-18 20:52
 OK   Chemical — Post Malone | last aired 2026-11-12 03:06 | normal pick now | request now
-WAIT Cherish the Day (Remastered Version) — Sade | last aired 2026-12-15 20:45 | normal pick from 2026-12-17 20:45 | request from 2026-12-17 20:45
+OK   Cherish the Day (Remastered Version) — Sade | last aired 2026-12-15 20:45 | normal pick now | request now
 OK   Cherry Twist — The Crystal Method | last aired 2026-12-07 21:27 | normal pick now | request now
 OK   Cherry Waves — Deftones | last aired 2026-12-08 23:16 | normal pick now | request now
 OK   Cherry Wine (Live) — Hozier | last aired 2026-12-13 11:46 | normal pick now | request now
