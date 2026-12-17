@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Thu Dec 17, 9:05 AM PST (17:05 UTC)). Times in UTC.
+Track status, artists filed under BE (built Thu Dec 17, 9:15 AM PST (17:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-12-17 09:53 | normal pick from 2026-12-19 09:53 | request from 2026-12-19 09:53
@@ -8,7 +8,7 @@ WAIT Beatrice Rana — Keyboard Concerto No. 1 in D Minor, BWV 1052: I. Allegro 
 OK   Beatrice Rana — Libertango (Arr. Yamamoto for Piano 4-Hands) | last aired 2026-12-14 00:27 | normal pick now | request now
 OK   Beats by Luca — 52 CHICKEN NUGGET (McRave) | last aired 2026-11-26 03:28 | normal pick now | request now
 WAIT Bebel Gilberto — Samba Da Benção | last aired 2026-12-17 06:20 | normal pick from 2026-12-19 06:20 | request from 2026-12-19 06:20
-OK   Beck — Devils Haircut | last aired 2026-12-15 03:36 | normal pick now | request now
+WAIT Beck — Devils Haircut | last aired 2026-12-17 17:03 | normal pick from 2026-12-19 05:03 | request from 2026-12-18 13:03
 OK   Beck — Loser | last aired 2026-12-11 15:21 | normal pick now | request now
 OK   Beck — The New Pollution | last aired 2026-12-05 00:38 | normal pick now | request now
 OK   Becky Levi and the Nightjars — Wake Me Up | last aired 2026-10-22 06:23 | normal pick now | request now
