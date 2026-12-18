@@ -1,4 +1,4 @@
-Track status, song titles filed under WO (built Thu Dec 17, 9:35 PM PST (05:35 UTC Fri)). Times in UTC.
+Track status, song titles filed under WO (built Thu Dec 17, 9:45 PM PST (05:45 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The World Is Mine (feat. Hatsune Miku) — Supercell | last aired 2026-12-07 19:29 | normal pick now | request now
@@ -8,5 +8,5 @@ OK   Won't Back Down — Disturbed | last aired 2026-12-07 19:26 | normal pick n
 OK   Won't Turn It Down — Jacquees | last aired 2026-11-25 17:59 | normal pick now | request now
 WAIT Wonderful! Wonderful! — Johnny Mathis | last aired 2026-12-17 17:22 | normal pick from 2026-12-19 05:22 | request from 2026-12-18 13:22
 OK   Won’t Stand Down — Muse | last aired 2026-12-07 23:40 | normal pick now | request now
-OK   Worrisome Heart (Album Version) — Melody Gardot | last aired 2026-12-15 04:36 | normal pick now | request now
+WAIT Worrisome Heart (Album Version) — Melody Gardot | last aired 2026-12-18 05:40 | normal pick from 2026-12-20 05:40 | request from 2026-12-20 05:40
 OK   Would? (2022 Remaster) — Jerry Cantrell | last aired 2026-10-21 22:28 | normal pick now | request now
