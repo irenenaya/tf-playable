@@ -1,9 +1,9 @@
-Track status, song titles filed under SO (built Fri Dec 18, 7:55 AM PST (15:55 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Fri Dec 18, 8:05 AM PST (16:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
-WAIT So Far Away — Carole King | last aired 2026-12-18 14:27 | normal pick from 2026-12-20 14:27 | request from 2026-12-20 14:27
-WAIT So Long, Marianne — Leonard Cohen | last aired 2026-12-18 13:57 | normal pick from 2026-12-20 01:57 | request from 2026-12-19 09:57
+WAIT So Far Away — Carole King | last aired 2026-12-18 14:27 | normal pick from 2026-12-21 14:27 | request from 2026-12-21 14:27
+WAIT So Long, Marianne — Leonard Cohen | last aired 2026-12-18 13:57 | normal pick from 2026-12-20 13:57 | request from 2026-12-20 13:57
 OK   So Real — Jeff Buckley | last aired 2026-11-16 15:40 | normal pick now | request now
 WAIT So What — Miles Davis | last aired 2026-12-17 01:36 | normal pick from 2026-12-19 01:36 | request from 2026-12-19 01:36
 OK   So What — P!nk | last aired 2026-12-02 06:18 | normal pick now | request now
