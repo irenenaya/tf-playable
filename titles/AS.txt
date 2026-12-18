@@ -1,4 +1,4 @@
-Track status, song titles filed under AS (built Fri Dec 18, 12:35 PM PST (20:35 UTC)). Times in UTC.
+Track status, song titles filed under AS (built Fri Dec 18, 12:45 PM PST (20:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Simple Game — The Moody Blues | last aired 2026-12-07 04:36 | normal pick now | request now
@@ -13,4 +13,4 @@ OK   As Rosas Não Falam — Cartola | last aired 2026-12-02 15:37 | normal pick
 OK   As — Stevie Wonder | last aired 2026-12-14 14:56 | normal pick now | request now
 OK   Ascension (No One's Gonna Love You, So Don't Ever Wonder)[The Tribute][Cut] — Maxwell | last aired 2026-12-02 17:54 | normal pick now | request now
 OK   Asfalt Tango — Fanfare Ciocarlia | last aired 2026-12-08 14:44 | normal pick now | request now
-WAIT Asian Dream Song — Joe Hisaishi | last aired 2026-12-17 08:43 | normal pick from 2026-12-18 20:43 | request now
+OK   Asian Dream Song — Joe Hisaishi | last aired 2026-12-17 08:43 | normal pick now | request now
