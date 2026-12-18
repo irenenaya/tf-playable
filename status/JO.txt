@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Thu Dec 17, 6:55 PM PST (02:55 UTC Fri)). Times in UTC.
+Track status, artists filed under JO (built Thu Dec 17, 7:05 PM PST (03:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -36,7 +36,7 @@ OK   John Prine — Your Flag Decal Won't Get You into Heaven Anymore | last air
 OK   John T. Williams — Anything Goes | last aired 2026-10-16 05:14 | normal pick now | request now
 OK   John Williams — Theme From Superman (Concert Version) | last aired 2026-12-05 13:58 | normal pick now | request now
 OK   Johnny Cash — Folsom Prison Blues | last aired 2026-12-15 18:51 | normal pick now | request now
-WAIT Johnny Cash — Hurt (Album Version) | last aired 2026-12-18 00:20 | normal pick from 2026-12-19 12:20 | request from 2026-12-18 20:20
+WAIT Johnny Cash — Hurt (Album Version) | last aired 2026-12-18 00:20 | normal pick from 2026-12-20 00:20 | request from 2026-12-20 00:20
 OK   Johnny Cash — Redemption Day (Album Version) | last aired 2026-12-05 08:04 | normal pick now | request now
 OK   Johnny Cash — Ring of Fire | last aired 2026-12-15 18:22 | normal pick now | request now
 OK   Johnny Flynn — Detectorists (Original Soundtrack from the TV Series) | last aired 2026-12-05 05:56 | normal pick now | request now
@@ -53,7 +53,7 @@ OK   Josh Rouse — 1972 | last aired 2026-12-04 19:06 | normal pick now | reque
 OK   Josh Rouse — Street Lights | last aired 2026-12-03 23:48 | normal pick now | request now
 WAIT José González — Heartbeats | last aired 2026-12-17 12:10 | normal pick from 2026-12-20 12:10 | request from 2026-12-20 12:10
 OK   Journey — Don't Stop Believin' (Album Version) | last aired 2026-12-11 01:07 | normal pick now | request now
-WAIT Journey — Lights (Album Version) | last aired 2026-12-16 02:56 | normal pick from 2026-12-18 02:56 | request from 2026-12-18 02:56
+OK   Journey — Lights (Album Version) | last aired 2026-12-16 02:56 | normal pick now | request now
 OK   Joywave — In Clover | last aired 2026-12-03 01:59 | normal pick now | request now
 OK   Joywave — Rumors | last aired 2026-12-04 18:30 | normal pick now | request now
 WAIT João Gilberto — Chega de Saudade | last aired 2026-12-16 20:52 | normal pick from 2026-12-18 20:52 | request from 2026-12-18 20:52
