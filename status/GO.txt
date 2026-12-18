@@ -1,4 +1,4 @@
-Track status, artists filed under GO (built Thu Dec 17, 11:25 PM PST (07:25 UTC Fri)). Times in UTC.
+Track status, artists filed under GO (built Thu Dec 17, 11:35 PM PST (07:35 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go_A — SHUM | last aired 2026-12-05 20:30 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Gordon Lightfoot — Wherefore and Why (LP Version) | last aired 2026-11-29
 OK   Gorillaz — Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired 2026-12-05 00:46 | normal pick now | request now
 OK   Gorillaz — Empire Ants (feat. Little Dragon) | last aired 2026-12-03 13:37 | normal pick now | request now
 OK   Gorillaz — Hong Kong | last aired 2026-12-08 01:59 | normal pick now | request now
-WAIT Gorillaz — Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired 2026-12-16 19:29 | normal pick from 2026-12-18 07:29 | request now
+OK   Gorillaz — Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired 2026-12-16 19:29 | normal pick now | request now
 OK   Gorillaz — Pac-Man (feat. ScHoolboy Q) | last aired 2026-12-07 15:23 | normal pick now | request now
 OK   Gorillaz — Rock the House | last aired 2026-12-07 15:19 | normal pick now | request now
 OK   Gorillaz — Souk Eye | last aired 2026-12-01 00:41 | normal pick now | request now
