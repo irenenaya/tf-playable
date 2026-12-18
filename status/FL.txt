@@ -1,4 +1,4 @@
-Track status, artists filed under FL (built Fri Dec 18, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, artists filed under FL (built Fri Dec 18, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Fleet Foxes — Helplessness Blues | last aired 2026-12-17 13:49 | normal pick from 2026-12-19 13:49 | request from 2026-12-19 13:49
@@ -6,13 +6,13 @@ WAIT Fleet Foxes — Mykonos | last aired 2026-12-18 12:04 | normal pick from 20
 WAIT Fleet Foxes — White Winter Hymnal | last aired 2026-12-18 12:11 | normal pick from 2026-12-20 12:11 | request from 2026-12-20 12:11
 OK   Fleetwood Mac — Albatross | last aired 2026-12-16 05:44 | normal pick now | request now
 OK   Fleetwood Mac — Dreams (2001 Remaster) | last aired 2026-12-16 15:55 | normal pick now | request now
-WAIT Fleetwood Mac — Dreams (2004 Remaster) | last aired 2026-12-18 01:41 | normal pick from 2026-12-20 01:41 | request from 2026-12-20 01:41
+WAIT Fleetwood Mac — Dreams (2004 Remaster) | last aired 2026-12-18 16:53 | normal pick from 2026-12-20 16:53 | request from 2026-12-20 16:53
 WAIT Fleetwood Mac — Go Your Own Way (2004 Remaster) | last aired 2026-12-18 16:24 | normal pick from 2026-12-20 16:24 | request from 2026-12-20 16:24
 OK   Fleetwood Mac — I Know I'm Not Wrong | last aired 2026-12-07 15:30 | normal pick now | request now
 OK   Fleetwood Mac — Sara | last aired 2026-12-16 00:59 | normal pick now | request now
 OK   Fleetwood Mac — That's All for Everyone | last aired 2026-12-06 09:32 | normal pick now | request now
 OK   Fleetwood Mac — The Ledge | last aired 2026-12-07 02:21 | normal pick now | request now
-OK   Fleetwood Mac — Tusk | last aired 2026-12-16 02:45 | normal pick now | request now
+WAIT Fleetwood Mac — Tusk | last aired 2026-12-18 17:01 | normal pick from 2026-12-20 05:01 | request from 2026-12-19 13:01
 OK   Floating Points — Birth4000 | last aired 2026-12-14 10:37 | normal pick now | request now
 OK   Floating Points — Last Bloom | last aired 2026-12-14 08:07 | normal pick now | request now
 OK   Floating Points — LesAlpx | last aired 2026-12-14 10:32 | normal pick now | request now
