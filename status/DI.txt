@@ -1,4 +1,4 @@
-Track status, artists filed under DI (built Thu Dec 17, 7:45 PM PST (03:45 UTC Fri)). Times in UTC.
+Track status, artists filed under DI (built Thu Dec 17, 7:55 PM PST (03:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Diana Krall — A Case Of You (Live) | last aired 2026-12-16 12:52 | normal pick now | request now
@@ -10,7 +10,7 @@ OK   Die Fantastischen Vier — MfG - Mit freundlichen Grüßen (2022) | last ai
 OK   DIIV — Doused | last aired 2026-12-06 06:19 | normal pick now | request now
 OK   Dire Straits — Brothers in Arms | last aired 2026-12-15 21:46 | normal pick now | request now
 OK   Dire Straits — Money for Nothing | last aired 2026-12-15 22:19 | normal pick now | request now
-WAIT Dire Straits — Sultans of Swing | last aired 2026-12-16 15:49 | normal pick from 2026-12-18 03:49 | request now
+OK   Dire Straits — Sultans of Swing | last aired 2026-12-16 15:49 | normal pick now | request now
 WAIT Dire Straits — Your Latest Trick | last aired 2026-12-16 16:50 | normal pick from 2026-12-18 04:50 | request now
 OK   Disclosure — Help Me Lose My Mind | last aired 2026-12-04 06:25 | normal pick now | request now
 OK   Disturbed — Won't Back Down | last aired 2026-12-07 19:26 | normal pick now | request now
