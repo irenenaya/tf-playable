@@ -1,4 +1,4 @@
-Track status, artists filed under OL (built Fri Dec 18, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, artists filed under OL (built Fri Dec 18, 1:25 AM PST (09:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Olejniczak Janusz — Nocturne in C minor, Op. 48, No. 1 | last aired 2026-11-27 11:09 | normal pick now | request now
@@ -6,4 +6,4 @@ WAIT Olivia Foa'i — Aulelei | last aired 2026-12-17 09:15 | normal pick from 2
 OK   Olivia Rodrigo — the cure | last aired 2026-11-21 23:05 | normal pick now | request now
 OK   Olivia Rodrigo — vampire | last aired 2026-12-03 23:07 | normal pick now | request now
 WAIT Ólafur Arnalds — Near Light | last aired 2026-12-18 08:35 | normal pick from 2026-12-20 08:35 | request from 2026-12-20 08:35
-WAIT Ólafur Arnalds — saman | last aired 2026-12-17 20:29 | normal pick from 2026-12-19 20:29 | request from 2026-12-19 20:29
+WAIT Ólafur Arnalds — saman | last aired 2026-12-18 08:55 | normal pick from 2026-12-20 08:55 | request from 2026-12-20 08:55
