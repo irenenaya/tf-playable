@@ -1,4 +1,4 @@
-Track status, artists filed under SA (built Fri Dec 18, 7:15 AM PST (15:15 UTC)). Times in UTC.
+Track status, artists filed under SA (built Fri Dec 18, 7:25 AM PST (15:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabaton — The Last Stand | last aired 2026-12-02 23:59 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Sade — Is It a Crime (Remastered Version) | last aired 2026-12-13 22:31 |
 OK   Sade — Kiss of Life (Remastered Version) | last aired 2026-12-13 21:38 | normal pick now | request now
 OK   Sade — No Ordinary Love (Remastered Version) | last aired 2026-12-13 20:38 | normal pick now | request now
 WAIT Sade — Smooth Operator (2011 Remastered) (Remastered Version) | last aired 2026-12-17 23:36 | normal pick from 2026-12-19 23:36 | request from 2026-12-19 23:36
-WAIT Sade — The Sweetest Taboo (Remastered Version) | last aired 2026-12-16 15:18 | normal pick from 2026-12-18 15:18 | request from 2026-12-18 15:18
+OK   Sade — The Sweetest Taboo (Remastered Version) | last aired 2026-12-16 15:18 | normal pick now | request now
 OK   Sadie Jean — WYD Now? | last aired 2026-11-28 01:44 | normal pick now | request now
 OK   Saindra — Mil Besos | last aired 2026-12-02 21:43 | normal pick now | request now
 OK   Saint Etienne — Only Love Can Break Your Heart | last aired 2026-12-07 10:23 | normal pick now | request now
