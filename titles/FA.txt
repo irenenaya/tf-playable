@@ -1,7 +1,7 @@
-Track status, song titles filed under FA (built Fri Dec 18, 8:45 PM PST (04:45 UTC Sat)). Times in UTC.
+Track status, song titles filed under FA (built Fri Dec 18, 8:55 PM PST (04:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Face to Face — Daft Punk | last aired 2026-12-06 23:00 | normal pick now | request now
+WAIT Face to Face — Daft Punk | last aired 2026-12-19 04:44 | normal pick from 2026-12-20 16:44 | request from 2026-12-20 00:44
 OK   Facing East — Thievery Corporation | last aired 2026-12-14 22:32 | normal pick now | request now
 WAIT Fade Into You — Mazzy Star | last aired 2026-12-18 22:13 | normal pick from 2026-12-21 22:13 | request from 2026-12-21 22:13
 OK   Fade To Grey — Visage | last aired 2026-12-01 23:37 | normal pick now | request now
