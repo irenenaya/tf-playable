@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Sat Dec 19, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, artists filed under LE (built Sat Dec 19, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-12-09 00:06 | normal pick now | request now
@@ -19,10 +19,10 @@ WAIT Leonard Cohen — Anthem | last aired 2026-12-18 18:35 | normal pick from 2
 WAIT Leonard Cohen — Avalanche | last aired 2026-12-18 18:53 | normal pick from 2026-12-20 06:53 | request now
 WAIT Leonard Cohen — Bird on the Wire | last aired 2026-12-19 12:52 | normal pick from 2026-12-21 00:52 | request from 2026-12-20 08:52
 WAIT Leonard Cohen — Dance Me to the End of Love | last aired 2026-12-18 13:49 | normal pick from 2026-12-20 13:49 | request from 2026-12-20 13:49
-WAIT Leonard Cohen — Famous Blue Raincoat | last aired 2026-12-19 12:29 | normal pick from 2026-12-21 12:29 | request from 2026-12-21 12:29
+WAIT Leonard Cohen — Famous Blue Raincoat | last aired 2026-12-19 12:30 | normal pick from 2026-12-21 12:30 | request from 2026-12-21 12:30
 OK   Leonard Cohen — Hallelujah | last aired 2026-12-16 03:54 | normal pick now | request now
 WAIT Leonard Cohen — So Long, Marianne | last aired 2026-12-18 13:57 | normal pick from 2026-12-20 01:57 | request now
-WAIT Leonard Cohen — Suzanne | last aired 2026-12-19 12:55 | normal pick from 2026-12-21 12:55 | request from 2026-12-21 12:55
+WAIT Leonard Cohen — Suzanne | last aired 2026-12-19 12:56 | normal pick from 2026-12-21 12:56 | request from 2026-12-21 12:56
 OK   Leonard Cohen — Treaty | last aired 2026-11-19 05:49 | normal pick now | request now
 OK   Lester Flatt, Earl Scruggs — Foggy Mountain Breakdown | last aired 2026-12-02 20:24 | normal pick now | request now
 OK   Levante — SEI TU | last aired 2026-12-04 02:13 | normal pick now | request now
