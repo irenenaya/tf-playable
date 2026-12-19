@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Fri Dec 18, 4:35 PM PST (00:35 UTC Sat)). Times in UTC.
+Track status, artists filed under BE (built Fri Dec 18, 4:45 PM PST (00:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-12-18 04:59 | normal pick from 2026-12-20 04:59 | request from 2026-12-20 04:59
@@ -12,7 +12,7 @@ WAIT Beck — Devils Haircut | last aired 2026-12-17 17:04 | normal pick from 20
 WAIT Beck — Loser | last aired 2026-12-17 17:57 | normal pick from 2026-12-19 17:57 | request from 2026-12-19 17:57
 OK   Beck — The New Pollution | last aired 2026-12-05 00:38 | normal pick now | request now
 OK   Becky Levi and the Nightjars — Wake Me Up | last aired 2026-10-22 06:23 | normal pick now | request now
-OK   Bee Gees — Night Fever (From "Saturday Night Fever" Soundtrack) | last aired 2026-12-12 03:49 | normal pick now | request now
+WAIT Bee Gees — Night Fever (From "Saturday Night Fever" Soundtrack) | last aired 2026-12-19 00:35 | normal pick from 2026-12-20 12:35 | request from 2026-12-19 20:35
 OK   Beenie Man — Feel It Boy | last aired 2026-11-20 19:30 | normal pick now | request now
 OK   Belcea Quartet — Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C Major, Sz. 91: IV. Allegretto pizzicato | last aired 2026-11-29 17:50 | normal pick now | request now
 OK   Belle and Sebastian — The Boy with the Arab Strap | last aired 2026-12-16 18:14 | normal pick now | request now
