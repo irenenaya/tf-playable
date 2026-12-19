@@ -1,4 +1,4 @@
-Track status, artists filed under EL (built Sat Dec 19, 1:35 PM PST (21:35 UTC)). Times in UTC.
+Track status, artists filed under EL (built Sat Dec 19, 1:45 PM PST (21:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Electric Light Orchestra — Evil Woman | last aired 2026-12-07 00:29 | normal pick now | request now
@@ -12,7 +12,7 @@ WAIT Ella Fitzgerald — Summertime | last aired 2026-12-19 15:36 | normal pick 
 WAIT Elliott Smith — Angeles | last aired 2026-12-19 08:45 | normal pick from 2026-12-21 08:45 | request from 2026-12-21 08:45
 WAIT Elliott Smith — Independence Day | last aired 2026-12-18 05:58 | normal pick from 2026-12-20 05:58 | request from 2026-12-20 05:58
 OK   Elton John — Electricity (Remastered) | last aired 2026-12-15 23:53 | normal pick now | request now
-OK   Elton John — Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired 2026-12-15 23:16 | normal pick now | request now
+WAIT Elton John — Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired 2026-12-19 21:37 | normal pick from 2026-12-21 21:37 | request from 2026-12-21 21:37
 OK   Eluvium — Indoor Swimming At The Space Station | last aired 2026-12-17 07:03 | normal pick now | request now
 OK   Eluvium — Surrounded by Illusion | last aired 2026-12-04 06:58 | normal pick now | request now
 OK   Eluvium — Taken | last aired 2026-12-07 07:11 | normal pick now | request now
