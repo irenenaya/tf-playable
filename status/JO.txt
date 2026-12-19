@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Sat Dec 19, 2:35 PM PST (22:35 UTC)). Times in UTC.
+Track status, artists filed under JO (built Sat Dec 19, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -36,7 +36,7 @@ OK   John Prine — Your Flag Decal Won't Get You into Heaven Anymore | last air
 OK   John T. Williams — Anything Goes | last aired 2026-10-16 05:14 | normal pick now | request now
 WAIT John Williams — Theme From Superman (Concert Version) | last aired 2026-12-19 20:12 | normal pick from 2026-12-21 08:12 | request from 2026-12-20 16:12
 OK   Johnny Cash — Folsom Prison Blues | last aired 2026-12-15 18:51 | normal pick now | request now
-OK   Johnny Cash — Hurt (Album Version) | last aired 2026-12-18 00:20 | normal pick now | request from 2026-12-19 23:00
+OK   Johnny Cash — Hurt (Album Version) | last aired 2026-12-18 00:20 | normal pick now | request now
 OK   Johnny Cash — Redemption Day (Album Version) | last aired 2026-12-05 08:04 | normal pick now | request now
 WAIT Johnny Cash — Ring of Fire | last aired 2026-12-18 17:41 | normal pick from 2026-12-20 05:41 | request now
 OK   Johnny Flynn — Detectorists (Original Soundtrack from the TV Series) | last aired 2026-12-05 05:56 | normal pick now | request now
@@ -57,4 +57,4 @@ OK   Journey — Lights (Album Version) | last aired 2026-12-16 02:56 | normal p
 OK   Joywave — In Clover | last aired 2026-12-03 01:59 | normal pick now | request now
 OK   Joywave — Rumors | last aired 2026-12-04 18:30 | normal pick now | request now
 WAIT João Gilberto — Chega de Saudade | last aired 2026-12-18 09:53 | normal pick from 2026-12-20 09:53 | request from 2026-12-20 09:53
-OK   João Gilberto — Garota de Ipanema (Live) | last aired 2026-12-18 06:48 | normal pick now | request now
+WAIT João Gilberto — Garota de Ipanema (Live) | last aired 2026-12-19 22:35 | normal pick from 2026-12-21 10:35 | request from 2026-12-20 18:35
