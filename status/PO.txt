@@ -1,10 +1,10 @@
-Track status, artists filed under PO (built Sat Dec 19, 4:55 AM PST (12:55 UTC)). Times in UTC.
+Track status, artists filed under PO (built Sat Dec 19, 5:15 AM PST (13:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Polar Sun — Caribou | last aired 2026-12-03 03:18 | normal pick now | request now
 OK   Pop Evil — Breathe Again | last aired 2026-12-04 19:19 | normal pick now | request now
 OK   Pornophonique — Sad Robot | last aired 2026-12-04 21:21 | normal pick now | request now
-WAIT Portishead — Glory Box (Album Version) | last aired 2026-12-19 09:10 | normal pick from 2026-12-21 09:10 | request from 2026-12-21 09:10
+WAIT Portishead — Glory Box (Album Version) | last aired 2026-12-19 09:11 | normal pick from 2026-12-21 09:11 | request from 2026-12-21 09:11
 OK   Portishead — It Could Be Sweet | last aired 2026-12-15 05:24 | normal pick now | request now
 WAIT Portishead — Roads | last aired 2026-12-19 09:25 | normal pick from 2026-12-21 09:25 | request from 2026-12-21 09:25
 WAIT Portishead — Sour Times | last aired 2026-12-18 06:34 | normal pick from 2026-12-20 06:34 | request from 2026-12-20 06:34
@@ -13,5 +13,5 @@ OK   Post Malone — Chemical | last aired 2026-11-12 03:06 | normal pick now | 
 OK   Powerwolf — Demons Are a Girl's Best Friend | last aired 2026-12-05 23:44 | normal pick now | request now
 OK   The Police — Message In A Bottle (Remastered 2003) | last aired 2026-12-16 02:59 | normal pick now | request now
 OK   The Police — Roxanne (Remastered 2003) | last aired 2026-12-04 15:38 | normal pick now | request now
-WAIT The Police — Walking On The Moon (Remastered 2003) | last aired 2026-12-19 09:45 | normal pick from 2026-12-20 21:45 | request from 2026-12-20 05:45
+WAIT The Police — Walking On The Moon (Remastered 2003) | last aired 2026-12-19 09:46 | normal pick from 2026-12-20 21:46 | request from 2026-12-20 05:46
 OK   The Postal Service — Such Great Heights (Remastered) | last aired 2026-12-17 22:15 | normal pick now | request now
