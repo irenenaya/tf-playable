@@ -1,4 +1,4 @@
-Track status, song titles filed under ST (built Sat Dec 19, 8:45 AM PST (16:45 UTC)). Times in UTC.
+Track status, song titles filed under ST (built Sat Dec 19, 8:55 AM PST (16:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   S.T.A.Y. — Hans Zimmer | last aired 2026-12-12 04:16 | normal pick now | request now
@@ -35,7 +35,7 @@ WAIT Strawberry Fields Forever — The Beatles | last aired 2026-12-19 16:21 | n
 OK   Strawberry Letter 23 (Album Version) — The Brothers Johnson | last aired 2026-12-03 15:31 | normal pick now | request now
 OK   Street Fighting Man — The Rolling Stones | last aired 2026-12-08 04:29 | normal pick now | request now
 OK   Street Lights — Josh Rouse | last aired 2026-12-03 23:48 | normal pick now | request now
-WAIT Streets of Philadelphia (Single Edit) — Bruce Springsteen | last aired 2026-12-18 17:53 | normal pick from 2026-12-20 05:53 | request now
+WAIT Streets of Philadelphia (Single Edit) — Bruce Springsteen | last aired 2026-12-19 16:47 | normal pick from 2026-12-21 04:47 | request from 2026-12-20 12:47
 OK   Stressed Out — twenty one pilots | last aired 2026-12-03 16:39 | normal pick now | request now
 OK   Strings of Light — Yussef Kamaal | last aired 2026-12-11 09:31 | normal pick now | request now
 OK   Stripsearch — Faith No More | last aired 2026-11-23 13:55 | normal pick now | request now
