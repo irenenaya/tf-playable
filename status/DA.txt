@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Sat Dec 19, 1:25 AM PST (09:25 UTC)). Times in UTC.
+Track status, artists filed under DA (built Sat Dec 19, 1:35 AM PST (09:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-15 00:50 | normal pick now | request now
@@ -25,7 +25,7 @@ OK   Dasha — Austin (Boots Stop Workin') | last aired 2026-11-26 15:31 | norma
 OK   Database — Vice II | last aired 2026-11-17 14:55 | normal pick now | request now
 OK   David Bowie — "Heroes" (2017 Remaster) | last aired 2026-12-16 09:16 | normal pick now | request now
 OK   David Bowie — Breaking Glass (2017 Remaster) | last aired 2026-11-26 14:53 | normal pick now | request now
-OK   David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-01 14:15 | normal pick now | request now
+WAIT David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-19 09:30 | normal pick from 2026-12-20 21:30 | request from 2026-12-20 05:30
 OK   David Bowie — Dollar Days | last aired 2026-12-03 13:18 | normal pick now | request now
 WAIT David Bowie — Let's Dance (2018 Remaster) | last aired 2026-12-18 01:33 | normal pick from 2026-12-19 13:33 | request now
 OK   David Bowie — Moonage Daydream (2012 Remaster) | last aired 2026-12-15 16:15 | normal pick now | request now
@@ -35,7 +35,7 @@ OK   David Bowie — Slow Burn | last aired 2026-12-05 04:07 | normal pick now |
 OK   David Bowie — Sound and Vision (2017 Remaster) | last aired 2026-12-06 17:18 | normal pick now | request now
 OK   David Bowie — Space Oddity | last aired 2026-12-09 20:22 | normal pick now | request now
 OK   David Bowie — Starman (2012 Remaster) | last aired 2026-12-11 17:27 | normal pick now | request now
-WAIT David Bowie — Subterraneans (2017 Remaster) | last aired 2026-12-18 13:30 | normal pick from 2026-12-20 01:30 | request from 2026-12-19 09:30
+WAIT David Bowie — Subterraneans (2017 Remaster) | last aired 2026-12-18 13:30 | normal pick from 2026-12-20 01:30 | request now
 OK   David Bowie — Warszawa (2017 Remaster) | last aired 2026-12-08 21:01 | normal pick now | request now
 OK   David Bowie — Wild Is the Wind (2016 Remaster) | last aired 2026-11-30 19:03 | normal pick now | request now
 OK   David Byrne — Everybody's Coming to My House (Live) | last aired 2026-12-02 08:47 | normal pick now | request now
