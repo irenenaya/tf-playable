@@ -1,4 +1,4 @@
-Track status, artists filed under HO (built Sat Dec 19, 6:25 AM PST (14:25 UTC)). Times in UTC.
+Track status, artists filed under HO (built Sat Dec 19, 6:35 AM PST (14:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Hollie Col — The Gambler | last aired 2026-12-07 17:05 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Howard Shore — Caras Galadhon / "Lament for Gandalf" (feat. Elizabeth Fra
 OK   Howlin' Wolf — Smokestack Lightnin' | last aired 2026-12-15 09:06 | normal pick now | request now
 OK   Hozier — Angel Of Small Death & The Codeine Scene | last aired 2026-12-06 09:39 | normal pick now | request now
 OK   Hozier — Cherry Wine (Live) | last aired 2026-12-13 11:46 | normal pick now | request now
-WAIT Hozier — From Eden | last aired 2026-12-17 14:27 | normal pick from 2026-12-19 14:27 | request from 2026-12-19 14:27
+OK   Hozier — From Eden | last aired 2026-12-17 14:27 | normal pick now | request now
 OK   Hozier — Take Me To Church | last aired 2026-12-17 14:46 | normal pick now | request now
 OK   Hozier — Wasteland, Baby! | last aired 2026-12-17 17:47 | normal pick now | request now
 OK   The Hollyridge Strings — Yesterday | last aired 2026-12-01 12:39 | normal pick now | request now
