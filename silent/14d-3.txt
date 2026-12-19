@@ -1,6 +1,8 @@
-CRATE DIG — not played in 14-29 days (part 3 of 12, built Sat Dec 19, 8:35 AM PST (16:35 UTC))
+CRATE DIG — not played in 14-29 days (part 3 of 12, built Sat Dec 19, 8:45 AM PST (16:45 UTC))
 Longest silent first. Every song here is fine to play now.
 
+Chavela Vargas — La llorona | last aired 2026-11-28 | 21 days
+Chris Isaak — Wicked Game (Remastered Album Version) | last aired 2026-11-28 | 21 days
 Herbert Grönemeyer — Mensch (Remastered 2016) | last aired 2026-11-28 | 21 days
 Ike & Tina Turner — Proud Mary | last aired 2026-11-28 | 21 days
 JAWNY — true | last aired 2026-11-27 | 21 days
@@ -12,7 +14,6 @@ Ramones — Blitzkrieg Bop | last aired 2026-11-28 | 21 days
 Ray Anthony — The Hokey Pokey | last aired 2026-11-28 | 21 days
 Rayland Baxter — Objects In The Mirror | last aired 2026-11-28 | 21 days
 Sadie Jean — WYD Now? | last aired 2026-11-28 | 21 days
-Smash Mouth — All Star (Album Version) | last aired 2026-11-27 | 21 days
 Smith & Mighty — Same | last aired 2026-11-27 | 21 days
 Sol Gabetta — Fantasiestücke, Op. 73 - Schumann: Fantasiestücke, Op. 73: No. 1, Zart und mit Ausdruck | last aired 2026-11-28 | 21 days
 Sons Of Apollo — Desolate July | last aired 2026-11-28 | 21 days
@@ -28,7 +29,6 @@ Arcadia — The Promise (2010 Remaster) | last aired 2026-11-29 | 20 days
 BABYMETAL — Gimme Chocolate!! | last aired 2026-11-29 | 20 days
 Caifanes — Afuera | last aired 2026-11-29 | 20 days
 Camille — Ta douleur | last aired 2026-11-29 | 20 days
-Chris Isaak — Wicked Game (Remastered Album Version) | last aired 2026-11-28 | 20 days
 Claudio Constantini — Noctilune No. 1 (Bandoneon Solo) | last aired 2026-11-29 | 20 days
 Dutyyaknow — Close in the Distance (FFXIV Endwalker) [Synthwave] | last aired 2026-11-29 | 20 days
 Erik Wøllo — Computerlove | last aired 2026-11-29 | 20 days
@@ -50,6 +50,7 @@ René Aubry — Steppe | last aired 2026-11-28 | 20 days
 Rodrigo Leão — Pasión (Album Version) | last aired 2026-11-29 | 20 days
 Shakespears Sister — Stay | last aired 2026-11-28 | 20 days
 The Chordettes — Mr. Sandman | last aired 2026-11-28 | 20 days
+Tomaso Albinoni — Adagio in G Minor | last aired 2026-11-29 | 20 days
 Marconi Union — Weightless | last aired 2026-11-30 | 19 days
 The Beatles — Yesterday (Remastered) | last aired 2026-11-30 | 19 days
 Beyoncé — Crazy In Love | last aired 2026-11-30 | 19 days
@@ -60,4 +61,3 @@ Belcea Quartet — Quatuor à cordes n° 4, Sz. 91 - String Quartet No. 4 in C M
 Ben Allison — D.A.V.E. | last aired 2026-11-30 | 19 days
 Berliner Philharmoniker — Boléro, M. 81 | last aired 2026-11-30 | 19 days
 Bert Kaempfert — A Swingin' Safari | last aired 2026-11-30 | 19 days
-Bill Monroe & His Blue Grass Boys — Blue Moon Of Kentucky | last aired 2026-11-29 | 19 days
