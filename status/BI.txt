@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Sat Dec 19, 5:55 AM PST (13:55 UTC)). Times in UTC.
+Track status, artists filed under BI (built Sat Dec 19, 6:05 AM PST (14:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Bicep — Apricots | last aired 2026-12-04 19:39 | normal pick now | request now
@@ -21,6 +21,6 @@ OK   Billy Crystal — If I Didn't Have You (From "Monsters, Inc."/Soundtrack Ve
 OK   Billy Joel — Get It Right the First Time (Album Version) | last aired 2026-12-15 15:06 | normal pick now | request now
 OK   Billy Joel — Honesty (Album Version) | last aired 2026-12-08 00:31 | normal pick now | request now
 OK   Billy Joel — Scenes from an Italian Restaurant (Album Version) | last aired 2026-12-14 23:36 | normal pick now | request now
-WAIT Billy Joel — The River of Dreams (Album Version) | last aired 2026-12-18 01:57 | normal pick from 2026-12-19 13:57 | request now
+OK   Billy Joel — The River of Dreams (Album Version) | last aired 2026-12-18 01:57 | normal pick now | request now
 OK   Billy Joel — Vienna (Album Version) | last aired 2026-12-16 06:03 | normal pick now | request now
 OK   Bing Crosby — White Christmas | last aired 2026-12-14 17:51 | normal pick now | request now
