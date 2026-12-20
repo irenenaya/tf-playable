@@ -1,4 +1,4 @@
-Track status, song titles filed under HA (built Sat Dec 19, 7:35 PM PST (03:35 UTC Sun)). Times in UTC.
+Track status, song titles filed under HA (built Sat Dec 19, 7:45 PM PST (03:45 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Halah — Mazzy Star | last aired 2026-12-18 08:32 | normal pick from 2026-12-20 08:32 | request from 2026-12-20 08:32
@@ -16,7 +16,7 @@ WAIT Hard to Say I'M Sorry / Get Away — Chicago | last aired 2026-12-19 17:37 
 OK   Hardcore Vibes — Dúné | last aired 2026-12-02 07:18 | normal pick now | request now
 OK   Harder, Better, Faster, Stronger — Daft Punk | last aired 2026-12-17 15:07 | normal pick now | request now
 WAIT Hardline — Julien Baker | last aired 2026-12-19 05:13 | normal pick from 2026-12-20 17:13 | request now
-WAIT Harmony in Blue I — Tim Hecker | last aired 2026-12-19 07:43 | normal pick from 2026-12-20 19:43 | request from 2026-12-20 03:43
+WAIT Harmony in Blue I — Tim Hecker | last aired 2026-12-19 07:43 | normal pick from 2026-12-20 19:43 | request now
 OK   Haru No Iutoori — indigo la End | last aired 2026-12-03 23:02 | normal pick now | request now
 WAIT Harvest Moon (Album Version) — Neil Young | last aired 2026-12-19 18:14 | normal pick from 2026-12-21 18:14 | request from 2026-12-21 18:14
 OK   Hate Yourself — TV Girl | last aired 2026-11-21 22:47 | normal pick now | request now
