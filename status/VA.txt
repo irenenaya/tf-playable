@@ -1,4 +1,4 @@
-Track status, artists filed under VA (built Sun Dec 20, 7:55 AM PST (15:55 UTC)). Times in UTC.
+Track status, artists filed under VA (built Sun Dec 20, 8:05 AM PST (16:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Vampire Lestat — Brutal Love | last aired 2026-10-09 15:42 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Van Halen — Jump (2015 Remaster) | last aired 2026-12-17 15:30 | normal p
 OK   Vangelis — Conquest of Paradise | last aired 2026-12-12 04:23 | normal pick now | request now
 OK   Vangelis — La petite fille de la mer | last aired 2026-12-16 18:48 | normal pick now | request now
 OK   Vanilla Ice — Ninja Rap | last aired 2026-11-27 13:32 | normal pick now | request now
-OK   Various Interprets — At Last | last aired 2026-12-15 21:18 | normal pick now | request now
+WAIT Various Interprets — At Last | last aired 2026-12-20 15:53 | normal pick from 2026-12-22 03:53 | request from 2026-12-21 11:53
 OK   Various Interprets — Come Tomorrow (Duet With Barry Gibb (Album Version)) | last aired 2026-10-26 03:00 | normal pick now | request now
 OK   VAST — Thrown Away | last aired 2026-11-27 13:36 | normal pick now | request now
 OK   Vaya Con Dios — Nah Neh Nah | last aired 2026-12-02 14:31 | normal pick now | request now
