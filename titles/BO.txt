@@ -1,4 +1,4 @@
-Track status, song titles filed under BO (built Sat Dec 19, 4:05 PM PST (00:05 UTC Sun)). Times in UTC.
+Track status, song titles filed under BO (built Sat Dec 19, 4:15 PM PST (00:15 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Bocca di rosa — Fabrizio De Andrè | last aired 2026-12-07 09:05 | normal pick now | request now
@@ -16,5 +16,5 @@ OK   Born to Run — Bruce Springsteen | last aired 2026-12-15 22:11 | normal pi
 OK   Born Under A Bad Sign — Albert King | last aired 2026-12-06 01:02 | normal pick now | request now
 OK   Boss Guitar — DJ Cam Quartet | last aired 2026-12-05 10:40 | normal pick now | request now
 OK   The Book of Love — The Magnetic Fields | last aired 2026-12-03 10:23 | normal pick now | request now
-WAIT The Boxer — Simon & Garfunkel | last aired 2026-12-18 22:45 | normal pick from 2026-12-21 22:45 | request from 2026-12-21 22:45
+WAIT The Boxer — Simon & Garfunkel | last aired 2026-12-20 00:11 | normal pick from 2026-12-23 00:11 | request from 2026-12-23 00:11
 OK   The Boy with the Arab Strap — Belle and Sebastian | last aired 2026-12-16 18:14 | normal pick now | request now
