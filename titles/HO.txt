@@ -1,11 +1,11 @@
-Track status, song titles filed under HO (built Sun Dec 20, 1:05 PM PST (21:05 UTC)). Times in UTC.
+Track status, song titles filed under HO (built Sun Dec 20, 1:15 PM PST (21:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Holding — Grouper | last aired 2026-12-19 07:10 | normal pick from 2026-12-21 07:10 | request from 2026-12-21 07:10
 OK   Holding Out for a Hero (From "Footloose" Soundtrack) — Bonnie Tyler | last aired 2026-12-18 00:24 | normal pick now | request now
 OK   Holiday (Remastered 2015) — Scorpions | last aired 2026-11-19 22:21 | normal pick now | request now
 OK   Holiday — Madonna | last aired 2026-11-26 17:47 | normal pick now | request now
-WAIT Holocene — Bon Iver | last aired 2026-12-20 05:56 | normal pick from 2026-12-23 05:56 | request from 2026-12-23 05:56
+WAIT Holocene — Bon Iver | last aired 2026-12-20 21:05 | normal pick from 2026-12-23 21:05 | request from 2026-12-23 21:05
 OK   Holy Water (Album Version) — Soundgarden | last aired 2026-12-08 01:04 | normal pick now | request now
 OK   Home At Last — Steely Dan | last aired 2026-12-16 05:18 | normal pick now | request now
 OK   Honesty (Album Version) — Billy Joel | last aired 2026-12-08 00:31 | normal pick now | request now
