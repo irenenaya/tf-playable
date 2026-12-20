@@ -1,4 +1,4 @@
-Track status, artists filed under ST (built Sun Dec 20, 5:35 AM PST (13:35 UTC)). Times in UTC.
+Track status, artists filed under ST (built Sun Dec 20, 5:45 AM PST (13:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-12-08 10:27 | normal pick now | request now
@@ -21,7 +21,7 @@ OK   Stevie Ray Vaughan & Double Trouble — Pride and Joy | last aired 2026-12-
 OK   Stevie Ray Vaughan & Double Trouble — Riviera Paradise | last aired 2026-12-17 23:54 | normal pick now | request now
 WAIT Stevie Wonder — As | last aired 2026-12-19 03:44 | normal pick from 2026-12-20 15:44 | request now
 OK   Stevie Wonder — Go Home | last aired 2026-12-05 10:50 | normal pick now | request now
-WAIT Stevie Wonder — Golden Lady | last aired 2026-12-19 14:03 | normal pick from 2026-12-21 14:03 | request from 2026-12-21 14:03
+WAIT Stevie Wonder — Golden Lady | last aired 2026-12-20 13:39 | normal pick from 2026-12-22 13:39 | request from 2026-12-22 13:39
 WAIT Stevie Wonder — Happy Birthday | last aired 2026-12-19 14:49 | normal pick from 2026-12-21 02:49 | request now
 WAIT Stevie Wonder — Higher Ground (Album Version) | last aired 2026-12-19 22:57 | normal pick from 2026-12-21 22:57 | request from 2026-12-21 22:57
 WAIT Stevie Wonder — I Wish | last aired 2026-12-19 23:52 | normal pick from 2026-12-21 23:52 | request from 2026-12-21 23:52
