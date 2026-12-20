@@ -1,8 +1,8 @@
-Track status, artists filed under WE (built Sat Dec 19, 9:05 PM PST (05:05 UTC Sun)). Times in UTC.
+Track status, artists filed under WE (built Sat Dec 19, 9:15 PM PST (05:15 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Weeknd — After Hours | last aired 2026-12-08 20:35 | normal pick now | request now
-OK   The Weeknd — Blinding Lights | last aired 2026-12-18 01:45 | normal pick now | request now
+WAIT The Weeknd — Blinding Lights | last aired 2026-12-20 05:09 | normal pick from 2026-12-21 17:09 | request from 2026-12-21 01:09
 OK   The Weeknd — Call Out My Name | last aired 2026-11-25 03:40 | normal pick now | request now
 OK   The Weeknd — Gasoline | last aired 2026-12-08 19:38 | normal pick now | request now
 OK   The Weeknd — Secrets | last aired 2026-12-02 17:58 | normal pick now | request now
