@@ -1,9 +1,9 @@
-Track status, song titles filed under GO (built Mon Dec 21, 2:05 PM PST (22:05 UTC)). Times in UTC.
+Track status, song titles filed under GO (built Mon Dec 21, 2:15 PM PST (22:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go Home — Stevie Wonder | last aired 2026-12-05 10:50 | normal pick now | request now
 WAIT Go Your Own Way (2004 Remaster) — Fleetwood Mac | last aired 2026-12-21 17:48 | normal pick from 2026-12-23 17:48 | request from 2026-12-23 17:48
-OK   God Only Knows (Stereo) — The Beach Boys | last aired 2026-12-18 16:18 | normal pick now | request now
+WAIT God Only Knows (Stereo) — The Beach Boys | last aired 2026-12-21 22:08 | normal pick from 2026-12-23 22:08 | request from 2026-12-23 22:08
 OK   GODDESS — Fireboy DML | last aired 2026-11-21 16:47 | normal pick now | request now
 OK   Gogol — Gonzales | last aired 2026-12-18 00:18 | normal pick now | request now
 OK   Going Down — Freddie King | last aired 2026-12-06 01:05 | normal pick now | request now
