@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Mon Dec 21, 12:45 PM PST (20:45 UTC)). Times in UTC.
+Track status, artists filed under BI (built Mon Dec 21, 12:55 PM PST (20:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Bicep — Apricots | last aired 2026-12-04 19:39 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Big Foot Mama — Obseden z njo | last aired 2026-11-25 15:31 | normal pick
 OK   Big Thief — Mary | last aired 2026-12-19 05:07 | normal pick now | request now
 OK   Bikini Kill — Rebel Girl | last aired 2026-12-09 04:09 | normal pick now | request now
 OK   Bill Callahan — Riding For The Feeling | last aired 2026-12-19 08:21 | normal pick now | request now
-WAIT Bill Evans — Peace Piece (Album Version) | last aired 2026-12-21 13:18 | normal pick from 2026-12-24 13:18 | request from 2026-12-24 13:18
+WAIT Bill Evans — Peace Piece (Album Version) | last aired 2026-12-21 20:48 | normal pick from 2026-12-24 20:48 | request from 2026-12-24 20:48
 OK   Bill Monroe & His Blue Grass Boys — Blue Moon Of Kentucky | last aired 2026-11-29 23:55 | normal pick now | request now
 WAIT Bill Withers — Ain't No Sunshine (Album Version) | last aired 2026-12-21 19:29 | normal pick from 2026-12-23 19:29 | request from 2026-12-23 19:29
 WAIT Bill Withers — Lovely Day | last aired 2026-12-21 18:58 | normal pick from 2026-12-24 18:58 | request from 2026-12-24 18:58
