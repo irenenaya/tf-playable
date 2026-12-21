@@ -1,4 +1,4 @@
-Track status, artists filed under GE (built Mon Dec 21, 7:15 AM PST (15:15 UTC)). Times in UTC.
+Track status, artists filed under GE (built Mon Dec 21, 7:25 AM PST (15:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Geese — Cowboy Nudes | last aired 2026-11-08 03:17 | normal pick now | request now
@@ -13,7 +13,7 @@ OK   George Michael Duet with Mary J. Blige — As (Album Version) | last aired 
 OK   George Michael — Somebody to Love (Album Version) | last aired 2026-12-17 17:38 | normal pick now | request now
 OK   Geowulf — Saltwater | last aired 2026-12-17 08:58 | normal pick now | request now
 OK   Geraint Watkins — At Last | last aired 2026-12-04 13:53 | normal pick now | request now
-OK   Gerry Rafferty — Baker Street | last aired 2026-12-19 08:48 | normal pick now | request now
+WAIT Gerry Rafferty — Baker Street | last aired 2026-12-21 15:15 | normal pick from 2026-12-23 03:15 | request from 2026-12-22 11:15
 OK   Gerry Rafferty — Right Down the Line | last aired 2026-12-03 20:37 | normal pick now | request now
 OK   Gesu No Kiwami Otome — Revenge of Instinct | last aired 2026-12-02 03:51 | normal pick now | request now
 OK   gesunokiwamiotome — watashi igai watashi ja naino | last aired 2026-12-04 05:32 | normal pick now | request now
