@@ -1,11 +1,11 @@
-Track status, artists filed under CA (built Mon Dec 21, 1:15 AM PST (09:15 UTC)). Times in UTC.
+Track status, artists filed under CA (built Mon Dec 21, 1:25 AM PST (09:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Caetano Veloso — O Leãozinho (Ao Vivo) | last aired 2026-12-21 06:28 | normal pick from 2026-12-22 18:28 | request from 2026-12-22 02:28
 WAIT Caetano Veloso — Tropicália (Remastered 2006) | last aired 2026-12-19 22:39 | normal pick from 2026-12-21 22:39 | request from 2026-12-21 22:39
 WAIT Café Tacvba — Eres (Album Version) | last aired 2026-12-21 08:59 | normal pick from 2026-12-22 20:59 | request from 2026-12-22 04:59
 OK   Cage The Elephant — What I'm Becoming | last aired 2026-12-12 19:12 | normal pick now | request now
-OK   Caifanes — Afuera | last aired 2026-11-29 14:39 | normal pick now | request now
+WAIT Caifanes — Afuera | last aired 2026-12-21 09:18 | normal pick from 2026-12-22 21:18 | request from 2026-12-22 05:18
 OK   Caifanes — La Negra Tomasa (Bilongo - Version Tropical) | last aired 2026-12-09 03:36 | normal pick now | request now
 OK   Camille — Ta douleur | last aired 2026-11-29 14:00 | normal pick now | request now
 OK   Camille Thomas — Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra ) | last aired 2026-12-17 20:19 | normal pick now | request now
