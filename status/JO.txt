@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Mon Dec 21, 1:45 AM PST (09:45 UTC)). Times in UTC.
+Track status, artists filed under JO (built Mon Dec 21, 1:55 AM PST (09:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -48,10 +48,10 @@ OK   Jonathan Parecki — Senbonzakura (Hatsune Miku) | last aired 2026-12-04 19
 WAIT Joni Mitchell — A Case of You | last aired 2026-12-21 04:06 | normal pick from 2026-12-24 04:06 | request from 2026-12-24 04:06
 OK   Joni Mitchell — At Last (LP Version) | last aired 2026-12-18 13:06 | normal pick now | request now
 WAIT Joni Mitchell — River | last aired 2026-12-21 04:34 | normal pick from 2026-12-24 04:34 | request from 2026-12-24 04:34
-WAIT Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-19 21:55 | normal pick from 2026-12-21 09:55 | request now
+OK   Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-19 21:55 | normal pick now | request now
 OK   Josh Rouse — 1972 | last aired 2026-12-04 19:06 | normal pick now | request now
 OK   Josh Rouse — Street Lights | last aired 2026-12-03 23:48 | normal pick now | request now
-WAIT José González — Heartbeats | last aired 2026-12-21 04:58 | normal pick from 2026-12-24 04:58 | request from 2026-12-24 04:58
+WAIT José González — Heartbeats | last aired 2026-12-21 09:51 | normal pick from 2026-12-24 09:51 | request from 2026-12-24 09:51
 WAIT Journey — Don't Stop Believin' (Album Version) | last aired 2026-12-20 01:08 | normal pick from 2026-12-21 13:08 | request now
 OK   Journey — Lights (Album Version) | last aired 2026-12-16 02:56 | normal pick now | request now
 OK   Joywave — In Clover | last aired 2026-12-03 01:59 | normal pick now | request now
