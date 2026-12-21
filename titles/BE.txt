@@ -1,4 +1,4 @@
-Track status, song titles filed under BE (built Mon Dec 21, 1:25 PM PST (21:25 UTC)). Times in UTC.
+Track status, song titles filed under BE (built Mon Dec 21, 1:45 PM PST (21:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Be (Introduction Of Jonathan) — Neil Diamond | last aired 2026-12-16 01:42 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Better Version Of Me (Album Version) — Fiona Apple | last aired 2026-12-0
 WAIT Betting on Trains (Remastered 2025) — Hem | last aired 2026-12-21 15:26 | normal pick from 2026-12-23 03:26 | request from 2026-12-22 11:26
 WAIT Between the Sheets — The Isley Brothers | last aired 2026-12-20 03:56 | normal pick from 2026-12-22 03:56 | request from 2026-12-22 03:56
 WAIT Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) — Ella Fitzgerald | last aired 2026-12-21 05:12 | normal pick from 2026-12-22 17:12 | request from 2026-12-22 01:12
-WAIT Bewitched, Bothered And Bewildered — Ella Fitzgerald | last aired 2026-12-20 19:39 | normal pick from 2026-12-23 19:39 | request from 2026-12-23 19:39
+WAIT Bewitched, Bothered And Bewildered — Ella Fitzgerald | last aired 2026-12-21 21:23 | normal pick from 2026-12-24 21:23 | request from 2026-12-24 21:23
 OK   Beyond the Sea — Bobby Darin | last aired 2026-12-02 22:03 | normal pick now | request now
 OK   The Beat Goes On — Prince Fatty | last aired 2026-12-09 02:50 | normal pick now | request now
 OK   The Best — Tina Turner | last aired 2026-11-20 15:09 | normal pick now | request now
