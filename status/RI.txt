@@ -1,4 +1,4 @@
-Track status, artists filed under RI (built Mon Dec 21, 7:35 AM PST (15:35 UTC)). Times in UTC.
+Track status, artists filed under RI (built Mon Dec 21, 7:45 AM PST (15:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ricchi E Poveri — Sarà perché ti amo | last aired 2026-12-04 11:43 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Richard Sanderson — Reality (Extrait de "La boum") | last aired 2026-12-1
 OK   Richard Wagner — Wagner: Tristan und Isolde - Wagner: Tristan und Isolde: Prelude - Orchestra (Act One) | last aired 2026-12-06 20:05 | normal pick now | request now
 OK   Rick Astley — Never Gonna Give You Up | last aired 2026-12-05 02:04 | normal pick now | request now
 OK   Rick Springfield — Jessie's Girl | last aired 2026-12-09 04:20 | normal pick now | request now
-OK   Ride — Vapour Trail | last aired 2026-12-03 17:26 | normal pick now | request now
+WAIT Ride — Vapour Trail | last aired 2026-12-21 15:41 | normal pick from 2026-12-23 03:41 | request from 2026-12-22 11:41
 OK   Rihanna — Umbrella (Album Version) | last aired 2026-12-05 13:54 | normal pick now | request now
 OK   Rio Reiser — Für immer und dich (Album Version) | last aired 2026-11-21 16:20 | normal pick now | request now
 OK   Rival Consoles — Untravel | last aired 2026-12-07 11:56 | normal pick now | request now
