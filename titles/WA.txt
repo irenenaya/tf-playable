@@ -1,4 +1,4 @@
-Track status, song titles filed under WA (built Tue Dec 22, 12:35 AM PST (08:35 UTC)). Times in UTC.
+Track status, song titles filed under WA (built Tue Dec 22, 12:45 AM PST (08:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT The Way You Look Tonight — Tony Bennett & Faith Hill | last aired 2026-12-21 22:51 | normal pick from 2026-12-23 22:51 | request from 2026-12-23 22:51
@@ -10,7 +10,7 @@ OK   Walkin' On The Sun — Smash Mouth | last aired 2026-12-07 23:17 | normal p
 OK   Walking On The Moon (Remastered 2003) — The Police | last aired 2026-12-19 09:46 | normal pick now | request now
 OK   Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. — Peter Jablonski | last aired 2026-12-19 20:42 | normal pick now | request now
 OK   Waltzing Back — No Vacation | last aired 2026-12-02 06:02 | normal pick now | request now
-OK   Wandering Star — Portishead | last aired 2026-12-14 22:47 | normal pick now | request now
+WAIT Wandering Star — Portishead | last aired 2026-12-22 08:33 | normal pick from 2026-12-24 08:33 | request from 2026-12-24 08:33
 OK   War — Edwin Starr | last aired 2026-12-02 20:35 | normal pick now | request now
 OK   Warszawa (2017 Remaster) — David Bowie | last aired 2026-12-08 21:01 | normal pick now | request now
 OK   Was soll das (Remastered 2016) — Herbert Grönemeyer | last aired 2026-12-09 00:41 | normal pick now | request now
