@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Tue Dec 22, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, song titles filed under CO (built Tue Dec 22, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Coat of Many Colors — Dolly Parton | last aired 2026-12-22 04:03 | normal pick from 2026-12-23 16:03 | request from 2026-12-23 00:03
@@ -26,7 +26,7 @@ WAIT Corcovado (Quiet Nights Of Quiet Stars) — Stan Getz | last aired 2026-12-
 OK   Cornfield Chase — Hans Zimmer | last aired 2026-12-07 08:05 | normal pick now | request now
 OK   Cosmic Girl (Remastered 2013) — Jamiroquai | last aired 2026-12-19 22:43 | normal pick now | request now
 OK   Cotton Fields — Creedence Clearwater Revival | last aired 2026-12-08 18:27 | normal pick now | request now
-OK   Counting Sheep — Brijean | last aired 2026-12-06 15:59 | normal pick now | request now
+WAIT Counting Sheep — Brijean | last aired 2026-12-22 12:00 | normal pick from 2026-12-24 00:00 | request from 2026-12-23 08:00
 OK   Court And Spark — Herbie Hancock | last aired 2026-12-20 22:44 | normal pick now | request now
 OK   Cowboy Nudes — Geese | last aired 2026-11-08 03:17 | normal pick now | request now
 OK   Coyote Dance — Robbie Robertson | last aired 2026-12-15 23:40 | normal pick now | request now
