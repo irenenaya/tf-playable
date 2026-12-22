@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Tue Dec 22, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, artists filed under JO (built Tue Dec 22, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Jockstrap — Concrete Over Water | last aired 2026-12-07 13:26 | normal pi
 OK   Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-12-12 09:31 | normal pick now | request now
 OK   Joe Cocker — With A Little Help From My Friends | last aired 2026-12-03 20:28 | normal pick now | request now
 OK   Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired 2026-12-17 08:30 | normal pick now | request now
-WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-12-22 05:22 | normal pick from 2026-12-23 17:22 | request from 2026-12-23 01:22
+WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-12-22 05:22 | normal pick from 2026-12-24 05:22 | request from 2026-12-24 05:22
 OK   Joe Hisaishi — Asian Dream Song | last aired 2026-12-20 18:34 | normal pick now | request now
 OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-12-17 08:56 | normal pick now | request now
 OK   Joe Hisaishi — Departures (from 'Departures') | last aired 2026-12-20 18:26 | normal pick now | request now
@@ -19,7 +19,7 @@ OK   Joe Hisaishi — Symphonic Suite “Princess Mononoke”2021 : V. Mononoke 
 OK   Joe Hisaishi — The Path of the Wind (from 'My Neighbor Totoro') | last aired 2026-11-15 07:38 | normal pick now | request now
 OK   Joe Hisaishi — アシタカとサン (from 'Princess Mononoke') | last aired 2026-12-20 18:21 | normal pick now | request now
 OK   Joel Pott — Chances | last aired 2026-10-26 11:28 | normal pick now | request now
-WAIT Johann Johannsson — Flight From The City - Jóhannsson: Flight from the City | last aired 2026-12-22 07:44 | normal pick from 2026-12-24 07:44 | request from 2026-12-24 07:44
+WAIT Johann Johannsson — Flight From The City - Jóhannsson: Flight from the City | last aired 2026-12-22 07:45 | normal pick from 2026-12-24 07:45 | request from 2026-12-24 07:45
 OK   John Carpenter — Halloween Theme | last aired 2026-12-09 04:43 | normal pick now | request now
 WAIT John Coltrane — Lush Life | last aired 2026-12-21 10:10 | normal pick from 2026-12-24 10:10 | request from 2026-12-24 10:10
 WAIT John Coltrane — My Favorite Things | last aired 2026-12-21 03:28 | normal pick from 2026-12-22 15:28 | request now
@@ -36,7 +36,7 @@ OK   John Prine — Your Flag Decal Won't Get You into Heaven Anymore | last air
 OK   John T. Williams — Anything Goes | last aired 2026-10-16 05:14 | normal pick now | request now
 OK   John Williams — Theme From Superman (Concert Version) | last aired 2026-12-19 20:12 | normal pick now | request now
 WAIT Johnny Cash — Folsom Prison Blues | last aired 2026-12-22 04:06 | normal pick from 2026-12-23 16:06 | request from 2026-12-23 00:06
-WAIT Johnny Cash — Hurt (Album Version) | last aired 2026-12-22 04:52 | normal pick from 2026-12-23 16:52 | request from 2026-12-23 00:52
+WAIT Johnny Cash — Hurt (Album Version) | last aired 2026-12-22 04:53 | normal pick from 2026-12-24 04:53 | request from 2026-12-24 04:53
 OK   Johnny Cash — Redemption Day (Album Version) | last aired 2026-12-05 08:04 | normal pick now | request now
 OK   Johnny Cash — Ring of Fire | last aired 2026-12-18 17:41 | normal pick now | request now
 OK   Johnny Flynn — Detectorists (Original Soundtrack from the TV Series) | last aired 2026-12-05 05:56 | normal pick now | request now
@@ -54,7 +54,7 @@ OK   Josh Rouse — 1972 | last aired 2026-12-04 19:06 | normal pick now | reque
 OK   Josh Rouse — Street Lights | last aired 2026-12-03 23:48 | normal pick now | request now
 WAIT José González — Heartbeats | last aired 2026-12-21 19:46 | normal pick from 2026-12-24 19:46 | request from 2026-12-24 19:46
 OK   Journey — Don't Stop Believin' (Album Version) | last aired 2026-12-20 01:08 | normal pick now | request now
-WAIT Journey — Lights (Album Version) | last aired 2026-12-22 04:56 | normal pick from 2026-12-24 04:56 | request from 2026-12-24 04:56
+WAIT Journey — Lights (Album Version) | last aired 2026-12-22 04:57 | normal pick from 2026-12-24 04:57 | request from 2026-12-24 04:57
 OK   Joywave — In Clover | last aired 2026-12-03 01:59 | normal pick now | request now
 OK   Joywave — Rumors | last aired 2026-12-04 18:30 | normal pick now | request now
 WAIT João Gilberto — Chega de Saudade | last aired 2026-12-21 20:46 | normal pick from 2026-12-23 20:46 | request from 2026-12-23 20:46
