@@ -1,4 +1,4 @@
-Track status, song titles filed under AM (built Mon Dec 21, 9:05 PM PST (05:05 UTC Tue)). Times in UTC.
+Track status, song titles filed under AM (built Mon Dec 21, 9:15 PM PST (05:15 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Minha Menina — Os Mutantes | last aired 2026-12-03 16:16 | normal pick now | request now
@@ -10,4 +10,4 @@ WAIT Ambre — Nils Frahm | last aired 2026-12-22 03:26 | normal pick from 2026-
 OK   Amen Brother — The Winstons | last aired 2026-12-02 03:32 | normal pick now | request now
 WAIT American Girl — Tom Petty & The Heartbreakers | last aired 2026-12-20 17:38 | normal pick from 2026-12-22 17:38 | request from 2026-12-22 17:38
 OK   American Idiot (Album Version) — Green Day | last aired 2026-12-06 00:06 | normal pick now | request now
-WAIT Amorcito corazón — Pedro Infante | last aired 2026-12-21 09:12 | normal pick from 2026-12-22 21:12 | request from 2026-12-22 05:12
+WAIT Amorcito corazón — Pedro Infante | last aired 2026-12-21 09:12 | normal pick from 2026-12-22 21:12 | request now
