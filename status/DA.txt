@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Tue Dec 22, 10:55 AM PST (18:55 UTC)). Times in UTC.
+Track status, artists filed under DA (built Tue Dec 22, 11:05 AM PST (19:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-22 02:47 | normal pick from 2026-12-23 14:47 | request from 2026-12-22 22:47
@@ -29,7 +29,7 @@ OK   David Bowie — Breaking Glass (2017 Remaster) | last aired 2026-11-26 14:5
 OK   David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-19 09:30 | normal pick now | request now
 OK   David Bowie — Dollar Days | last aired 2026-12-03 13:18 | normal pick now | request now
 OK   David Bowie — Let's Dance (2018 Remaster) | last aired 2026-12-18 01:33 | normal pick now | request now
-OK   David Bowie — Moonage Daydream (2012 Remaster) | last aired 2026-12-15 16:15 | normal pick now | request now
+WAIT David Bowie — Moonage Daydream (2012 Remaster) | last aired 2026-12-22 18:55 | normal pick from 2026-12-24 06:55 | request from 2026-12-23 14:55
 OK   David Bowie — Rebel Rebel | last aired 2026-12-19 09:16 | normal pick now | request now
 OK   David Bowie — Slip Away | last aired 2026-12-17 15:50 | normal pick now | request now
 OK   David Bowie — Slow Burn | last aired 2026-12-05 04:07 | normal pick now | request now
