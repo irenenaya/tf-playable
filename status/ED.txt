@@ -1,4 +1,4 @@
-Track status, artists filed under ED (built Mon Dec 21, 11:15 PM PST (07:15 UTC Tue)). Times in UTC.
+Track status, artists filed under ED (built Mon Dec 21, 11:25 PM PST (07:25 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ed Maverick — lagunas | last aired 2026-12-08 21:37 | normal pick now | request now
@@ -10,4 +10,4 @@ WAIT Edith Piaf — La Vie en rose | last aired 2026-12-21 16:43 | normal pick f
 OK   Ednaswap — Torn | last aired 2026-12-03 20:42 | normal pick now | request now
 OK   Edwin Rosen — Vertigo | last aired 2026-12-07 06:58 | normal pick now | request now
 OK   Edwin Starr — War | last aired 2026-12-02 20:35 | normal pick now | request now
-WAIT The Edwin Hawkins Singers — Oh Happy Day | last aired 2026-12-20 19:17 | normal pick from 2026-12-22 07:17 | request now
+OK   The Edwin Hawkins Singers — Oh Happy Day | last aired 2026-12-20 19:17 | normal pick now | request now
