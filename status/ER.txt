@@ -1,4 +1,4 @@
-Track status, artists filed under ER (built Mon Dec 21, 6:35 PM PST (02:35 UTC Tue)). Times in UTC.
+Track status, artists filed under ER (built Mon Dec 21, 6:45 PM PST (02:45 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Eric B. & Rakim — Paid In Full | last aired 2026-12-09 04:23 | normal pick now | request now
@@ -8,4 +8,4 @@ OK   Erik Wøllo — Computerlove | last aired 2026-11-29 11:29 | normal pick no
 OK   Erykah Badu — Bag Lady (Album Version) | last aired 2026-12-16 22:56 | normal pick now | request now
 OK   Erykah Badu — On & On | last aired 2026-12-16 22:34 | normal pick now | request now
 OK   Erykah Badu — Tyrone (Live Version) | last aired 2026-08-19 19:59 | normal pick now | request now
-WAIT Erykah Badu — Window Seat | last aired 2026-12-21 13:01 | normal pick from 2026-12-23 01:01 | request from 2026-12-22 09:01
+WAIT Erykah Badu — Window Seat | last aired 2026-12-22 02:32 | normal pick from 2026-12-23 14:32 | request from 2026-12-22 22:32
