@@ -1,4 +1,4 @@
-Track status, song titles filed under BL (built Tue Dec 22, 9:55 AM PST (17:55 UTC)). Times in UTC.
+Track status, song titles filed under BL (built Tue Dec 22, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Black Diamond — Stratovarius | last aired 2026-12-03 01:00 | normal pick now | request now
@@ -13,6 +13,7 @@ OK   BLACKOUT — Turnstile | last aired 2026-12-07 19:19 | normal pick now | re
 OK   Blaue Augen — Ideal | last aired 2026-12-16 09:22 | normal pick now | request now
 OK   Bleached By The Sun — Dot Allison | last aired 2026-11-29 20:07 | normal pick now | request now
 OK   Blessed with a Curse — Bring Me The Horizon | last aired 2026-12-05 23:29 | normal pick now | request now
+WAIT Blinded by the Light — Manfred Mann's Earth Band | last aired 2026-12-22 16:40 | normal pick from 2026-12-24 04:40 | request from 2026-12-23 12:40
 WAIT Blinding Lights — The Weeknd | last aired 2026-12-22 05:53 | normal pick from 2026-12-23 17:53 | request from 2026-12-23 01:53
 OK   Blitzkrieg Bop — Ramones | last aired 2026-11-28 03:36 | normal pick now | request now
 OK   Blood In The Labyrinth — Boards of Canada | last aired 2026-12-20 10:33 | normal pick now | request now
@@ -27,5 +28,5 @@ OK   Blue Monday (2016 Remaster) — New Order | last aired 2026-11-28 23:38 | n
 OK   Blue Moon Of Kentucky — Bill Monroe & His Blue Grass Boys | last aired 2026-11-29 23:55 | normal pick now | request now
 OK   Blue Room (Live) — The Orb | last aired 2026-12-08 23:41 | normal pick now | request now
 OK   Blue Velvet — Bobby Vinton | last aired 2026-12-02 06:33 | normal pick now | request now
-WAIT Bluebird — Beach House | last aired 2026-12-22 12:48 | normal pick from 2026-12-24 12:48 | request from 2026-12-24 12:48
+WAIT Bluebird — Beach House | last aired 2026-12-22 12:49 | normal pick from 2026-12-24 12:49 | request from 2026-12-24 12:49
 WAIT The Blower's Daughter — Damien Rice | last aired 2026-12-21 19:48 | normal pick from 2026-12-24 19:48 | request from 2026-12-24 19:48
