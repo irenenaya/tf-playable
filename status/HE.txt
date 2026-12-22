@@ -1,8 +1,8 @@
-Track status, artists filed under HE (built Tue Dec 22, 12:35 PM PST (20:35 UTC)). Times in UTC.
+Track status, artists filed under HE (built Tue Dec 22, 12:45 PM PST (20:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Heathered Pearls — Pacific Summits (Pulse Version) | last aired 2026-12-19 04:40 | normal pick now | request now
-OK   Hector Villalobos — Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired 2026-12-18 19:31 | normal pick now | request now
+WAIT Hector Villalobos — Bachianas Brasileiras No. 5: I Aria (Cantilena) | last aired 2026-12-22 20:40 | normal pick from 2026-12-24 08:40 | request from 2026-12-23 16:40
 OK   Heejin — Algorithm | last aired 2026-12-02 09:31 | normal pick now | request now
 OK   Helado Negro — Brown Fluorescence | last aired 2026-12-07 14:19 | normal pick now | request now
 OK   Helen Forrest — It's Been A Long, Long Time | last aired 2026-12-04 20:19 | normal pick now | request now
