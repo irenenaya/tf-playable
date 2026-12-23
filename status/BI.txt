@@ -1,4 +1,4 @@
-Track status, artists filed under BI (built Wed Dec 23, 11:05 AM PST (19:05 UTC)). Times in UTC.
+Track status, artists filed under BI (built Wed Dec 23, 11:15 AM PST (19:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Bicep — Apricots | last aired 2026-12-04 19:39 | normal pick now | request now
@@ -23,4 +23,4 @@ OK   Billy Joel — Honesty (Album Version) | last aired 2026-12-08 00:31 | norm
 OK   Billy Joel — Scenes from an Italian Restaurant (Album Version) | last aired 2026-12-21 16:16 | normal pick now | request now
 OK   Billy Joel — The River of Dreams (Album Version) | last aired 2026-12-18 01:57 | normal pick now | request now
 WAIT Billy Joel — Vienna (Album Version) | last aired 2026-12-21 23:18 | normal pick from 2026-12-23 23:18 | request from 2026-12-23 23:18
-WAIT Bing Crosby — White Christmas | last aired 2026-12-23 09:09 | normal pick from 2026-12-24 21:09 | request from 2026-12-24 05:09
+WAIT Bing Crosby — White Christmas | last aired 2026-12-23 19:10 | normal pick from 2026-12-25 07:10 | request from 2026-12-24 15:10
