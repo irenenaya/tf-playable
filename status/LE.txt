@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Wed Dec 23, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, artists filed under LE (built Wed Dec 23, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-12-09 00:06 | normal pick now | request now
@@ -18,7 +18,7 @@ OK   Leonard Bernstein — The Rite of Spring (1913 Version) - Le Sacre du Print
 WAIT Leonard Cohen — Anthem | last aired 2026-12-23 05:36 | normal pick from 2026-12-24 17:36 | request from 2026-12-24 01:36
 OK   Leonard Cohen — Avalanche | last aired 2026-12-18 18:53 | normal pick now | request now
 WAIT Leonard Cohen — Bird on the Wire | last aired 2026-12-22 12:53 | normal pick from 2026-12-24 12:53 | request from 2026-12-24 12:53
-WAIT Leonard Cohen — Dance Me to the End of Love | last aired 2026-12-23 19:58 | normal pick from 2026-12-25 19:58 | request from 2026-12-25 19:58
+WAIT Leonard Cohen — Dance Me to the End of Love | last aired 2026-12-23 19:59 | normal pick from 2026-12-25 19:59 | request from 2026-12-25 19:59
 WAIT Leonard Cohen — Famous Blue Raincoat | last aired 2026-12-22 04:20 | normal pick from 2026-12-25 04:20 | request from 2026-12-25 04:20
 OK   Leonard Cohen — Hallelujah | last aired 2026-12-20 15:05 | normal pick now | request now
 WAIT Leonard Cohen — So Long, Marianne | last aired 2026-12-23 21:33 | normal pick from 2026-12-25 21:33 | request from 2026-12-25 21:33

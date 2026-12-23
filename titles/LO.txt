@@ -1,4 +1,4 @@
-Track status, song titles filed under LO (built Wed Dec 23, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, song titles filed under LO (built Wed Dec 23, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L-O-V-E — Nat King Cole | last aired 2026-12-21 21:33 | normal pick now | request now
@@ -24,7 +24,7 @@ OK   Love Me Tender / Can't Help Falling In Love / Always On My Mind / Just Can'
 OK   Love — Mica Levi | last aired 2026-12-06 21:10 | normal pick now | request now
 WAIT Love On A Real Train — Tangerine Dream | last aired 2026-12-23 09:04 | normal pick from 2026-12-25 09:04 | request from 2026-12-25 09:04
 OK   LOVE TRIP — Takako Mamiya | last aired 2026-12-04 14:26 | normal pick now | request now
-WAIT Lovely Day — Bill Withers | last aired 2026-12-21 23:34 | normal pick from 2026-12-25 23:34 | request from 2026-12-25 23:34
+WAIT Lovely Day — Bill Withers | last aired 2026-12-21 23:34 | normal pick from 2026-12-24 23:34 | request from 2026-12-24 23:34
 OK   Lover, You Should've Come Over — Jeff Buckley | last aired 2026-12-21 05:57 | normal pick now | request now
 OK   Lovers Rock — TV Girl | last aired 2026-12-10 03:08 | normal pick now | request now
 OK   Lovesong (2010 Remaster) — The Cure | last aired 2026-12-04 20:46 | normal pick now | request now
@@ -34,7 +34,7 @@ OK   Loving Machine — TV Girl | last aired 2026-12-05 09:57 | normal pick now 
 OK   Low Frequency Thunderstorm Shield — Cognitron | last aired 2026-11-24 16:37 | normal pick now | request now
 OK   Lowdown (2023 Remaster) — Boz Scaggs | last aired 2026-12-12 00:10 | normal pick now | request now
 OK   The Lonesome Death of Hattie Carroll — Bob Dylan | last aired 2026-12-20 14:45 | normal pick now | request now
-WAIT The Long Road — Mark Knopfler | last aired 2026-12-23 15:23 | normal pick from 2026-12-25 03:23 | request from 2026-12-24 11:23
+WAIT The Long Road — Mark Knopfler | last aired 2026-12-23 15:23 | normal pick from 2026-12-25 03:23 | request from 2026-12-24 23:00
 OK   The Look — Roxette | last aired 2026-12-17 15:46 | normal pick now | request now
 OK   The Lord Will Make a Way — Al Green | last aired 2026-12-20 12:46 | normal pick now | request now
 OK   The Love Song — Marilyn Manson | last aired 2026-11-21 22:35 | normal pick now | request now
