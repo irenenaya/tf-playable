@@ -1,4 +1,4 @@
-Track status, song titles filed under BL (built Wed Dec 23, 3:05 PM PST (23:05 UTC)). Times in UTC.
+Track status, song titles filed under BL (built Wed Dec 23, 3:15 PM PST (23:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Black Diamond — Stratovarius | last aired 2026-12-03 01:00 | normal pick now | request now
@@ -25,7 +25,7 @@ WAIT Blue in Green — Miles Davis | last aired 2026-12-21 10:04 | normal pick f
 OK   Blue — LeAnn Rimes | last aired 2026-12-09 00:06 | normal pick now | request now
 OK   Blue Lips — Her's | last aired 2026-12-06 19:44 | normal pick now | request now
 OK   Blue Monday (2016 Remaster) — New Order | last aired 2026-11-28 23:38 | normal pick now | request now
-OK   Blue Moon Of Kentucky — Bill Monroe & His Blue Grass Boys | last aired 2026-11-29 23:55 | normal pick now | request now
+WAIT Blue Moon Of Kentucky — Bill Monroe & His Blue Grass Boys | last aired 2026-12-23 23:07 | normal pick from 2026-12-25 11:07 | request from 2026-12-24 19:07
 OK   Blue Room (Live) — The Orb | last aired 2026-12-08 23:41 | normal pick now | request now
 OK   Blue Velvet — Bobby Vinton | last aired 2026-12-02 06:33 | normal pick now | request now
 WAIT Bluebird — Beach House | last aired 2026-12-22 12:49 | normal pick from 2026-12-24 12:49 | request from 2026-12-24 12:49
