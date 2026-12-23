@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Wed Dec 23, 5:05 AM PST (13:05 UTC)). Times in UTC.
+Track status, artists filed under JO (built Wed Dec 23, 5:15 AM PST (13:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -47,7 +47,7 @@ OK   Jon Hopkins — Open Eye Signal (Remaster 2023) | last aired 2026-12-21 11:
 OK   Jon Hopkins — Small Memory | last aired 2026-12-18 10:09 | normal pick now | request now
 OK   Jonathan Parecki — Senbonzakura (Hatsune Miku) | last aired 2026-12-04 19:10 | normal pick now | request now
 WAIT Joni Mitchell — A Case of You | last aired 2026-12-23 05:24 | normal pick from 2026-12-26 05:24 | request from 2026-12-26 05:24
-OK   Joni Mitchell — At Last (LP Version) | last aired 2026-12-18 13:06 | normal pick now | request now
+WAIT Joni Mitchell — At Last (LP Version) | last aired 2026-12-23 13:02 | normal pick from 2026-12-25 13:02 | request from 2026-12-25 13:02
 WAIT Joni Mitchell — River | last aired 2026-12-23 00:37 | normal pick from 2026-12-26 00:37 | request from 2026-12-26 00:37
 OK   Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-19 21:55 | normal pick now | request now
 OK   Josh Rouse — 1972 | last aired 2026-12-04 19:06 | normal pick now | request now
