@@ -1,4 +1,4 @@
-Track status, song titles filed under SO (built Wed Dec 23, 2:15 PM PST (22:15 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Wed Dec 23, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
@@ -30,6 +30,6 @@ WAIT Sound and Vision (2017 Remaster) — David Bowie | last aired 2026-12-23 17
 OK   Soundtrack to Me and You — Swan Dive | last aired 2026-12-05 01:15 | normal pick now | request now
 OK   Sour Flower — Lianne La Havas | last aired 2026-12-17 23:16 | normal pick now | request now
 OK   Sour Times — Portishead | last aired 2026-12-18 06:34 | normal pick now | request now
-OK   Sous le ciel de Paris — Zaz | last aired 2026-12-21 16:07 | normal pick now | request now
+WAIT Sous le ciel de Paris — Zaz | last aired 2026-12-23 22:15 | normal pick from 2026-12-25 10:15 | request from 2026-12-24 18:15
 OK   The Song Of Solomon (2018 Remaster) — Kate Bush | last aired 2026-12-07 09:29 | normal pick now | request now
 WAIT The Sound of Silence (Acoustic Version) — Simon & Garfunkel | last aired 2026-12-23 12:39 | normal pick from 2026-12-25 12:39 | request from 2026-12-25 12:39
