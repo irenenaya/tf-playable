@@ -1,8 +1,8 @@
-Track status, artists filed under DI (built Tue Dec 22, 4:05 PM PST (00:05 UTC Wed)). Times in UTC.
+Track status, artists filed under DI (built Tue Dec 22, 4:15 PM PST (00:15 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Diana Krall — A Case Of You (Live) | last aired 2026-12-21 16:31 | normal pick from 2026-12-23 16:31 | request from 2026-12-23 16:31
-OK   Diana Krall — Christmas Time Is Here | last aired 2026-12-20 20:15 | normal pick now | request now
+WAIT Diana Krall — Christmas Time Is Here | last aired 2026-12-23 00:09 | normal pick from 2026-12-25 00:09 | request from 2026-12-25 00:09
 WAIT Diana Krall — How Deep Is The Ocean | last aired 2026-12-22 18:14 | normal pick from 2026-12-25 18:14 | request from 2026-12-25 18:14
 OK   Diana Ross — I'm Coming Out | last aired 2026-12-12 14:41 | normal pick now | request now
 OK   Diana Ross — Muscles | last aired 2026-12-04 14:22 | normal pick now | request now
