@@ -1,11 +1,11 @@
-Track status, song titles filed under TA (built Wed Dec 23, 2:35 PM PST (22:35 UTC)). Times in UTC.
+Track status, song titles filed under TA (built Wed Dec 23, 2:45 PM PST (22:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ta douleur — Camille | last aired 2026-11-29 14:00 | normal pick now | request now
 OK   Tadow — Masego | last aired 2026-12-03 12:20 | normal pick now | request now
 OK   Tainted Love — Soft Cell | last aired 2026-12-03 17:50 | normal pick now | request now
 WAIT Take Five — The Dave Brubeck Quartet | last aired 2026-12-22 02:07 | normal pick from 2026-12-24 02:07 | request from 2026-12-24 02:07
-WAIT Take It Easy — Eagles | last aired 2026-12-21 22:42 | normal pick from 2026-12-23 22:42 | request from 2026-12-23 22:42
+OK   Take It Easy — Eagles | last aired 2026-12-21 22:42 | normal pick now | request now
 OK   Take Me Back (Extended Mix) — Obie Fernandez | last aired 2026-10-18 02:50 | normal pick now | request now
 WAIT Take Me Home, Country Roads — John Denver | last aired 2026-12-23 13:30 | normal pick from 2026-12-25 13:30 | request from 2026-12-25 13:30
 OK   Take Me To Church — Hozier | last aired 2026-12-17 14:46 | normal pick now | request now
