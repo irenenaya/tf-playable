@@ -1,4 +1,4 @@
-Track status, artists filed under SU (built Wed Dec 23, 7:25 PM PST (03:25 UTC Thu)). Times in UTC.
+Track status, artists filed under SU (built Wed Dec 23, 7:35 PM PST (03:35 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Suburban Kids With Biblical Names — Rent A Wreck | last aired 2026-11-28 04:53 | normal pick now | request now
@@ -13,7 +13,7 @@ OK   Sukhwinder Singh — Chaiyya Chaiyya | last aired 2026-12-08 05:58 | normal
 OK   Sum 41 — In Too Deep (Album Version) | last aired 2026-12-07 23:24 | normal pick now | request now
 OK   Summon The Wolf — Ghost Story | last aired 2026-11-21 09:41 | normal pick now | request now
 OK   Sun Ra Arkestra — It's After The End Of The World | last aired 2026-12-04 02:47 | normal pick now | request now
-OK   Sun Ra — Images | last aired 2026-11-27 10:57 | normal pick now | request now
+WAIT Sun Ra — Images | last aired 2026-12-24 03:30 | normal pick from 2026-12-25 15:30 | request from 2026-12-24 23:30
 OK   Sun's Signature — Golden Air | last aired 2026-12-22 01:40 | normal pick now | request now
 OK   Sun's Signature — Underwater | last aired 2026-11-30 07:54 | normal pick now | request now
 OK   Supercell — Melt (feat. Hatsune Miku) | last aired 2026-12-07 21:02 | normal pick now | request now
