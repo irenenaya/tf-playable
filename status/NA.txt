@@ -1,4 +1,4 @@
-Track status, artists filed under NA (built Wed Dec 23, 9:15 PM PST (05:15 UTC Thu)). Times in UTC.
+Track status, artists filed under NA (built Wed Dec 23, 9:25 PM PST (05:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Nancy Wilson — Guess Who I Saw Today | last aired 2026-12-23 17:59 | normal pick from 2026-12-25 05:59 | request from 2026-12-24 13:59
@@ -13,5 +13,5 @@ OK   Natalie Cole — At Last | last aired 2026-12-02 18:46 | normal pick now | 
 OK   Natalie Imbruglia — Torn | last aired 2026-12-03 04:34 | normal pick now | request now
 OK   Nation of Language — Weak In Your Light | last aired 2026-12-11 09:20 | normal pick now | request now
 OK   Nattalia Sarria — Last Summer Whisper (From "Anri") | last aired 2026-08-02 19:45 | normal pick now | request now
-OK   The National — About Today (2021 Remaster) | last aired 2026-12-15 01:54 | normal pick now | request now
+WAIT The National — About Today (2021 Remaster) | last aired 2026-12-24 05:17 | normal pick from 2026-12-26 05:17 | request from 2026-12-26 05:17
 OK   The National — Bloodbuzz Ohio (Live in Rome) | last aired 2026-12-17 19:15 | normal pick now | request now
