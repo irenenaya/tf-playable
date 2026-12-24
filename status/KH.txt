@@ -1,4 +1,4 @@
-Track status, artists filed under KH (built Thu Dec 24, 2:05 PM PST (22:05 UTC)). Times in UTC.
+Track status, artists filed under KH (built Thu Dec 24, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Khalid — momentary lovers | last aired 2026-12-03 21:27 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Khatia Buniatishvili — Orchestral Suite No. 3 in D Major, BMV 1068 "Air O
 WAIT Khruangbin — A Calf Born In Winter | last aired 2026-12-23 09:21 | normal pick from 2026-12-25 09:21 | request from 2026-12-25 09:21
 WAIT Khruangbin — August 10 | last aired 2026-12-23 22:56 | normal pick from 2026-12-25 22:56 | request from 2026-12-25 22:56
 WAIT Khruangbin — Friday Morning | last aired 2026-12-24 13:28 | normal pick from 2026-12-26 13:28 | request from 2026-12-26 13:28
-OK   Khruangbin — May Ninth | last aired 2026-12-18 04:24 | normal pick now | request now
+WAIT Khruangbin — May Ninth | last aired 2026-12-24 22:20 | normal pick from 2026-12-26 10:20 | request from 2026-12-25 18:20
 OK   Khruangbin — People Everywhere ii | last aired 2026-12-15 19:54 | normal pick now | request now
 OK   Khruangbin — Time (You and I) | last aired 2026-12-16 15:04 | normal pick now | request now
 OK   Khruangbin — White Gloves | last aired 2026-12-18 23:03 | normal pick now | request now
