@@ -1,11 +1,11 @@
-Track status, song titles filed under CH (built Thu Dec 24, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, song titles filed under CH (built Thu Dec 24, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
 WAIT Chaiyya Chaiyya — Sukhwinder Singh | last aired 2026-12-24 06:16 | normal pick from 2026-12-25 18:16 | request from 2026-12-25 02:16
 OK   Chamber Of Reflection — Mac DeMarco | last aired 2026-12-18 04:20 | normal pick now | request now
 OK   Chameleon — Herbie Hancock | last aired 2026-12-15 20:44 | normal pick now | request now
-WAIT Champs-Elysées — Zaz | last aired 2026-12-24 14:46 | normal pick from 2026-12-26 02:46 | request from 2026-12-25 10:46
+WAIT Champs-Elysées — Zaz | last aired 2026-12-24 14:46 | normal pick from 2026-12-26 02:46 | request from 2026-12-25 23:00
 WAIT Chan Chan — Buena Vista Social Club | last aired 2026-12-24 14:27 | normal pick from 2026-12-27 14:27 | request from 2026-12-27 14:27
 OK   Chances — Joel Pott | last aired 2026-10-26 11:28 | normal pick now | request now
 OK   Change (In the House of Flies) — Deftones | last aired 2026-11-26 01:49 | normal pick now | request now
@@ -31,6 +31,6 @@ WAIT Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf 
 WAIT Christmas Time — Frizzy P & Mr Cole | last aired 2026-12-24 21:56 | normal pick from 2026-12-26 09:56 | request from 2026-12-25 17:56
 WAIT Christmas Time Is Here (Instrumental) — Vince Guaraldi Trio | last aired 2026-12-24 22:08 | normal pick from 2026-12-26 10:08 | request from 2026-12-25 18:08
 WAIT Christmas Time Is Here — Diana Krall | last aired 2026-12-23 11:57 | normal pick from 2026-12-25 11:57 | request from 2026-12-25 11:57
-WAIT Christmas Wrapping — The Waitresses | last aired 2026-12-24 03:00 | normal pick from 2026-12-25 15:00 | request from 2026-12-24 23:00
+WAIT Christmas Wrapping — The Waitresses | last aired 2026-12-24 03:00 | normal pick from 2026-12-25 15:00 | request now
 WAIT The Christmas Song (Merry Christmas To You) — Nat King Cole | last aired 2026-12-23 17:22 | normal pick from 2026-12-25 17:22 | request from 2026-12-25 17:22
 WAIT The Christmas Waltz — Norah Jones | last aired 2026-12-24 10:23 | normal pick from 2026-12-27 10:23 | request from 2026-12-27 10:23

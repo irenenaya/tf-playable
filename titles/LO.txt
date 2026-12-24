@@ -1,4 +1,4 @@
-Track status, song titles filed under LO (built Thu Dec 24, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, song titles filed under LO (built Thu Dec 24, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT L-O-V-E — Nat King Cole | last aired 2026-12-24 13:24 | normal pick from 2026-12-26 13:24 | request from 2026-12-26 13:24
@@ -35,7 +35,7 @@ OK   Loving Machine — TV Girl | last aired 2026-12-05 09:57 | normal pick now 
 OK   Low Frequency Thunderstorm Shield — Cognitron | last aired 2026-11-24 16:37 | normal pick now | request now
 OK   Lowdown (2023 Remaster) — Boz Scaggs | last aired 2026-12-12 00:10 | normal pick now | request now
 OK   The Lonesome Death of Hattie Carroll — Bob Dylan | last aired 2026-12-20 14:45 | normal pick now | request now
-WAIT The Long Road — Mark Knopfler | last aired 2026-12-23 15:23 | normal pick from 2026-12-25 03:23 | request from 2026-12-24 23:00
+WAIT The Long Road — Mark Knopfler | last aired 2026-12-23 15:23 | normal pick from 2026-12-25 03:23 | request now
 OK   The Look — Roxette | last aired 2026-12-17 15:46 | normal pick now | request now
 WAIT The Lord Will Make a Way — Al Green | last aired 2026-12-24 02:03 | normal pick from 2026-12-26 02:03 | request from 2026-12-26 02:03
 OK   The Love Song — Marilyn Manson | last aired 2026-11-21 22:35 | normal pick now | request now
