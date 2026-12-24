@@ -1,4 +1,4 @@
-Track status, artists filed under DO (built Thu Dec 24, 1:55 PM PST (21:55 UTC)). Times in UTC.
+Track status, artists filed under DO (built Thu Dec 24, 2:05 PM PST (22:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Dolly Parton — 9 to 5 | last aired 2026-12-24 12:38 | normal pick from 2026-12-26 00:38 | request from 2026-12-25 08:38
@@ -6,7 +6,7 @@ WAIT Dolly Parton — Coat of Many Colors | last aired 2026-12-24 16:43 | normal
 OK   Dolly Parton — I Dreamed About Elvis | last aired 2026-12-22 22:06 | normal pick now | request now
 OK   Dolly Parton — I Will Always Love You | last aired 2026-12-20 14:51 | normal pick now | request now
 OK   Dolly Parton — Jolene | last aired 2026-12-23 01:00 | normal pick now | request now
-WAIT Don McLean — Vincent | last aired 2026-12-22 22:01 | normal pick from 2026-12-24 22:01 | request from 2026-12-24 22:01
+OK   Don McLean — Vincent | last aired 2026-12-22 22:01 | normal pick now | request now
 OK   Donald Fagen — The Nightfly | last aired 2026-11-27 03:43 | normal pick now | request now
 OK   Donna De Lory — Praying For Love | last aired 2026-12-04 00:10 | normal pick now | request now
 OK   Donna Summer — I Feel Love | last aired 2026-12-12 03:36 | normal pick now | request now
