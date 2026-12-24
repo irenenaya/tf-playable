@@ -1,7 +1,7 @@
-Track status, song titles filed under PO (built Wed Dec 23, 8:35 PM PST (04:35 UTC Thu)). Times in UTC.
+Track status, song titles filed under PO (built Wed Dec 23, 8:45 PM PST (04:45 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Poison & Wine — The Civil Wars | last aired 2026-12-22 03:34 | normal pick now | request now
+WAIT Poison & Wine — The Civil Wars | last aired 2026-12-24 04:40 | normal pick from 2026-12-26 04:40 | request from 2026-12-26 04:40
 OK   Poisoning Pigeons in the Park — Tom Lehrer | last aired 2026-12-22 13:08 | normal pick now | request now
 OK   Policy of Truth — Depeche Mode | last aired 2026-12-20 06:02 | normal pick now | request now
 WAIT Polyhedrons — Sea Power | last aired 2026-12-23 10:10 | normal pick from 2026-12-24 22:10 | request from 2026-12-24 06:10
