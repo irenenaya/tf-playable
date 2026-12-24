@@ -1,4 +1,4 @@
-Track status, artists filed under KH (built Thu Dec 24, 5:25 AM PST (13:25 UTC)). Times in UTC.
+Track status, artists filed under KH (built Thu Dec 24, 5:35 AM PST (13:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Khalid — momentary lovers | last aired 2026-12-03 21:27 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Khalid — please don't call (333) | last aired 2026-11-24 08:35 | normal p
 OK   Khatia Buniatishvili — Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String | last aired 2026-12-22 20:34 | normal pick now | request now
 WAIT Khruangbin — A Calf Born In Winter | last aired 2026-12-23 09:21 | normal pick from 2026-12-25 09:21 | request from 2026-12-25 09:21
 WAIT Khruangbin — August 10 | last aired 2026-12-23 22:56 | normal pick from 2026-12-25 22:56 | request from 2026-12-25 22:56
-OK   Khruangbin — Friday Morning | last aired 2026-12-22 12:41 | normal pick now | request now
+WAIT Khruangbin — Friday Morning | last aired 2026-12-24 13:28 | normal pick from 2026-12-26 13:28 | request from 2026-12-26 13:28
 OK   Khruangbin — May Ninth | last aired 2026-12-18 04:24 | normal pick now | request now
 OK   Khruangbin — People Everywhere ii | last aired 2026-12-15 19:54 | normal pick now | request now
 OK   Khruangbin — Time (You and I) | last aired 2026-12-16 15:04 | normal pick now | request now
