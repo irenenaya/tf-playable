@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Thu Dec 24, 12:55 PM PST (20:55 UTC)). Times in UTC.
+Track status, artists filed under BE (built Thu Dec 24, 1:05 PM PST (21:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Beach House — Bluebird | last aired 2026-12-22 12:49 | normal pick now | request now
@@ -38,7 +38,7 @@ OK   Beyoncé — Crazy In Love | last aired 2026-11-30 06:05 | normal pick now 
 OK   Beyoncé — TEXAS HOLD 'EM | last aired 2026-12-08 19:34 | normal pick now | request now
 OK   Béla Fleck — My Home's Across The Blue Ridge Mountains | last aired 2026-11-30 05:21 | normal pick now | request now
 OK   The Beach Boys — God Only Knows (Stereo) | last aired 2026-12-21 22:08 | normal pick now | request now
-WAIT The Beach Boys — Good Vibrations (Stereo/Remastered 2012) | last aired 2026-12-22 21:00 | normal pick from 2026-12-24 21:00 | request from 2026-12-24 21:00
+OK   The Beach Boys — Good Vibrations (Stereo/Remastered 2012) | last aired 2026-12-22 21:00 | normal pick now | request now
 OK   The Beatles — A Day In The Life (2017 Mix) | last aired 2026-12-22 04:36 | normal pick now | request now
 WAIT The Beatles — Get Back (2021 Mix) | last aired 2026-12-24 15:01 | normal pick from 2026-12-26 03:01 | request from 2026-12-25 11:01
 OK   The Beatles — Girl (Remastered) | last aired 2026-12-01 18:59 | normal pick now | request now
@@ -50,5 +50,5 @@ OK   The Beatles — Rain (Remastered) | last aired 2026-12-22 17:09 | normal pi
 OK   The Beatles — Revolution 9 (Remastered 2009) | last aired 2026-11-09 21:05 | normal pick now | request now
 OK   The Beatles — Strawberry Fields Forever | last aired 2026-12-19 16:22 | normal pick now | request now
 WAIT The Beatles — This Boy (Remastered) | last aired 2026-12-24 16:56 | normal pick from 2026-12-26 04:56 | request from 2026-12-25 12:56
-WAIT The Beatles — With A Little Help From My Friends (2017 Mix) | last aired 2026-12-24 15:56 | normal pick from 2026-12-26 03:56 | request from 2026-12-25 11:56
+WAIT The Beatles — With A Little Help From My Friends (2017 Mix) | last aired 2026-12-24 15:57 | normal pick from 2026-12-26 03:57 | request from 2026-12-25 11:57
 OK   The Beatles — Yesterday (Remastered) | last aired 2026-11-30 05:45 | normal pick now | request now
