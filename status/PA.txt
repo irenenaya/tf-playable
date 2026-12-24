@@ -1,7 +1,7 @@
-Track status, artists filed under PA (built Wed Dec 23, 10:25 PM PST (06:25 UTC Thu)). Times in UTC.
+Track status, artists filed under PA (built Wed Dec 23, 10:35 PM PST (06:35 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Paco de Lucía — Entre Dos Aguas | last aired 2026-12-22 06:25 | normal pick now | request now
+WAIT Paco de Lucía — Entre Dos Aguas | last aired 2026-12-24 06:30 | normal pick from 2026-12-25 18:30 | request from 2026-12-25 02:30
 OK   Paco de Lucía — Mediterranean sundance - Di Meola: Mediterranean sundance | last aired 2026-12-04 09:47 | normal pick now | request now
 OK   Pages — If I Saw You Again (Album Version) | last aired 2026-12-03 09:46 | normal pick now | request now
 OK   Pale Saints — Kinky Love | last aired 2026-12-02 17:50 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Papooz — You and I | last aired 2026-12-05 03:17 | normal pick now | requ
 OK   Paramore — Thick Skull | last aired 2026-12-06 00:12 | normal pick now | request now
 OK   Parcels — Overnight - from Hansa Studios, Berlin | last aired 2026-12-10 14:28 | normal pick now | request now
 OK   Parliament — Give Up The Funk (Tear The Roof Off The Sucker) | last aired 2026-12-19 23:37 | normal pick now | request now
-WAIT Patricia Kaas — La mer | last aired 2026-12-23 10:30 | normal pick from 2026-12-24 22:30 | request from 2026-12-24 06:30
+WAIT Patricia Kaas — La mer | last aired 2026-12-23 10:30 | normal pick from 2026-12-24 22:30 | request now
 OK   Patrick Watson — Sit Down Beside Me | last aired 2026-11-30 14:59 | normal pick now | request now
 OK   Patrik Andrén — ARC Raiders | last aired 2026-11-24 08:47 | normal pick now | request now
 OK   Patsy Cline — Crazy (Single Version) | last aired 2026-12-06 22:37 | normal pick now | request now
