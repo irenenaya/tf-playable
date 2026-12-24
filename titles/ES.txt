@@ -1,6 +1,6 @@
-Track status, song titles filed under ES (built Thu Dec 24, 1:35 AM PST (09:35 UTC)). Times in UTC.
+Track status, song titles filed under ES (built Thu Dec 24, 1:45 AM PST (09:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Espresso — Sabrina Carpenter | last aired 2026-12-01 16:19 | normal pick now | request now
-OK   Essence — Wizkid | last aired 2026-12-06 23:17 | normal pick now | request now
+WAIT Essence — Wizkid | last aired 2026-12-24 09:34 | normal pick from 2026-12-25 21:34 | request from 2026-12-25 05:34
 OK   Estuarine — Loscil | last aired 2026-12-19 08:02 | normal pick now | request now
