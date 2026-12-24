@@ -1,4 +1,4 @@
-Track status, song titles filed under PA (built Wed Dec 23, 11:35 PM PST (07:35 UTC Thu)). Times in UTC.
+Track status, song titles filed under PA (built Wed Dec 23, 11:45 PM PST (07:45 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Pac-Man (feat. ScHoolboy Q) — Gorillaz | last aired 2026-12-07 15:23 | normal pick now | request now
@@ -22,5 +22,5 @@ OK   Passion, Grace & Fire (Album Version) — Al Di Meola | last aired 2026-11-
 WAIT Pata Pata — Miriam Makeba | last aired 2026-12-23 01:49 | normal pick from 2026-12-25 01:49 | request from 2026-12-25 01:49
 OK   Patient — Playroom | last aired 2026-12-01 17:24 | normal pick now | request now
 OK   Pattern Recognition (feat. ODDEEO) — Neuro-sama | last aired 2026-09-25 15:01 | normal pick now | request now
-OK   Pärt: Für Alina — Alexander Malter | last aired 2026-12-14 20:15 | normal pick now | request now
+WAIT Pärt: Für Alina — Alexander Malter | last aired 2026-12-24 07:33 | normal pick from 2026-12-25 19:33 | request from 2026-12-25 03:33
 OK   The Path of the Wind (from 'My Neighbor Totoro') — Joe Hisaishi | last aired 2026-11-15 07:38 | normal pick now | request now
