@@ -1,4 +1,4 @@
-Track status, song titles filed under SA (built Thu Dec 24, 12:25 PM PST (20:25 UTC)). Times in UTC.
+Track status, song titles filed under SA (built Thu Dec 24, 12:35 PM PST (20:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabotage — Beastie Boys | last aired 2026-12-12 15:18 | normal pick now | request now
@@ -10,7 +10,7 @@ WAIT Sailor Song — Gigi Perez | last aired 2026-12-23 09:58 | normal pick from
 OK   Saku — Susumu Yokota | last aired 2026-12-09 02:20 | normal pick now | request now
 OK   Salomila (Live) — Ledward Kaapana | last aired 2026-12-17 09:22 | normal pick now | request now
 WAIT Saltwater — Chicane | last aired 2026-12-23 10:14 | normal pick from 2026-12-24 22:14 | request now
-WAIT Saltwater — Geowulf | last aired 2026-12-23 08:35 | normal pick from 2026-12-24 20:35 | request now
+OK   Saltwater — Geowulf | last aired 2026-12-23 08:35 | normal pick now | request now
 OK   Salvatore — Lana Del Rey | last aired 2026-12-08 02:14 | normal pick now | request now
 WAIT saman — Ólafur Arnalds | last aired 2026-12-24 06:37 | normal pick from 2026-12-26 06:37 | request from 2026-12-26 06:37
 WAIT Samba Da Benção — Bebel Gilberto | last aired 2026-12-23 22:23 | normal pick from 2026-12-26 22:23 | request from 2026-12-26 22:23
