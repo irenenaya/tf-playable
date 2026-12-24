@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Thu Dec 24, 3:15 PM PST (23:15 UTC)). Times in UTC.
+Track status, artists filed under JO (built Thu Dec 24, 3:25 PM PST (23:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
@@ -10,7 +10,7 @@ WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-12-23 04:33 | normal 
 WAIT Joe Hisaishi — Asian Dream Song | last aired 2026-12-23 20:32 | normal pick from 2026-12-25 08:32 | request now
 OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-12-23 10:24 | normal pick now | request now
 OK   Joe Hisaishi — Departures (from 'Departures') | last aired 2026-12-22 20:18 | normal pick now | request now
-WAIT Joe Hisaishi — Innocent (from 'Castle in the Sky') | last aired 2026-12-23 11:20 | normal pick from 2026-12-24 23:20 | request now
+OK   Joe Hisaishi — Innocent (from 'Castle in the Sky') | last aired 2026-12-23 11:20 | normal pick now | request now
 OK   Joe Hisaishi — Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired 2026-11-29 17:55 | normal pick now | request now
 WAIT Joe Hisaishi — One Summer's Day (from 'Spirited Away') | last aired 2026-12-23 22:46 | normal pick from 2026-12-25 22:46 | request from 2026-12-25 22:46
 OK   Joe Hisaishi — Ponyo's Sisters Lend a Hand - A Song for Mothers and the Sea (from 'Ponyo on the Cliff by the Sea') | last aired 2026-11-15 18:13 | normal pick now | request now
@@ -49,7 +49,7 @@ OK   Jon Hopkins — Small Memory | last aired 2026-12-18 10:09 | normal pick no
 OK   Jonathan Parecki — Senbonzakura (Hatsune Miku) | last aired 2026-12-04 19:10 | normal pick now | request now
 WAIT Joni Mitchell — A Case of You | last aired 2026-12-23 05:24 | normal pick from 2026-12-26 05:24 | request from 2026-12-26 05:24
 WAIT Joni Mitchell — At Last (LP Version) | last aired 2026-12-23 13:03 | normal pick from 2026-12-25 13:03 | request from 2026-12-25 13:03
-WAIT Joni Mitchell — River | last aired 2026-12-23 00:37 | normal pick from 2026-12-26 00:37 | request from 2026-12-26 00:37
+WAIT Joni Mitchell — River | last aired 2026-12-24 23:17 | normal pick from 2026-12-27 23:17 | request from 2026-12-27 23:17
 WAIT Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-24 14:43 | normal pick from 2026-12-26 02:43 | request from 2026-12-25 10:43
 OK   Josh Rouse — 1972 | last aired 2026-12-04 19:06 | normal pick now | request now
 OK   Josh Rouse — Street Lights | last aired 2026-12-23 05:51 | normal pick now | request now
