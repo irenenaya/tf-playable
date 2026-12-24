@@ -1,4 +1,4 @@
-Track status, song titles filed under FA (built Thu Dec 24, 10:45 AM PST (18:45 UTC)). Times in UTC.
+Track status, song titles filed under FA (built Thu Dec 24, 10:55 AM PST (18:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Face to Face — Daft Punk | last aired 2026-12-19 04:44 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Fait Accompli — Curve | last aired 2026-12-04 02:59 | normal pick now | r
 OK   Fake Tales Of San Francisco — Arctic Monkeys | last aired 2026-12-12 22:27 | normal pick now | request now
 OK   Fallen (Album Mix) — Sarah McLachlan | last aired 2026-12-22 03:38 | normal pick now | request now
 WAIT Fallen Star — Djivan Gasparyan | last aired 2026-12-23 10:59 | normal pick from 2026-12-25 10:59 | request from 2026-12-25 10:59
-OK   Fallin' (Album Version) — Alicia Keys | last aired 2026-12-16 22:31 | normal pick now | request now
+WAIT Fallin' (Album Version) — Alicia Keys | last aired 2026-12-24 18:44 | normal pick from 2026-12-26 18:44 | request from 2026-12-26 18:44
 OK   Falling Slowly (Album Version) — Glen Hansard and Marketa Irglova | last aired 2026-12-23 05:14 | normal pick now | request now
 WAIT Familiar — Nils Frahm | last aired 2026-12-24 07:17 | normal pick from 2026-12-27 07:17 | request from 2026-12-27 07:17
 OK   Family Portrait — P!nk | last aired 2026-11-22 21:22 | normal pick now | request now
