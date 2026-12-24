@@ -1,4 +1,4 @@
-Track status, artists filed under HO (built Thu Dec 24, 11:35 AM PST (19:35 UTC)). Times in UTC.
+Track status, artists filed under HO (built Thu Dec 24, 11:45 AM PST (19:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Hollie Col — The Gambler | last aired 2026-12-07 17:05 | normal pick now | request now
@@ -15,4 +15,4 @@ WAIT Hozier — Cherry Wine (Live) | last aired 2026-12-23 20:55 | normal pick f
 WAIT Hozier — From Eden | last aired 2026-12-24 17:44 | normal pick from 2026-12-26 17:44 | request from 2026-12-26 17:44
 OK   Hozier — Take Me To Church | last aired 2026-12-17 14:46 | normal pick now | request now
 WAIT Hozier — Wasteland, Baby! | last aired 2026-12-24 04:52 | normal pick from 2026-12-26 04:52 | request from 2026-12-26 04:52
-OK   The Hollyridge Strings — Yesterday | last aired 2026-12-01 12:39 | normal pick now | request now
+WAIT The Hollyridge Strings — Yesterday | last aired 2026-12-24 19:40 | normal pick from 2026-12-26 07:40 | request from 2026-12-25 15:40
