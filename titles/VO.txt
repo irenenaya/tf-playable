@@ -1,4 +1,4 @@
-Track status, song titles filed under VO (built Wed Dec 23, 7:05 PM PST (03:05 UTC Thu)). Times in UTC.
+Track status, song titles filed under VO (built Wed Dec 23, 7:15 PM PST (03:15 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34, No. 14 (arr. Babin - Sergei Rachmaninoff) (Remastered 2023, Hollywood 1939) — Victor Babin | last aired 2026-12-23 11:36 | normal pick from 2026-12-24 23:36 | request from 2026-12-24 07:36
@@ -6,4 +6,4 @@ OK   Vodka — Korpiklaani | last aired 2026-12-03 17:08 | normal pick now | req
 OK   Voice of NO Return — Rozen | last aired 2026-12-09 02:05 | normal pick now | request now
 OK   Voilà — Barbara Pravi | last aired 2026-12-05 20:27 | normal pick now | request now
 OK   Voodoo Child (Slight Return) — Jimi Hendrix | last aired 2026-12-11 01:52 | normal pick now | request now
-OK   Voyager — Daft Punk | last aired 2026-12-05 00:54 | normal pick now | request now
+WAIT Voyager — Daft Punk | last aired 2026-12-24 03:09 | normal pick from 2026-12-25 15:09 | request from 2026-12-24 23:09
