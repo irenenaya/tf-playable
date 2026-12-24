@@ -1,4 +1,4 @@
-Track status, song titles filed under CA (built Thu Dec 24, 11:15 AM PST (19:15 UTC)). Times in UTC.
+Track status, song titles filed under CA (built Thu Dec 24, 11:35 AM PST (19:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   California Dreamin' (Single Version) — The Mamas & The Papas | last aired 2026-12-18 16:04 | normal pick now | request now
@@ -22,5 +22,5 @@ WAIT Carnival of the Animals, R. 125: XIII. The Swan — Yo-Yo Ma | last aired 2
 WAIT Carol of the Bells — Andra Day | last aired 2026-12-23 12:56 | normal pick from 2026-12-25 00:56 | request now
 OK   Carry You — Martin Garrix | last aired 2026-12-09 04:12 | normal pick now | request now
 OK   Cars — Gary Numan | last aired 2026-11-29 02:17 | normal pick now | request now
-WAIT Casimir Pulaski Day — Sufjan Stevens | last aired 2026-12-21 19:24 | normal pick from 2026-12-24 19:24 | request from 2026-12-24 19:24
+OK   Casimir Pulaski Day — Sufjan Stevens | last aired 2026-12-21 19:24 | normal pick now | request now
 OK   Caught Up in the Rapture (LP Version) — Anita Baker | last aired 2026-12-19 03:33 | normal pick now | request now
