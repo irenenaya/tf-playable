@@ -1,8 +1,8 @@
-Track status, artists filed under TI (built Fri Dec 25, 12:35 PM PST (20:35 UTC)). Times in UTC.
+Track status, artists filed under TI (built Fri Dec 25, 12:45 PM PST (20:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   TilaR — More Than A Friend | last aired 2026-12-03 06:16 | normal pick now | request now
-OK   Tilda Swinton — Richter: Shadow Journal | last aired 2026-11-20 11:03 | normal pick now | request now
+WAIT Tilda Swinton — Richter: Shadow Journal | last aired 2026-12-25 20:33 | normal pick from 2026-12-27 08:33 | request from 2026-12-26 16:33
 OK   Tim Cappello — I Still Believe | last aired 2026-12-09 04:27 | normal pick now | request now
 OK   Tim Curry — Sweet Transvestite | last aired 2026-12-23 04:02 | normal pick now | request now
 WAIT Tim Hecker — Black Refraction | last aired 2026-12-25 07:47 | normal pick from 2026-12-26 19:47 | request from 2026-12-26 03:47
