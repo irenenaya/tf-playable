@@ -1,4 +1,4 @@
-Track status, artists filed under SH (built Thu Dec 24, 11:05 PM PST (07:05 UTC Fri)). Times in UTC.
+Track status, artists filed under SH (built Thu Dec 24, 11:15 PM PST (07:15 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Shaboozey — A Bar Song (Tipsy) | last aired 2026-12-08 22:26 | normal pick now | request now
@@ -8,6 +8,6 @@ OK   Shearwater — Empty Orchestra | last aired 2026-12-03 08:41 | normal pick 
 OK   Shellac — The End of Radio | last aired 2026-12-07 21:50 | normal pick now | request now
 OK   Sheryl Crow — All I Wanna Do | last aired 2026-12-15 09:43 | normal pick now | request now
 OK   Sheryl Crow — The First Cut Is The Deepest | last aired 2026-12-20 17:42 | normal pick now | request now
-OK   Shida Shahabi — Futō | last aired 2026-12-22 11:41 | normal pick now | request now
+WAIT Shida Shahabi — Futō | last aired 2026-12-25 07:08 | normal pick from 2026-12-26 19:08 | request from 2026-12-26 03:08
 OK   SHINee — Married To The Music | last aired 2026-12-02 05:11 | normal pick now | request now
 OK   Shira Kammen — Downstream (Remastered, 2024) | last aired 2026-12-07 13:08 | normal pick now | request now
