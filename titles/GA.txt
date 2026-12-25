@@ -1,4 +1,4 @@
-Track status, song titles filed under GA (built Fri Dec 25, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, song titles filed under GA (built Fri Dec 25, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Gantz Graf — Autechre | last aired 2026-10-16 00:24 | normal pick now | request now
@@ -6,5 +6,5 @@ WAIT Garota de Ipanema (Live) — João Gilberto | last aired 2026-12-24 11:14 |
 OK   Gasoline — The Weeknd | last aired 2026-12-08 19:38 | normal pick now | request now
 OK   Gates Of Steiner - Steins;Gate OST — PianoDreams | last aired 2026-11-26 01:02 | normal pick now | request now
 OK   The Gambler — Hollie Col | last aired 2026-12-07 17:05 | normal pick now | request now
-WAIT The Gambler — Kenny Rogers | last aired 2026-12-23 21:05 | normal pick from 2026-12-25 09:05 | request now
+OK   The Gambler — Kenny Rogers | last aired 2026-12-23 21:05 | normal pick now | request now
 OK   The Gardener — The Tallest Man On Earth | last aired 2026-12-23 06:25 | normal pick now | request now
