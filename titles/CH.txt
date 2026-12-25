@@ -1,8 +1,8 @@
-Track status, song titles filed under CH (built Thu Dec 24, 6:15 PM PST (02:15 UTC Fri)). Times in UTC.
+Track status, song titles filed under CH (built Thu Dec 24, 6:25 PM PST (02:25 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
-WAIT Chaiyya Chaiyya — Sukhwinder Singh | last aired 2026-12-24 06:16 | normal pick from 2026-12-25 18:16 | request from 2026-12-25 02:16
+WAIT Chaiyya Chaiyya — Sukhwinder Singh | last aired 2026-12-24 06:16 | normal pick from 2026-12-25 18:16 | request now
 OK   Chamber Of Reflection — Mac DeMarco | last aired 2026-12-18 04:20 | normal pick now | request now
 OK   Chameleon — Herbie Hancock | last aired 2026-12-15 20:44 | normal pick now | request now
 WAIT Champs-Elysées — Zaz | last aired 2026-12-24 14:46 | normal pick from 2026-12-26 02:46 | request from 2026-12-25 23:00
