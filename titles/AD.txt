@@ -1,4 +1,4 @@
-Track status, song titles filed under AD (built Thu Dec 24, 7:45 PM PST (03:45 UTC Fri)). Times in UTC.
+Track status, song titles filed under AD (built Thu Dec 24, 7:55 PM PST (03:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Day In The Life (2017 Mix) — The Beatles | last aired 2026-12-22 04:36 | normal pick now | request now
@@ -6,4 +6,4 @@ OK   Adagio in G Minor — Tomaso Albinoni | last aired 2026-11-29 16:37 | norma
 OK   Adiyae Kolluthey (From "Vaaranam Aayiram") — Harris Jayaraj | last aired 2026-12-22 06:47 | normal pick now | request now
 WAIT Adiós Nonino — Astor Piazzolla | last aired 2026-12-23 22:28 | normal pick from 2026-12-25 10:28 | request now
 OK   Adore (2020 Remaster) — Prince | last aired 2026-12-19 01:14 | normal pick now | request now
-WAIT Adventure of a Lifetime — Coldplay | last aired 2026-12-23 15:53 | normal pick from 2026-12-25 03:53 | request now
+OK   Adventure of a Lifetime — Coldplay | last aired 2026-12-23 15:53 | normal pick now | request now
