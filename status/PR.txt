@@ -1,4 +1,4 @@
-Track status, artists filed under PR (built Fri Dec 25, 2:05 PM PST (22:05 UTC)). Times in UTC.
+Track status, artists filed under PR (built Fri Dec 25, 2:15 PM PST (22:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Predatory Meerkats — Resist The Force | last aired 2026-12-05 12:55 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Prince — Kiss (LP Version) | last aired 2026-12-22 21:52 | normal pick no
 OK   Prince — Moonbeam Levels (2019 Remaster) | last aired 2026-12-23 23:24 | normal pick now | request now
 OK   Prince — Nothing Compares 2 U | last aired 2026-12-08 19:26 | normal pick now | request now
 OK   Prince — Purple Rain (2015 Paisley Park Remaster) | last aired 2026-12-23 03:14 | normal pick now | request now
-OK   Prince — Sometimes It Snows in April (LP Version) | last aired 2026-12-20 09:00 | normal pick now | request now
+WAIT Prince — Sometimes It Snows in April (LP Version) | last aired 2026-12-25 22:09 | normal pick from 2026-12-27 10:09 | request from 2026-12-26 18:09
 OK   Prince — Uptown (LP Version) | last aired 2026-12-05 15:17 | normal pick now | request now
 OK   Procol Harum — A Whiter Shade of Pale (Original Single Version (2007 Remaster)) | last aired 2026-12-14 18:38 | normal pick now | request now
 WAIT The Proclaimers — I'm Gonna Be (500 Miles) | last aired 2026-12-24 12:13 | normal pick from 2026-12-26 00:13 | request now
