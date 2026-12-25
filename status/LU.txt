@@ -1,9 +1,9 @@
-Track status, artists filed under LU (built Fri Dec 25, 12:05 AM PST (08:05 UTC)). Times in UTC.
+Track status, artists filed under LU (built Fri Dec 25, 12:15 AM PST (08:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Lubomyr Melnyk — The Six Day Moment | last aired 2026-11-28 07:06 | normal pick now | request now
 OK   Luca Di Sabatino — Switched-on Wendy | last aired 2026-12-04 18:14 | normal pick now | request now
-OK   Luciano Pavarotti — Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired 2026-12-21 20:01 | normal pick now | request now
+WAIT Luciano Pavarotti — Franck: Panis angelicus, CFF 209 (Re-Orch. Gamley) | last aired 2026-12-25 08:11 | normal pick from 2026-12-26 20:11 | request from 2026-12-26 04:11
 OK   Lucy Dacus — Night Shift | last aired 2026-12-22 01:33 | normal pick now | request now
 OK   Ludovico Einaudi — Einaudi: Canzone Africana IV | last aired 2026-12-18 20:30 | normal pick now | request now
 WAIT Ludovico Einaudi — Nuvole Bianche | last aired 2026-12-24 20:33 | normal pick from 2026-12-26 20:33 | request from 2026-12-26 20:33
