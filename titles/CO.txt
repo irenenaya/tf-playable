@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Fri Dec 25, 10:05 AM PST (18:05 UTC)). Times in UTC.
+Track status, song titles filed under CO (built Fri Dec 25, 10:15 AM PST (18:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Coat of Many Colors — Dolly Parton | last aired 2026-12-24 16:43 | normal pick from 2026-12-26 16:43 | request from 2026-12-26 16:43
@@ -19,7 +19,7 @@ WAIT Computer Love (2009 Remaster) — Kraftwerk | last aired 2026-12-25 02:25 |
 OK   Computerlove — Erik Wøllo | last aired 2026-11-29 11:29 | normal pick now | request now
 WAIT Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale — The English Concert | last aired 2026-12-25 09:21 | normal pick from 2026-12-26 21:21 | request from 2026-12-26 05:21
 OK   Concrete Over Water — Jockstrap | last aired 2026-12-07 13:26 | normal pick now | request now
-OK   Conquest of Paradise — Vangelis | last aired 2026-12-12 04:23 | normal pick now | request now
+WAIT Conquest of Paradise — Vangelis | last aired 2026-12-25 18:05 | normal pick from 2026-12-27 06:05 | request from 2026-12-26 14:05
 WAIT Construção — Chico Buarque | last aired 2026-12-25 16:15 | normal pick from 2026-12-27 04:15 | request from 2026-12-26 12:15
 OK   Cool Change — Little River Band | last aired 2026-12-23 15:48 | normal pick now | request now
 OK   Cool Down — Bernard Purdie | last aired 2026-12-04 15:20 | normal pick now | request now
