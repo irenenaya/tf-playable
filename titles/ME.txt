@@ -1,4 +1,4 @@
-Track status, song titles filed under ME (built Thu Dec 24, 6:45 PM PST (02:45 UTC Fri)). Times in UTC.
+Track status, song titles filed under ME (built Thu Dec 24, 6:55 PM PST (02:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Me and Bobby McGee — Janis Joplin | last aired 2026-12-06 01:28 | normal pick now | request now
@@ -16,5 +16,5 @@ WAIT Mercy Mercy Me (The Ecology) — Marvin Gaye | last aired 2026-12-24 02:32 
 WAIT Merry Christmas Baby (LP Version) — Otis Redding | last aired 2026-12-24 02:01 | normal pick from 2026-12-25 14:01 | request now
 WAIT Merry Christmas Mr. Lawrence — Ryuichi Sakamoto | last aired 2026-12-24 11:32 | normal pick from 2026-12-26 11:32 | request from 2026-12-26 11:32
 OK   Merry-Go-Round of Life (from 'Howl’s Moving Castle') — Joe Hisaishi | last aired 2026-11-29 17:55 | normal pick now | request now
-WAIT Message In A Bottle (Remastered 2003) — The Police | last aired 2026-12-23 14:51 | normal pick from 2026-12-25 02:51 | request now
+OK   Message In A Bottle (Remastered 2003) — The Police | last aired 2026-12-23 14:51 | normal pick now | request now
 OK   Messages from the Stars (Remaster) — The Rah Band | last aired 2026-12-23 04:14 | normal pick now | request now
