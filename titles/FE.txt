@@ -1,4 +1,4 @@
-Track status, song titles filed under FE (built Fri Dec 25, 1:35 AM PST (09:35 UTC)). Times in UTC.
+Track status, song titles filed under FE (built Fri Dec 25, 1:45 AM PST (09:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Fearless — Pink Floyd | last aired 2026-12-12 23:43 | normal pick now | request now
@@ -9,6 +9,6 @@ OK   Feel It Boy — Beenie Man | last aired 2026-11-20 19:30 | normal pick now 
 OK   Feeling Good — Muse | last aired 2026-12-07 23:49 | normal pick now | request now
 WAIT Feeling Good — Nina Simone | last aired 2026-12-24 11:37 | normal pick from 2026-12-27 11:37 | request from 2026-12-27 11:37
 OK   Feels So Good — Chuck Mangione | last aired 2026-12-23 18:45 | normal pick now | request now
-WAIT Feliz Navidad — José Feliciano | last aired 2026-12-23 22:07 | normal pick from 2026-12-25 10:07 | request now
+WAIT Feliz Navidad — José Feliciano | last aired 2026-12-25 09:39 | normal pick from 2026-12-26 21:39 | request from 2026-12-26 05:39
 OK   Fell On Black Days (Album Version) — Soundgarden | last aired 2026-12-08 23:32 | normal pick now | request now
 OK   The Feeling Begins (Remastered 2002) — Peter Gabriel | last aired 2026-12-06 20:43 | normal pick now | request now
