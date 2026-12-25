@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Thu Dec 24, 5:05 PM PST (01:05 UTC Fri)). Times in UTC.
+Track status, artists filed under AL (built Thu Dec 24, 5:25 PM PST (01:25 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-12-07 17:33 | normal pick now | request now
@@ -28,7 +28,7 @@ WAIT Ali Farka Touré — Soukora | last aired 2026-12-24 23:22 | normal pick fr
 WAIT Alice Coltrane — Journey In Satchidananda | last aired 2026-12-24 11:54 | normal pick from 2026-12-26 11:54 | request from 2026-12-26 11:54
 OK   Alice In Chains — Man in the Box | last aired 2026-12-09 01:08 | normal pick now | request now
 WAIT Alicia Keys — Fallin' (Album Version) | last aired 2026-12-24 18:45 | normal pick from 2026-12-26 18:45 | request from 2026-12-26 18:45
-WAIT Alison Krauss — Down To The River To Pray (Live) | last aired 2026-12-23 13:11 | normal pick from 2026-12-25 01:11 | request now
+OK   Alison Krauss — Down To The River To Pray (Live) | last aired 2026-12-23 13:11 | normal pick now | request now
 OK   Almendra — Plegaria para un Niño Dormido | last aired 2026-12-04 23:51 | normal pick now | request now
 OK   Alvin Lucier — I Am Sitting in a Room | last aired 2026-12-09 07:03 | normal pick now | request now
 OK   Alvvays — Belinda Says | last aired 2026-12-12 19:00 | normal pick now | request now
