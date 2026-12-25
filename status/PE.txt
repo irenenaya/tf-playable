@@ -1,4 +1,4 @@
-Track status, artists filed under PE (built Fri Dec 25, 10:15 AM PST (18:15 UTC)). Times in UTC.
+Track status, artists filed under PE (built Fri Dec 25, 10:25 AM PST (18:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Pearl Jam — Yellow Ledbetter | last aired 2026-12-07 23:44 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT Penguin Cafe Orchestra — Music For A Found Harmonium | last aired 2026-12
 WAIT Penguin Cafe Orchestra — Perpetuum Mobile | last aired 2026-12-24 19:55 | normal pick from 2026-12-26 07:55 | request now
 OK   Pent Up Pup — ORDER:SCORE | last aired 2026-11-24 09:38 | normal pick now | request now
 OK   Percy Faith & His Orchestra — Black Magic Woman | last aired 2026-12-03 15:00 | normal pick now | request now
-OK   Percy Faith & His Orchestra — Theme from "A Summer Place" | last aired 2026-12-23 03:12 | normal pick now | request now
+WAIT Percy Faith & His Orchestra — Theme from "A Summer Place" | last aired 2026-12-25 18:15 | normal pick from 2026-12-27 06:15 | request from 2026-12-26 14:15
 OK   Perpetuum Jazzile — Africa | last aired 2026-12-18 01:49 | normal pick now | request now
 OK   Perrie — Die With A Smile (Bruno Mars & Lady Gaga Cover - BBC Radio 1 Live Lounge) | last aired 2026-11-23 02:17 | normal pick now | request now
 OK   Pet Shop Boys — West End Girls (2001 Remaster) | last aired 2026-12-05 14:20 | normal pick now | request now

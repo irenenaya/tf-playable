@@ -1,4 +1,4 @@
-Track status, artists filed under RA (built Fri Dec 25, 10:15 AM PST (18:15 UTC)). Times in UTC.
+Track status, artists filed under RA (built Fri Dec 25, 10:25 AM PST (18:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Radiohead — Paranoid Android | last aired 2026-12-18 05:07 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Randy Crawford — One Day I'll Fly Away | last aired 2026-12-03 14:20 | no
 OK   Randy Travis — Forever and Ever, Amen | last aired 2026-12-04 15:04 | normal pick now | request now
 OK   Raquel Tavares — Como É Grande o Meu Amor por Você | last aired 2026-12-04 10:16 | normal pick now | request now
 OK   Ray Anthony — The Hokey Pokey | last aired 2026-11-28 03:38 | normal pick now | request now
-OK   Ray Parker Junior — Ghostbusters (Album Version) | last aired 2026-12-23 03:36 | normal pick now | request now
+WAIT Ray Parker Junior — Ghostbusters (Album Version) | last aired 2026-12-25 18:18 | normal pick from 2026-12-27 06:18 | request from 2026-12-26 14:18
 OK   Rayland Baxter — Objects In The Mirror | last aired 2026-11-28 02:32 | normal pick now | request now
 OK   The Rah Band — Clouds Across the Moon | last aired 2026-12-22 17:28 | normal pick now | request now
 OK   The Rah Band — Messages from the Stars (Remaster) | last aired 2026-12-23 04:14 | normal pick now | request now
