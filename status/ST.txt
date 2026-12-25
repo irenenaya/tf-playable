@@ -1,4 +1,4 @@
-Track status, artists filed under ST (built Fri Dec 25, 12:15 AM PST (08:15 UTC)). Times in UTC.
+Track status, artists filed under ST (built Fri Dec 25, 12:25 AM PST (08:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-12-08 10:27 | normal pick now | request now
@@ -25,7 +25,7 @@ WAIT Stevie Wonder — Golden Lady | last aired 2026-12-24 21:59 | normal pick f
 OK   Stevie Wonder — Happy Birthday | last aired 2026-12-20 19:30 | normal pick now | request now
 WAIT Stevie Wonder — Higher Ground (Album Version) | last aired 2026-12-24 02:50 | normal pick from 2026-12-27 02:50 | request from 2026-12-27 02:50
 WAIT Stevie Wonder — I Wish | last aired 2026-12-24 14:14 | normal pick from 2026-12-26 14:14 | request from 2026-12-26 14:14
-WAIT Stevie Wonder — Isn't She Lovely | last aired 2026-12-23 16:33 | normal pick from 2026-12-25 16:33 | request from 2026-12-25 16:33
+WAIT Stevie Wonder — Isn't She Lovely | last aired 2026-12-25 08:15 | normal pick from 2026-12-27 08:15 | request from 2026-12-27 08:15
 OK   Stevie Wonder — Living For The City (Album Version) | last aired 2026-12-23 12:01 | normal pick now | request now
 OK   Stevie Wonder — Master Blaster (Jammin') | last aired 2026-12-23 16:57 | normal pick now | request now
 WAIT Stevie Wonder — Sir Duke | last aired 2026-12-23 16:03 | normal pick from 2026-12-25 16:03 | request from 2026-12-25 16:03
