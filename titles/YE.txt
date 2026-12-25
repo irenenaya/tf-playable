@@ -1,7 +1,7 @@
-Track status, song titles filed under YE (built Thu Dec 24, 8:45 PM PST (04:45 UTC Fri)). Times in UTC.
+Track status, song titles filed under YE (built Thu Dec 24, 8:55 PM PST (04:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Year of the Cat — Al Stewart | last aired 2026-12-08 03:55 | normal pick now | request now
+WAIT Year of the Cat — Al Stewart | last aired 2026-12-25 04:46 | normal pick from 2026-12-26 16:46 | request from 2026-12-26 00:46
 WAIT Yeke Yeke (Album Version) — Mory Kante | last aired 2026-12-24 09:01 | normal pick from 2026-12-25 21:01 | request from 2026-12-25 05:01
 WAIT Yellow — Coldplay | last aired 2026-12-25 03:45 | normal pick from 2026-12-27 03:45 | request from 2026-12-27 03:45
 OK   Yellow Ledbetter — Pearl Jam | last aired 2026-12-07 23:44 | normal pick now | request now
