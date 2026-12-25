@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Fri Dec 25, 5:55 AM PST (13:55 UTC)). Times in UTC.
+Track status, artists filed under AL (built Fri Dec 25, 6:05 AM PST (14:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-12-07 17:33 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Al Di Meola — Libertango | last aired 2026-12-09 01:18 | normal pick now 
 OK   Al Di Meola — Passion, Grace & Fire (Album Version) | last aired 2026-11-30 16:26 | normal pick now | request now
 OK   Al Di Meola — Red Moon | last aired 2026-12-23 23:29 | normal pick now | request now
 WAIT Al Green — Let's Stay Together | last aired 2026-12-24 16:47 | normal pick from 2026-12-27 16:47 | request from 2026-12-27 16:47
-WAIT Al Green — Love and Happiness | last aired 2026-12-25 11:56 | normal pick from 2026-12-27 11:56 | request from 2026-12-27 11:56
+WAIT Al Green — Love and Happiness | last aired 2026-12-25 11:57 | normal pick from 2026-12-27 11:57 | request from 2026-12-27 11:57
 WAIT Al Green — Simply Beautiful | last aired 2026-12-25 08:49 | normal pick from 2026-12-28 08:49 | request from 2026-12-28 08:49
 WAIT Al Green — The Lord Will Make a Way | last aired 2026-12-24 02:03 | normal pick from 2026-12-26 02:03 | request from 2026-12-26 02:03
 WAIT Al Stewart — Year of the Cat | last aired 2026-12-25 04:47 | normal pick from 2026-12-26 16:47 | request from 2026-12-26 00:47
@@ -21,8 +21,8 @@ OK   Alestorm — Keelhauled | last aired 2026-12-04 14:39 | normal pick now | r
 OK   Alex Andre — thanks, my day is ruined | last aired 2026-11-21 23:56 | normal pick now | request now
 WAIT Alexander Malter — Pärt: Für Alina | last aired 2026-12-24 07:34 | normal pick from 2026-12-25 19:34 | request now
 OK   Alexander Rybak — Fairytale | last aired 2026-12-08 20:09 | normal pick now | request now
-WAIT Alexandre Tharaud — Gnossienne No.1 - Gnossienne: No. 1 | last aired 2026-12-24 07:45 | normal pick from 2026-12-27 07:45 | request from 2026-12-27 07:45
-WAIT Alexi Murdoch — Orange Sky | last aired 2026-12-25 13:34 | normal pick from 2026-12-27 01:34 | request from 2026-12-26 09:34
+WAIT Alexandre Tharaud — Gnossienne No.1 - Gnossienne: No. 1 | last aired 2026-12-24 07:45 | normal pick from 2026-12-26 07:45 | request from 2026-12-26 07:45
+WAIT Alexi Murdoch — Orange Sky | last aired 2026-12-25 13:35 | normal pick from 2026-12-27 01:35 | request from 2026-12-26 09:35
 OK   Alfa Mist — Organic Rust | last aired 2026-12-09 17:15 | normal pick now | request now
 WAIT Ali Farka Touré — Soukora | last aired 2026-12-24 23:22 | normal pick from 2026-12-26 23:22 | request from 2026-12-26 23:22
 WAIT Alice Coltrane — Journey In Satchidananda | last aired 2026-12-24 11:54 | normal pick from 2026-12-26 11:54 | request from 2026-12-26 11:54
