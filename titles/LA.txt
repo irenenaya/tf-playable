@@ -1,4 +1,4 @@
-Track status, song titles filed under LA (built Fri Dec 25, 3:25 PM PST (23:25 UTC)). Times in UTC.
+Track status, song titles filed under LA (built Fri Dec 25, 3:35 PM PST (23:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Amour Looks Something Like You (2018 Remaster) — Kate Bush | last aired 2026-11-16 19:32 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   La llorona — Chavela Vargas | last aired 2026-12-21 09:03 | normal pick n
 OK   La Mentira — Luis Miguel | last aired 2026-12-04 04:35 | normal pick now | request now
 OK   La mer — Patricia Kaas | last aired 2026-12-23 10:30 | normal pick now | request now
 OK   La Negra Tomasa (Bilongo - Version Tropical) — Caifanes | last aired 2026-12-09 03:36 | normal pick now | request now
-WAIT La petite fille de la mer — Vangelis | last aired 2026-12-25 03:31 | normal pick from 2026-12-26 15:31 | request from 2026-12-25 23:31
+WAIT La petite fille de la mer — Vangelis | last aired 2026-12-25 03:31 | normal pick from 2026-12-26 15:31 | request now
 OK   La Revacholiere — Sea Power | last aired 2026-12-22 18:04 | normal pick now | request now
 OK   La Serena — Azam Ali | last aired 2026-12-14 11:44 | normal pick now | request now
 WAIT La valse d'Amélie — Yann Tiersen | last aired 2026-12-25 00:48 | normal pick from 2026-12-26 12:48 | request now
