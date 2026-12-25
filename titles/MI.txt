@@ -1,4 +1,4 @@
-Track status, song titles filed under MI (built Fri Dec 25, 8:15 AM PST (16:15 UTC)). Times in UTC.
+Track status, song titles filed under MI (built Fri Dec 25, 8:25 AM PST (16:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mice City — Hotel Ugly | last aired 2026-12-03 10:56 | normal pick now | request now
@@ -15,4 +15,4 @@ OK   Mistakes Like Fractures — Knocked Loose | last aired 2026-11-10 19:19 | n
 OK   Mister Magic — Grover Washington Jr. | last aired 2026-12-08 04:55 | normal pick now | request now
 WAIT Mister Sandman — Emmylou Harris | last aired 2026-12-24 17:38 | normal pick from 2026-12-26 17:38 | request from 2026-12-26 17:38
 OK   The Middle — Jimmy Eat World | last aired 2026-12-06 00:00 | normal pick now | request now
-WAIT The Mission – Buona Fortuna Jack (Live) — Angèle Dubeau | last aired 2026-12-24 20:19 | normal pick from 2026-12-26 08:19 | request from 2026-12-25 16:19
+WAIT The Mission – Buona Fortuna Jack (Live) — Angèle Dubeau | last aired 2026-12-24 20:19 | normal pick from 2026-12-26 08:19 | request now
