@@ -1,4 +1,4 @@
-Track status, song titles filed under MA (built Thu Dec 24, 4:55 PM PST (00:55 UTC Fri)). Times in UTC.
+Track status, song titles filed under MA (built Thu Dec 24, 5:05 PM PST (01:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mad World — Gary Jules | last aired 2026-12-05 11:07 | normal pick now | request now
@@ -10,7 +10,7 @@ OK   Main Theme — Filippo Beck Peccoz | last aired 2026-11-14 00:17 | normal p
 OK   Mais je t'aime — Grand Corps Malade | last aired 2026-12-07 12:49 | normal pick now | request now
 OK   Make a Wish — Azawi | last aired 2026-12-08 09:25 | normal pick now | request now
 OK   Make Me Feel — Janelle Monáe | last aired 2026-12-01 16:43 | normal pick now | request now
-OK   Malaika — Angélique Kidjo | last aired 2026-12-08 09:28 | normal pick now | request now
+WAIT Malaika — Angélique Kidjo | last aired 2026-12-25 00:54 | normal pick from 2026-12-26 12:54 | request from 2026-12-25 20:54
 OK   MALAMENTE (Cap.1: Augurio) — ROSALÍA | last aired 2026-12-08 21:08 | normal pick now | request now
 OK   Man in the Box — Alice In Chains | last aired 2026-12-09 01:08 | normal pick now | request now
 OK   Manipulation (The Dance) — Tom Konkle | last aired 2026-11-14 09:16 | normal pick now | request now
@@ -26,7 +26,7 @@ WAIT Master Blaster (Jammin') — Stevie Wonder | last aired 2026-12-23 16:57 | 
 OK   Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996) — Metallica | last aired 2026-11-17 22:50 | normal pick now | request now
 OK   Matte Kudasai — King Crimson | last aired 2026-12-04 23:42 | normal pick now | request now
 OK   Maureen — Martin Ditcham | last aired 2026-08-18 22:36 | normal pick now | request now
-WAIT May Ninth — Khruangbin | last aired 2026-12-24 22:20 | normal pick from 2026-12-26 10:20 | request from 2026-12-25 18:20
+WAIT May Ninth — Khruangbin | last aired 2026-12-24 22:20 | normal pick from 2026-12-26 22:20 | request from 2026-12-26 22:20
 OK   Maybe I’m Amazed (2011 Remaster) — Paul McCartney | last aired 2026-12-21 22:38 | normal pick now | request now
 OK   Maybe — The Ink Spots | last aired 2026-12-02 18:10 | normal pick now | request now
 OK   Maybe The Night — Ben&Ben | last aired 2026-12-02 10:35 | normal pick now | request now
