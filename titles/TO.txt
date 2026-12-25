@@ -1,4 +1,4 @@
-Track status, song titles filed under TO (built Fri Dec 25, 9:15 AM PST (17:15 UTC)). Times in UTC.
+Track status, song titles filed under TO (built Fri Dec 25, 9:25 AM PST (17:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Touch — Stan Bush | last aired 2026-12-02 01:21 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT Together Forever — Djivan Gasparyan | last aired 2026-12-25 06:39 | norma
 OK   Together We're Strong — Mireille Mathieu | last aired 2026-12-09 03:05 | normal pick now | request now
 OK   Tom Sawyer — Rush | last aired 2026-12-09 21:47 | normal pick now | request now
 OK   Torn — Ednaswap | last aired 2026-12-03 20:42 | normal pick now | request now
-OK   Torn — Natalie Imbruglia | last aired 2026-12-03 04:34 | normal pick now | request now
+WAIT Torn — Natalie Imbruglia | last aired 2026-12-25 17:15 | normal pick from 2026-12-27 05:15 | request from 2026-12-26 13:15
 OK   Torna a casa — Måneskin | last aired 2026-12-04 05:46 | normal pick now | request now
 OK   Total Eclipse of the Heart — Bonnie Tyler | last aired 2026-12-23 21:39 | normal pick now | request now
 OK   Touch It / Technologic — Daft Punk | last aired 2026-12-08 03:41 | normal pick now | request now
