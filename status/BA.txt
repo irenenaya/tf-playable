@@ -1,4 +1,4 @@
-Track status, artists filed under BA (built Fri Dec 25, 8:55 PM PST (04:55 UTC Sat)). Times in UTC.
+Track status, artists filed under BA (built Fri Dec 25, 9:05 PM PST (05:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Baby Face Willette — At Last | last aired 2026-12-06 13:59 | normal pick now | request now
@@ -15,5 +15,5 @@ OK   Barbra Streisand — Woman in Love (Album Version) | last aired 2026-12-01 
 OK   Barrington Levy — Black Roses | last aired 2026-12-05 17:11 | normal pick now | request now
 OK   Bart&Baker — Stop Googling Me ! | last aired 2026-11-19 15:03 | normal pick now | request now
 OK   Bart&Baker — The Swing Phenomenon (Radio Edit) [feat. Nicolle Rochelle] | last aired 2026-12-07 20:25 | normal pick now | request now
-OK   Bauhaus — Ziggy Stardust | last aired 2026-12-05 12:32 | normal pick now | request now
+WAIT Bauhaus — Ziggy Stardust | last aired 2026-12-26 04:57 | normal pick from 2026-12-27 16:57 | request from 2026-12-27 00:57
 WAIT The Band — The Weight (Remastered 2000) | last aired 2026-12-25 10:03 | normal pick from 2026-12-27 10:03 | request from 2026-12-27 10:03
