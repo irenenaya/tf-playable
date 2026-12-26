@@ -1,4 +1,4 @@
-Track status, artists filed under EL (built Fri Dec 25, 10:55 PM PST (06:55 UTC Sat)). Times in UTC.
+Track status, artists filed under EL (built Fri Dec 25, 11:05 PM PST (07:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Electric Light Orchestra — Evil Woman | last aired 2026-12-07 00:29 | normal pick now | request now
@@ -15,7 +15,7 @@ OK   Elton John — Electricity (Remastered) | last aired 2026-12-15 23:53 | nor
 WAIT Elton John — Rocket Man (I Think It's Going To Be A Long, Long Time) | last aired 2026-12-24 15:13 | normal pick from 2026-12-26 15:13 | request from 2026-12-26 15:13
 OK   Eluvium — Indoor Swimming At The Space Station | last aired 2026-12-22 19:24 | normal pick now | request now
 WAIT Eluvium — Surrounded by Illusion | last aired 2026-12-25 07:29 | normal pick from 2026-12-26 19:29 | request now
-OK   Eluvium — Taken | last aired 2026-12-07 07:11 | normal pick now | request now
+WAIT Eluvium — Taken | last aired 2026-12-26 06:59 | normal pick from 2026-12-27 18:59 | request from 2026-12-27 02:59
 OK   Elvis Costello — Almost Blue | last aired 2026-12-22 22:16 | normal pick now | request now
 OK   Elvis Costello — Watching The Detectives (Single Version) | last aired 2026-12-23 00:32 | normal pick now | request now
 OK   Elvis Presley — Can't Help Falling in Love | last aired 2026-11-30 08:34 | normal pick now | request now
