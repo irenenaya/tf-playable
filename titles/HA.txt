@@ -1,4 +1,4 @@
-Track status, song titles filed under HA (built Fri Dec 25, 9:25 PM PST (05:25 UTC Sat)). Times in UTC.
+Track status, song titles filed under HA (built Fri Dec 25, 9:35 PM PST (05:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Halah — Mazzy Star | last aired 2026-12-25 13:10 | normal pick from 2026-12-27 13:10 | request from 2026-12-27 13:10
@@ -10,7 +10,7 @@ OK   Halloween Theme — John Carpenter | last aired 2026-12-09 04:43 | normal p
 OK   Halo Theme Mjolnir Mix — Halo | last aired 2026-11-19 16:01 | normal pick now | request now
 OK   Hang on Sloopy — The McCoys | last aired 2026-12-03 18:32 | normal pick now | request now
 WAIT Happy Birthday — Stevie Wonder | last aired 2026-12-25 10:18 | normal pick from 2026-12-26 22:18 | request from 2026-12-26 06:18
-WAIT Happy Xmas (War Is Over) (Ultimate Mix) — John Lennon | last aired 2026-12-25 09:28 | normal pick from 2026-12-26 21:28 | request from 2026-12-26 05:28
+WAIT Happy Xmas (War Is Over) (Ultimate Mix) — John Lennon | last aired 2026-12-25 09:28 | normal pick from 2026-12-26 21:28 | request now
 OK   Hard Rock Hallelujah — Lordi | last aired 2026-12-08 20:02 | normal pick now | request now
 OK   Hard Times — The Jetzons | last aired 2026-11-23 14:17 | normal pick now | request now
 OK   Hard to Say I'M Sorry / Get Away — Chicago | last aired 2026-12-19 17:37 | normal pick now | request now
