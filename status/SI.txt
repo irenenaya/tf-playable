@@ -1,4 +1,4 @@
-Track status, artists filed under SI (built Sat Dec 26, 12:35 AM PST (08:35 UTC)). Times in UTC.
+Track status, artists filed under SI (built Sat Dec 26, 12:45 AM PST (08:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Siddhartha — 00:00 | last aired 2026-12-21 09:27 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Silverchair — Anthem for the Year 2000 (Album Version) | last aired 2026-
 WAIT Simon & Garfunkel — 7 O'clock News / Silent Night | last aired 2026-12-26 06:01 | normal pick from 2026-12-27 18:01 | request from 2026-12-27 02:01
 OK   Simon & Garfunkel — Homeward Bound | last aired 2026-12-24 12:31 | normal pick now | request now
 WAIT Simon & Garfunkel — Scarborough Fair (Live at Central Park, New York, NY - September 19, 1981) | last aired 2026-12-26 08:24 | normal pick from 2026-12-28 08:24 | request from 2026-12-28 08:24
-WAIT Simon & Garfunkel — The Boxer | last aired 2026-12-24 10:37 | normal pick from 2026-12-27 10:37 | request from 2026-12-27 10:37
+WAIT Simon & Garfunkel — The Boxer | last aired 2026-12-26 08:39 | normal pick from 2026-12-29 08:39 | request from 2026-12-29 08:39
 OK   Simon & Garfunkel — The Sound of Silence (Acoustic Version) | last aired 2026-12-23 12:39 | normal pick now | request now
 OK   Simon Trpčeski — Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired 2026-12-22 20:04 | normal pick now | request now
 OK   Simple Minds — Alive And Kicking (Remastered 2002) | last aired 2026-12-12 09:35 | normal pick now | request now
