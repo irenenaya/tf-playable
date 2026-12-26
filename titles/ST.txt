@@ -1,11 +1,11 @@
-Track status, song titles filed under ST (built Fri Dec 25, 6:15 PM PST (02:15 UTC Sat)). Times in UTC.
+Track status, song titles filed under ST (built Fri Dec 25, 6:25 PM PST (02:25 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   S.T.A.Y. — Hans Zimmer | last aired 2026-12-24 03:20 | normal pick now | request now
 OK   St. James Infirmary — Jim James | last aired 2026-12-24 02:55 | normal pick now | request now
 OK   Stacy's Mom — Fountains Of Wayne | last aired 2026-12-05 13:10 | normal pick now | request now
 OK   Stairway to Heaven (Remaster) — Led Zeppelin | last aired 2026-12-23 15:31 | normal pick now | request now
-WAIT Stand By Me — Ben E. King | last aired 2026-12-24 02:20 | normal pick from 2026-12-26 02:20 | request from 2026-12-26 02:20
+OK   Stand By Me — Ben E. King | last aired 2026-12-24 02:20 | normal pick now | request now
 OK   Stand By Your Man (Album Version) — Tammy Wynette | last aired 2026-12-02 14:12 | normal pick now | request now
 OK   Star Fruit Surf Rider (Damon Albarn Remix) — Cornelius | last aired 2026-11-24 22:32 | normal pick now | request now
 OK   Starboy — The Weeknd | last aired 2026-12-05 13:33 | normal pick now | request now
@@ -31,7 +31,7 @@ OK   Straight Outta Vagina (feat. Desi Mo & Leikeli47) — Pussy Riot | last air
 OK   Straight Up (Single Version) — Paula Abdul | last aired 2026-12-03 21:19 | normal pick now | request now
 OK   Strange — Patsy Cline | last aired 2026-11-27 14:36 | normal pick now | request now
 OK   Stranger in Moscow — Michael Jackson | last aired 2026-12-16 17:46 | normal pick now | request now
-OK   Stranger On The Shore — Acker Bilk | last aired 2026-12-22 17:25 | normal pick now | request now
+WAIT Stranger On The Shore — Acker Bilk | last aired 2026-12-26 02:20 | normal pick from 2026-12-27 14:20 | request from 2026-12-26 22:20
 OK   Stratosfear (Digital Remastered) — Tangerine Dream | last aired 2026-12-09 07:38 | normal pick now | request now
 WAIT Strawberry Fields Forever — The Beatles | last aired 2026-12-24 21:25 | normal pick from 2026-12-26 09:25 | request now
 OK   Strawberry Letter 23 (Album Version) — The Brothers Johnson | last aired 2026-12-23 14:46 | normal pick now | request now

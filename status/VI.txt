@@ -1,4 +1,4 @@
-Track status, artists filed under VI (built Fri Dec 25, 6:15 PM PST (02:15 UTC Sat)). Times in UTC.
+Track status, artists filed under VI (built Fri Dec 25, 6:25 PM PST (02:25 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Vicente Fernández — El Rey | last aired 2026-12-21 09:15 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Victor Babin — Vocalise: Lentamente, Molto cantabile - 14 Romances Op. 34
 OK   Victor Leksell — Skriker mitt namn | last aired 2026-12-01 04:59 | normal pick now | request now
 WAIT Vince Guaraldi Trio — Christmas Time Is Here (Instrumental) | last aired 2026-12-25 15:02 | normal pick from 2026-12-27 15:02 | request from 2026-12-27 15:02
 WAIT Vince Guaraldi Trio — Skating (Remastered 2012) | last aired 2026-12-25 07:02 | normal pick from 2026-12-26 19:02 | request from 2026-12-26 03:02
-WAIT Vinicius Cantuaria — Lua e Estrela | last aired 2026-12-25 06:16 | normal pick from 2026-12-26 18:16 | request from 2026-12-26 02:16
+WAIT Vinicius Cantuaria — Lua e Estrela | last aired 2026-12-25 06:16 | normal pick from 2026-12-26 18:16 | request now
 OK   Virus — Imágenes Paganas | last aired 2026-11-23 02:25 | normal pick now | request now
 OK   Visage — Fade To Grey | last aired 2026-12-01 23:37 | normal pick now | request now
 WAIT Vitamin String Quartet — Kiss From a Rose | last aired 2026-12-25 14:32 | normal pick from 2026-12-27 02:32 | request from 2026-12-26 10:32
