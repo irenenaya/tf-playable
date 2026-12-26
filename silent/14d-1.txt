@@ -1,7 +1,6 @@
-CRATE DIG — not played in 14-29 days (part 1 of 13, built Sat Dec 26, 9:45 AM PST (17:45 UTC))
+CRATE DIG — not played in 14-29 days (part 1 of 13, built Sat Dec 26, 9:55 AM PST (17:55 UTC))
 Longest silent first. Every song here is fine to play now.
 
-Madonna — Holiday | last aired 2026-11-26 | 29 days
 Chris Christodoulou — The Rain Formerly Known as Purple | last aired 2026-11-26 | 29 days
 Donald Fagen — The Nightfly | last aired 2026-11-27 | 29 days
 Halestorm — Do Not Disturb | last aired 2026-11-27 | 29 days
@@ -23,6 +22,7 @@ Neuro-sama — LIFE | last aired 2026-11-27 | 28 days
 Ramones — Blitzkrieg Bop | last aired 2026-11-28 | 28 days
 Ray Anthony — The Hokey Pokey | last aired 2026-11-28 | 28 days
 Rayland Baxter — Objects In The Mirror | last aired 2026-11-28 | 28 days
+Red Hot Chili Peppers — Californication | last aired 2026-11-28 | 28 days
 Sadie Jean — WYD Now? | last aired 2026-11-28 | 28 days
 Sons Of Apollo — Desolate July | last aired 2026-11-28 | 28 days
 Still Woozy — Get Down | last aired 2026-11-28 | 28 days
@@ -45,7 +45,6 @@ Lofi Fruits Music — Plastic Love | last aired 2026-11-28 | 27 days
 Megan Moroney — Tennessee Orange | last aired 2026-11-29 | 27 days
 Murray Gold — A Good Man? (Twelve's Theme) | last aired 2026-11-28 | 27 days
 New Order — Blue Monday (2016 Remaster) | last aired 2026-11-28 | 27 days
-Red Hot Chili Peppers — Californication | last aired 2026-11-28 | 27 days
 Red Velvet — Stupid Cupid | last aired 2026-11-28 | 27 days
 Shakespears Sister — Stay | last aired 2026-11-28 | 27 days
 Tomaso Albinoni — Adagio in G Minor | last aired 2026-11-29 | 27 days
@@ -61,3 +60,4 @@ Caterina Barbieri — Fantas | last aired 2026-11-30 | 26 days
 Dot Allison — Bleached By The Sun | last aired 2026-11-29 | 26 days
 Elvis Presley — Can't Help Falling in Love | last aired 2026-11-30 | 26 days
 Fennesz — Endless Summer | last aired 2026-11-30 | 26 days
+James Brown — Sunny | last aired 2026-11-29 | 26 days
