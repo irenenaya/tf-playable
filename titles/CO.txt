@@ -1,8 +1,8 @@
-Track status, song titles filed under CO (built Sat Dec 26, 5:55 AM PST (13:55 UTC)). Times in UTC.
+Track status, song titles filed under CO (built Sat Dec 26, 6:05 AM PST (14:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Coat of Many Colors — Dolly Parton | last aired 2026-12-24 16:43 | normal pick from 2026-12-26 16:43 | request from 2026-12-26 16:43
-OK   Coffee Homeground — Kate Bush | last aired 2026-12-24 08:36 | normal pick now | request now
+WAIT Coffee Homeground — Kate Bush | last aired 2026-12-26 14:00 | normal pick from 2026-12-28 02:00 | request from 2026-12-27 10:00
 OK   Colorful Array — Neuro-sama | last aired 2026-11-22 16:20 | normal pick now | request now
 OK   Come On Get Higher — Matt Nathanson | last aired 2026-11-27 22:51 | normal pick now | request now
 OK   Come Tomorrow (Duet With Barry Gibb (Album Version)) — Various Interprets | last aired 2026-10-26 03:00 | normal pick now | request now
@@ -19,7 +19,7 @@ WAIT Computer Love (2009 Remaster) — Kraftwerk | last aired 2026-12-25 02:25 |
 OK   Computerlove — Erik Wøllo | last aired 2026-11-29 11:29 | normal pick now | request now
 WAIT Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale — The English Concert | last aired 2026-12-25 22:00 | normal pick from 2026-12-27 10:00 | request from 2026-12-26 18:00
 WAIT Concrete Over Water — Jockstrap | last aired 2026-12-26 11:34 | normal pick from 2026-12-27 23:34 | request from 2026-12-27 07:34
-WAIT Conquest of Paradise — Vangelis | last aired 2026-12-25 18:05 | normal pick from 2026-12-27 06:05 | request from 2026-12-26 14:05
+WAIT Conquest of Paradise — Vangelis | last aired 2026-12-25 18:05 | normal pick from 2026-12-27 06:05 | request now
 WAIT Construção — Chico Buarque | last aired 2026-12-25 16:15 | normal pick from 2026-12-27 04:15 | request now
 OK   Cool Change — Little River Band | last aired 2026-12-23 15:48 | normal pick now | request now
 OK   Cool Down — Bernard Purdie | last aired 2026-12-04 15:20 | normal pick now | request now
