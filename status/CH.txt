@@ -1,4 +1,4 @@
-Track status, artists filed under CH (built Fri Dec 25, 4:25 PM PST (00:25 UTC Sat)). Times in UTC.
+Track status, artists filed under CH (built Fri Dec 25, 4:35 PM PST (00:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Chaka Khan — What Cha' Gonna Do for Me | last aired 2026-12-19 23:43 | normal pick now | request now
@@ -30,7 +30,7 @@ OK   Chris De Burgh — The Getaway | last aired 2026-12-03 00:48 | normal pick 
 OK   Chris Huelsbeck — GSTD Ingame 4 | last aired 2026-10-11 11:31 | normal pick now | request now
 WAIT Chris Isaak — Blue Hotel (Remastered Album Version) | last aired 2026-12-24 23:03 | normal pick from 2026-12-26 23:03 | request from 2026-12-26 23:03
 WAIT Chris Isaak — Wicked Game (Remastered Album Version) | last aired 2026-12-25 15:33 | normal pick from 2026-12-27 03:33 | request from 2026-12-26 11:33
-OK   Chris Snelling — Le onde | last aired 2026-12-23 10:34 | normal pick now | request now
+WAIT Chris Snelling — Le onde | last aired 2026-12-26 00:24 | normal pick from 2026-12-28 00:24 | request from 2026-12-28 00:24
 OK   Chris Whitley — Big Sky Country (Album Version) | last aired 2026-12-23 11:23 | normal pick now | request now
 OK   Christian Löffler — Lid | last aired 2026-12-04 11:33 | normal pick now | request now
 OK   Christina Aguilera — Genie In a Bottle | last aired 2026-12-04 16:29 | normal pick now | request now
