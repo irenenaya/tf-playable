@@ -1,4 +1,4 @@
-Track status, artists filed under BO (built Sat Dec 26, 2:55 AM PST (10:55 UTC)). Times in UTC.
+Track status, artists filed under BO (built Sat Dec 26, 3:05 AM PST (11:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Boards of Canada — Blood In The Labyrinth | last aired 2026-12-20 10:33 | normal pick now | request now
@@ -16,7 +16,7 @@ OK   Bobby Hutcherson — Stardust | last aired 2026-12-23 23:43 | normal pick n
 OK   Bobby McFerrin — Common Threads | last aired 2026-12-08 14:29 | normal pick now | request now
 OK   Bobby McFerrin — Don't Worry Be Happy | last aired 2026-12-20 19:12 | normal pick now | request now
 WAIT Bobby Vinton — Blue Velvet | last aired 2026-12-24 23:36 | normal pick from 2026-12-26 11:36 | request now
-WAIT Bon Iver — Holocene | last aired 2026-12-26 08:33 | normal pick from 2026-12-29 08:33 | request from 2026-12-29 08:33
+WAIT Bon Iver — Holocene | last aired 2026-12-26 08:34 | normal pick from 2026-12-29 08:34 | request from 2026-12-29 08:34
 WAIT Bon Iver — Skinny Love | last aired 2026-12-26 08:50 | normal pick from 2026-12-29 08:50 | request from 2026-12-29 08:50
 OK   Bon Jovi — Livin' On A Prayer | last aired 2026-12-20 01:26 | normal pick now | request now
 OK   Bon Jovi — You Give Love A Bad Name | last aired 2026-12-06 23:54 | normal pick now | request now
@@ -36,5 +36,5 @@ WAIT Bowling For Soup — 1985 | last aired 2026-12-25 23:43 | normal pick from 
 OK   Boy Throb — Finger | last aired 2026-12-01 23:02 | normal pick now | request now
 OK   Boyz II Men — End Of The Road (Album Version) | last aired 2026-12-24 12:54 | normal pick now | request now
 OK   Boz Scaggs — JoJo (2023 Remaster) | last aired 2026-12-07 10:55 | normal pick now | request now
-WAIT Boz Scaggs — Lowdown (2023 Remaster) | last aired 2026-12-25 14:57 | normal pick from 2026-12-27 02:57 | request from 2026-12-26 10:57
+WAIT Boz Scaggs — Lowdown (2023 Remaster) | last aired 2026-12-25 14:57 | normal pick from 2026-12-27 02:57 | request now
 OK   Boz Scaggs — Simone (2023 Remaster) | last aired 2026-12-16 05:13 | normal pick now | request now
