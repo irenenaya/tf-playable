@@ -1,7 +1,7 @@
-Track status, song titles filed under AS (built Sat Dec 26, 2:05 PM PST (22:05 UTC)). Times in UTC.
+Track status, song titles filed under AS (built Sat Dec 26, 2:15 PM PST (22:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   A Simple Game — The Moody Blues | last aired 2026-12-07 04:36 | normal pick now | request now
+WAIT A Simple Game — The Moody Blues | last aired 2026-12-26 22:09 | normal pick from 2026-12-28 10:09 | request from 2026-12-27 18:09
 WAIT A Song for You — Donny Hathaway | last aired 2026-12-26 21:04 | normal pick from 2026-12-28 21:04 | request from 2026-12-28 21:04
 OK   A Sorta Fairytale (2023 Remaster) — Tori Amos | last aired 2026-12-08 23:26 | normal pick now | request now
 WAIT A Stream With Bright Fish (2005 Digital Remaster) — Harold Budd | last aired 2026-12-26 06:56 | normal pick from 2026-12-28 06:56 | request from 2026-12-28 06:56
