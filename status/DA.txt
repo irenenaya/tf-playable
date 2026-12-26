@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Sat Dec 26, 1:45 AM PST (09:45 UTC)). Times in UTC.
+Track status, artists filed under DA (built Sat Dec 26, 1:55 AM PST (09:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-22 02:47 | normal pick now | request now
@@ -13,7 +13,7 @@ OK   Daft Punk — Voyager | last aired 2026-12-24 03:09 | normal pick now | req
 OK   Dafuniks — The Dance | last aired 2026-12-01 08:28 | normal pick now | request now
 OK   Daikaiju — Magic Wanda | last aired 2026-12-04 05:58 | normal pick now | request now
 WAIT Dalida — Paroles paroles (Album Version) | last aired 2026-12-25 19:52 | normal pick from 2026-12-27 07:52 | request from 2026-12-26 15:52
-OK   Damien Rice — The Blower's Daughter | last aired 2026-12-23 05:42 | normal pick now | request now
+WAIT Damien Rice — The Blower's Daughter | last aired 2026-12-26 09:44 | normal pick from 2026-12-29 09:44 | request from 2026-12-29 09:44
 OK   Dana International — Diva (English Version) | last aired 2026-12-21 18:06 | normal pick now | request now
 WAIT Daniel Barenboim — Nocturne n° 2 in E flat, op. 9 n° 2 - Nocturne No. 2 in E-Flat Major, Op. 9 No. 2 | last aired 2026-12-24 20:53 | normal pick from 2026-12-27 20:53 | request from 2026-12-27 20:53
 OK   Daniel Pemberton — Amaze Amaze Amaze (Life on Erid) (from "Project Hail Mary") | last aired 2026-12-05 23:07 | normal pick now | request now
@@ -27,7 +27,7 @@ OK   Dasha — Austin (Boots Stop Workin') | last aired 2026-11-26 15:31 | norma
 OK   Database — Vice II | last aired 2026-11-17 14:55 | normal pick now | request now
 WAIT David Bowie — "Heroes" (2017 Remaster) | last aired 2026-12-25 06:51 | normal pick from 2026-12-27 06:51 | request from 2026-12-27 06:51
 OK   David Bowie — Breaking Glass (2017 Remaster) | last aired 2026-11-26 14:53 | normal pick now | request now
-WAIT David Bowie — Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired 2026-12-24 21:52 | normal pick from 2026-12-26 09:52 | request now
+OK   David Bowie — Changes (Live at the Montreux Jazz Festival, 18th July, 2002) | last aired 2026-12-24 21:52 | normal pick now | request now
 OK   David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-22 22:35 | normal pick now | request now
 OK   David Bowie — Dollar Days | last aired 2026-12-03 13:18 | normal pick now | request now
 OK   David Bowie — Let's Dance (2018 Remaster) | last aired 2026-12-18 01:33 | normal pick now | request now
