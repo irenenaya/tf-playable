@@ -1,4 +1,4 @@
-Track status, song titles filed under CH (built Sat Dec 26, 3:45 AM PST (11:45 UTC)). Times in UTC.
+Track status, song titles filed under CH (built Sat Dec 26, 3:55 AM PST (11:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
@@ -28,7 +28,7 @@ OK   Chinatown — Wild Nothing | last aired 2026-12-12 19:08 | normal pick now 
 OK   Choo Choo Ch'Boogie — Louis Jordan & His Tympany Five | last aired 2026-12-24 21:22 | normal pick now | request now
 OK   Chorus — Holly Herndon | last aired 2026-12-05 22:31 | normal pick now | request now
 WAIT Christmas (Baby Please Come Home) — Darlene Love | last aired 2026-12-25 19:26 | normal pick from 2026-12-27 07:26 | request from 2026-12-26 15:26
-WAIT Christmas Lights — Coldplay | last aired 2026-12-25 15:55 | normal pick from 2026-12-27 03:55 | request from 2026-12-26 11:55
+WAIT Christmas Lights — Coldplay | last aired 2026-12-25 15:55 | normal pick from 2026-12-27 03:55 | request now
 WAIT Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) — Dresdner Kreuzchor | last aired 2026-12-26 02:05 | normal pick from 2026-12-27 14:05 | request from 2026-12-26 22:05
 WAIT Christmas Time — Frizzy P & Mr Cole | last aired 2026-12-26 03:05 | normal pick from 2026-12-27 15:05 | request from 2026-12-26 23:05
 WAIT Christmas Time Is Here (Instrumental) — Vince Guaraldi Trio | last aired 2026-12-25 15:02 | normal pick from 2026-12-27 15:02 | request from 2026-12-27 15:02
