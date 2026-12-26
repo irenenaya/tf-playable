@@ -1,7 +1,7 @@
-Track status, artists filed under JO (built Fri Dec 25, 9:35 PM PST (05:35 UTC Sat)). Times in UTC.
+Track status, artists filed under JO (built Fri Dec 25, 9:45 PM PST (05:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-01 19:30 | normal pick now | request now
+WAIT Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-26 05:41 | normal pick from 2026-12-27 17:41 | request from 2026-12-27 01:41
 OK   Jockstrap — Concrete Over Water | last aired 2026-12-07 13:26 | normal pick now | request now
 WAIT Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-12-26 05:00 | normal pick from 2026-12-27 17:00 | request from 2026-12-27 01:00
 OK   Joe Cocker — With A Little Help From My Friends | last aired 2026-12-03 20:28 | normal pick now | request now
@@ -53,7 +53,7 @@ WAIT Joni Mitchell — River | last aired 2026-12-24 23:18 | normal pick from 20
 OK   Jorge Ben Jor — Mas, Que Nada! | last aired 2026-12-24 14:43 | normal pick now | request now
 OK   Josh Rouse — 1972 | last aired 2026-12-04 19:06 | normal pick now | request now
 WAIT Josh Rouse — Street Lights | last aired 2026-12-24 23:54 | normal pick from 2026-12-26 11:54 | request now
-WAIT José Feliciano — Feliz Navidad | last aired 2026-12-25 09:39 | normal pick from 2026-12-26 21:39 | request from 2026-12-26 05:39
+WAIT José Feliciano — Feliz Navidad | last aired 2026-12-25 09:39 | normal pick from 2026-12-26 21:39 | request now
 WAIT José González — Heartbeats | last aired 2026-12-25 06:27 | normal pick from 2026-12-28 06:27 | request from 2026-12-28 06:27
 OK   Journey — Don't Stop Believin' (Album Version) | last aired 2026-12-24 00:48 | normal pick now | request now
 WAIT Journey — Lights (Album Version) | last aired 2026-12-25 14:53 | normal pick from 2026-12-27 14:53 | request from 2026-12-27 14:53
