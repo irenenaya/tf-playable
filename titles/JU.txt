@@ -1,4 +1,4 @@
-Track status, song titles filed under JU (built Sat Dec 26, 9:25 AM PST (17:25 UTC)). Times in UTC.
+Track status, song titles filed under JU (built Sat Dec 26, 9:35 AM PST (17:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Jump (2015 Remaster) — Van Halen | last aired 2026-12-17 15:30 | normal pick now | request now
@@ -10,6 +10,6 @@ OK   Just Can't Get Enough — Depeche Mode | last aired 2026-12-01 14:07 | norm
 OK   Just Dance — Lady Gaga | last aired 2026-12-20 17:51 | normal pick now | request now
 OK   Just Dumb Enough to Try — Father John Misty | last aired 2026-12-01 23:57 | normal pick now | request now
 OK   Just Give Me a Reason — P!nk | last aired 2026-09-12 18:57 | normal pick now | request now
-OK   Just Like Heaven (Album Version) — The Cure | last aired 2026-12-07 15:47 | normal pick now | request now
+WAIT Just Like Heaven (Album Version) — The Cure | last aired 2026-12-26 17:26 | normal pick from 2026-12-28 05:26 | request from 2026-12-27 13:26
 OK   Just One Fix (Album Version) — Ministry | last aired 2026-12-07 20:46 | normal pick now | request now
 OK   Just the Girl (Album Version) — The Click Five | last aired 2026-12-03 20:08 | normal pick now | request now
