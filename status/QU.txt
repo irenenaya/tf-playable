@@ -1,4 +1,4 @@
-Track status, artists filed under QU (built Sat Dec 26, 9:35 PM PST (05:35 UTC Sun)). Times in UTC.
+Track status, artists filed under QU (built Sat Dec 26, 9:45 PM PST (05:45 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Quad City DJ's — Space Jam | last aired 2026-12-09 03:50 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT Queen — Bohemian Rhapsody (Remastered 2011) | last aired 2026-12-27 03:39
 WAIT Queen — Don't Stop Me Now (Remastered 2011) | last aired 2026-12-26 20:30 | normal pick from 2026-12-28 08:30 | request from 2026-12-27 16:30
 OK   Queen — Flash (Remastered 2011) | last aired 2026-12-19 01:25 | normal pick now | request now
 WAIT Queen — Killer Queen (Remastered 2011) | last aired 2026-12-27 05:28 | normal pick from 2026-12-28 17:28 | request from 2026-12-28 01:28
-OK   Queen — Somebody To Love | last aired 2026-12-07 19:34 | normal pick now | request now
+WAIT Queen — Somebody To Love | last aired 2026-12-27 05:38 | normal pick from 2026-12-28 17:38 | request from 2026-12-28 01:38
 OK   Queen — Thank God It's Christmas | last aired 2026-12-25 14:43 | normal pick now | request now
 OK   Queen — The Fairy Feller's Master-Stroke (2026 Mix) | last aired 2026-11-22 20:14 | normal pick now | request now
 OK   Queen — The March of the Black Queen (2026 Mix) | last aired 2026-11-26 15:09 | normal pick now | request now
