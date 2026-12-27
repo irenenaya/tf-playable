@@ -1,7 +1,7 @@
-Track status, song titles filed under LE (built Sun Dec 27, 5:25 AM PST (13:25 UTC)). Times in UTC.
+Track status, song titles filed under LE (built Sun Dec 27, 5:35 AM PST (13:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Le Chant des oiseaux — La Fenice | last aired 2026-11-26 11:56 | normal pick now | request now
+WAIT Le Chant des oiseaux — La Fenice | last aired 2026-12-27 13:23 | normal pick from 2026-12-29 01:23 | request from 2026-12-28 09:23
 OK   Le Coeur — Thievery Corporation | last aired 2026-12-15 05:37 | normal pick now | request now
 WAIT Le onde — Chris Snelling | last aired 2026-12-26 00:24 | normal pick from 2026-12-28 00:24 | request from 2026-12-28 00:24
 OK   Le Pianiste de Varsovie — Gilbert Bécaud | last aired 2026-12-03 12:33 | normal pick now | request now
