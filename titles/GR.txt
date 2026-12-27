@@ -1,4 +1,4 @@
-Track status, song titles filed under GR (built Sat Dec 26, 11:55 PM PST (07:55 UTC Sun)). Times in UTC.
+Track status, song titles filed under GR (built Sun Dec 27, 12:05 AM PST (08:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Grace — Jeff Buckley | last aired 2026-12-15 11:58 | normal pick now | request now
@@ -9,4 +9,4 @@ OK   greedy — Tate McRae | last aired 2026-12-17 15:44 | normal pick now | req
 WAIT Green Onions — Booker T. & The M.G.'s | last aired 2026-12-27 01:57 | normal pick from 2026-12-28 13:57 | request from 2026-12-27 21:57
 WAIT The Great Gig in the Sky (2023 Remaster) — Pink Floyd | last aired 2026-12-27 05:01 | normal pick from 2026-12-28 17:01 | request from 2026-12-28 01:01
 OK   The Great Pretender (Single Version) — The Platters | last aired 2026-12-03 11:42 | normal pick now | request now
-OK   The Greatest — Cat Power | last aired 2026-12-25 01:51 | normal pick now | request now
+WAIT The Greatest — Cat Power | last aired 2026-12-27 08:00 | normal pick from 2026-12-29 08:00 | request from 2026-12-29 08:00
