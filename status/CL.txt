@@ -1,4 +1,4 @@
-Track status, artists filed under CL (built Sun Dec 27, 4:15 AM PST (12:15 UTC)). Times in UTC.
+Track status, artists filed under CL (built Sun Dec 27, 4:25 AM PST (12:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Claire Chevallier — Je te veux | last aired 2026-12-26 12:53 | normal pick from 2026-12-28 12:53 | request from 2026-12-28 12:53
@@ -6,6 +6,6 @@ WAIT Clannad — Theme From Harry's Game | last aired 2026-12-26 06:48 | normal 
 WAIT Claude Debussy — Clair de Lune: I | last aired 2026-12-27 10:56 | normal pick from 2026-12-29 10:56 | request from 2026-12-29 10:56
 OK   Claudio Constantini — Noctilune No. 1 (Bandoneon Solo) | last aired 2026-11-29 05:45 | normal pick now | request now
 WAIT Club Nouveau — Lean On Me | last aired 2026-12-26 21:31 | normal pick from 2026-12-28 09:31 | request from 2026-12-27 17:31
-WAIT The Clash — London Calling | last aired 2026-12-26 00:21 | normal pick from 2026-12-27 12:21 | request now
+OK   The Clash — London Calling | last aired 2026-12-26 00:21 | normal pick now | request now
 OK   The Clash — Should I Stay or Should I Go (Remastered) | last aired 2026-12-01 04:11 | normal pick now | request now
 OK   The Click Five — Just the Girl (Album Version) | last aired 2026-12-03 20:08 | normal pick now | request now
