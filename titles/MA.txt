@@ -1,9 +1,9 @@
-Track status, song titles filed under MA (built Sun Dec 27, 9:15 AM PST (17:15 UTC)). Times in UTC.
+Track status, song titles filed under MA (built Sun Dec 27, 9:25 AM PST (17:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT MacArthur Park (Single Version) — Donna Summer | last aired 2026-12-26 18:09 | normal pick from 2026-12-28 06:09 | request now
-OK   Mad World — Gary Jules | last aired 2026-12-25 22:59 | normal pick now | request now
-OK   Mad World — Tears For Fears | last aired 2026-12-20 01:35 | normal pick now | request now
+WAIT Mad World — Gary Jules | last aired 2026-12-27 17:12 | normal pick from 2026-12-29 05:12 | request from 2026-12-28 13:12
+WAIT Mad World — Tears For Fears | last aired 2026-12-27 17:16 | normal pick from 2026-12-29 05:16 | request from 2026-12-28 13:16
 OK   Madder — Groove Armada | last aired 2026-12-01 10:00 | normal pick now | request now
 WAIT Madwoman — Laufey | last aired 2026-12-27 06:47 | normal pick from 2026-12-28 18:47 | request from 2026-12-28 02:47
 OK   Magic Wanda — Daikaiju | last aired 2026-12-04 05:58 | normal pick now | request now
