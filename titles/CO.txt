@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Sat Dec 26, 10:25 PM PST (06:25 UTC Sun)). Times in UTC.
+Track status, song titles filed under CO (built Sat Dec 26, 10:35 PM PST (06:35 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Coat of Many Colors — Dolly Parton | last aired 2026-12-24 16:43 | normal pick now | request now
@@ -15,7 +15,7 @@ OK   Common Threads — Bobby McFerrin | last aired 2026-12-08 14:29 | normal pi
 OK   Como É Grande o Meu Amor por Você — Raquel Tavares | last aired 2026-12-04 10:16 | normal pick now | request now
 OK   Comptine d'un autre été, l'après-midi — Yann Tiersen | last aired 2026-12-25 16:22 | normal pick now | request now
 OK   Computer Incantations for World Peace — Jean-Luc Ponty | last aired 2026-11-22 07:43 | normal pick now | request now
-OK   Computer Love (2009 Remaster) — Kraftwerk | last aired 2026-12-25 02:25 | normal pick now | request now
+WAIT Computer Love (2009 Remaster) — Kraftwerk | last aired 2026-12-27 06:22 | normal pick from 2026-12-28 18:22 | request from 2026-12-28 02:22
 OK   Computerlove — Erik Wøllo | last aired 2026-11-29 11:29 | normal pick now | request now
 WAIT Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto": VI. Largo. Pastorale — The English Concert | last aired 2026-12-25 22:00 | normal pick from 2026-12-27 10:00 | request now
 WAIT Concrete Over Water — Jockstrap | last aired 2026-12-26 11:34 | normal pick from 2026-12-27 23:34 | request from 2026-12-27 07:34
