@@ -1,9 +1,9 @@
-Track status, artists filed under LE (built Sun Dec 27, 12:25 AM PST (08:25 UTC)). Times in UTC.
+Track status, artists filed under LE (built Sun Dec 27, 12:35 AM PST (08:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-12-09 00:06 | normal pick now | request now
 OK   Lebanon Hanover — Babes of the 80s (She Past Away) | last aired 2026-11-18 17:27 | normal pick now | request now
-WAIT Led Zeppelin — Going to California (Remaster) | last aired 2026-12-26 12:32 | normal pick from 2026-12-28 00:32 | request from 2026-12-27 08:32
+WAIT Led Zeppelin — Going to California (Remaster) | last aired 2026-12-26 12:32 | normal pick from 2026-12-28 00:32 | request now
 OK   Led Zeppelin — Over the Hills and Far Away (Remaster) | last aired 2026-12-15 16:48 | normal pick now | request now
 WAIT Led Zeppelin — Stairway to Heaven (Remaster) | last aired 2026-12-27 05:43 | normal pick from 2026-12-28 17:43 | request from 2026-12-28 01:43
 OK   Led Zeppelin — Whole Lotta Love (Remaster) | last aired 2026-12-08 04:33 | normal pick now | request now
@@ -21,7 +21,7 @@ WAIT Leonard Cohen — Bird on the Wire | last aired 2026-12-27 06:40 | normal p
 WAIT Leonard Cohen — Dance Me to the End of Love | last aired 2026-12-25 19:43 | normal pick from 2026-12-27 19:43 | request from 2026-12-27 19:43
 WAIT Leonard Cohen — Famous Blue Raincoat | last aired 2026-12-25 22:39 | normal pick from 2026-12-28 22:39 | request from 2026-12-28 22:39
 OK   Leonard Cohen — Hallelujah | last aired 2026-12-24 17:05 | normal pick now | request now
-WAIT Leonard Cohen — So Long, Marianne | last aired 2026-12-26 01:28 | normal pick from 2026-12-28 01:28 | request from 2026-12-28 01:28
+WAIT Leonard Cohen — So Long, Marianne | last aired 2026-12-27 08:28 | normal pick from 2026-12-29 08:28 | request from 2026-12-29 08:28
 WAIT Leonard Cohen — Suzanne | last aired 2026-12-25 19:04 | normal pick from 2026-12-27 19:04 | request from 2026-12-27 19:04
 OK   Leonard Cohen — Treaty | last aired 2026-12-25 06:34 | normal pick now | request now
 OK   Lester Flatt, Earl Scruggs — Foggy Mountain Breakdown | last aired 2026-12-02 20:24 | normal pick now | request now
