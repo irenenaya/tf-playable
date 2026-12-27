@@ -1,11 +1,11 @@
-Track status, song titles filed under SU (built Sat Dec 26, 4:35 PM PST (00:35 UTC Sun)). Times in UTC.
+Track status, song titles filed under SU (built Sat Dec 26, 4:45 PM PST (00:45 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Subterraneans (2017 Remaster) — David Bowie | last aired 2026-12-19 10:21 | normal pick now | request now
 OK   Such a Shame (1997 Remaster) — Talk Talk | last aired 2026-12-05 19:06 | normal pick now | request now
 OK   Such Great Heights (Remastered) — The Postal Service | last aired 2026-12-17 22:15 | normal pick now | request now
 WAIT Such Great Heights — Iron & Wine | last aired 2026-12-25 22:54 | normal pick from 2026-12-27 10:54 | request now
-OK   Sugar Water (Album Version) — Cibo Matto | last aired 2026-12-23 08:18 | normal pick now | request now
+WAIT Sugar Water (Album Version) — Cibo Matto | last aired 2026-12-27 00:36 | normal pick from 2026-12-28 12:36 | request from 2026-12-27 20:36
 OK   Suite bergamasque, CD 82, L. 75: III. Clair de lune — Simon Trpčeski | last aired 2026-12-22 20:04 | normal pick now | request now
 OK   Sultans of Swing — Dire Straits | last aired 2026-12-25 03:50 | normal pick now | request now
 OK   Summer (from 'Kikujiro') — Joe Hisaishi | last aired 2026-12-21 06:38 | normal pick now | request now
@@ -15,7 +15,7 @@ OK   Summer Moved On (2019 Remaster) — A-Ha | last aired 2026-12-22 09:27 | no
 OK   Summer Soft — Stevie Wonder | last aired 2026-12-24 18:27 | normal pick now | request now
 WAIT Summertime Blue — Norah Jones | last aired 2026-12-26 12:56 | normal pick from 2026-12-30 12:56 | request from 2026-12-30 12:56
 WAIT Summertime — Ella Fitzgerald | last aired 2026-12-26 01:23 | normal pick from 2026-12-29 01:23 | request from 2026-12-29 01:23
-WAIT Sunny — Boney M. | last aired 2026-12-25 12:39 | normal pick from 2026-12-27 00:39 | request now
+OK   Sunny — Boney M. | last aired 2026-12-25 12:39 | normal pick now | request now
 OK   Sunny — James Brown | last aired 2026-11-29 22:04 | normal pick now | request now
 OK   Sunrain — Ashra | last aired 2026-12-02 19:38 | normal pick now | request now
 OK   Sunset Lover — Petit Biscuit | last aired 2026-12-04 23:20 | normal pick now | request now
