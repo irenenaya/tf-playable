@@ -1,4 +1,4 @@
-Track status, song titles filed under CH (built Sun Dec 27, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, song titles filed under CH (built Sun Dec 27, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-03 22:26 | normal pick now | request now
@@ -32,7 +32,7 @@ OK   Christmas Lights — Coldplay | last aired 2026-12-25 15:55 | normal pick n
 WAIT Christmas Oratorio, BWV 248, Part I: I. Chorus. "Jauchzet, frohlocket, auf preiset die Tage" (Remastered) — Dresdner Kreuzchor | last aired 2026-12-26 02:05 | normal pick from 2026-12-27 14:05 | request now
 WAIT Christmas Time — Frizzy P & Mr Cole | last aired 2026-12-26 03:05 | normal pick from 2026-12-27 15:05 | request now
 WAIT Christmas Time Is Here (Instrumental) — Vince Guaraldi Trio | last aired 2026-12-25 15:02 | normal pick from 2026-12-27 15:02 | request from 2026-12-27 15:02
-WAIT Christmas Time Is Here — Diana Krall | last aired 2026-12-25 12:02 | normal pick from 2026-12-27 12:02 | request from 2026-12-27 12:02
+OK   Christmas Time Is Here — Diana Krall | last aired 2026-12-25 12:02 | normal pick now | request now
 OK   Christmas Wrapping — The Waitresses | last aired 2026-12-25 09:12 | normal pick now | request now
 WAIT The Christmas Song (Merry Christmas To You) — Nat King Cole | last aired 2026-12-25 12:58 | normal pick from 2026-12-27 12:58 | request from 2026-12-27 12:58
 WAIT The Christmas Waltz — Norah Jones | last aired 2026-12-25 14:04 | normal pick from 2026-12-28 14:04 | request from 2026-12-28 14:04
