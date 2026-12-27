@@ -1,4 +1,4 @@
-Track status, artists filed under DA (built Sun Dec 27, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, artists filed under DA (built Sun Dec 27, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-22 02:47 | normal pick now | request now
@@ -31,6 +31,7 @@ OK   David Bowie — Changes (Live at the Montreux Jazz Festival, 18th July, 200
 WAIT David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-26 14:56 | normal pick from 2026-12-28 02:56 | request from 2026-12-27 10:56
 OK   David Bowie — Dollar Days | last aired 2026-12-03 13:18 | normal pick now | request now
 OK   David Bowie — Let's Dance (2018 Remaster) | last aired 2026-12-18 01:33 | normal pick now | request now
+WAIT David Bowie — Life on Mars? (2015 Remaster) | last aired 2026-12-27 05:32 | normal pick from 2026-12-28 17:32 | request from 2026-12-28 01:32
 OK   David Bowie — Moonage Daydream (2012 Remaster) | last aired 2026-12-22 18:55 | normal pick now | request now
 OK   David Bowie — Rebel Rebel | last aired 2026-12-19 09:16 | normal pick now | request now
 OK   David Bowie — Slip Away | last aired 2026-12-22 22:10 | normal pick now | request now
