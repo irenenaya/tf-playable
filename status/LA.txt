@@ -1,4 +1,4 @@
-Track status, artists filed under LA (built Sun Dec 27, 7:55 AM PST (15:55 UTC)). Times in UTC.
+Track status, artists filed under LA (built Sun Dec 27, 8:05 AM PST (16:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT La Fenice — Le Chant des oiseaux | last aired 2026-12-27 13:23 | normal pick from 2026-12-29 01:23 | request from 2026-12-28 09:23
@@ -15,7 +15,7 @@ OK   Lana Del Rey — Heroin | last aired 2026-12-13 11:35 | normal pick now | r
 WAIT Lana Del Rey — Salvatore | last aired 2026-12-27 14:45 | normal pick from 2026-12-29 02:45 | request from 2026-12-28 10:45
 OK   Lana Del Rey — Venice Bitch | last aired 2026-12-13 08:24 | normal pick now | request now
 OK   Lana Del Rey — Young And Beautiful | last aired 2026-12-20 15:15 | normal pick now | request now
-OK   Lang Lang — Joe Hisaishi: Spring | last aired 2026-12-20 18:00 | normal pick now | request now
+WAIT Lang Lang — Joe Hisaishi: Spring | last aired 2026-12-27 15:58 | normal pick from 2026-12-29 03:58 | request from 2026-12-28 11:58
 WAIT Laufey — Madwoman | last aired 2026-12-27 06:47 | normal pick from 2026-12-28 18:47 | request from 2026-12-28 02:47
 OK   Laurie Anderson — Sharkey's Day (Album Version) | last aired 2026-11-12 11:48 | normal pick now | request now
 OK   Lauryn Hill — Ex-Factor | last aired 2026-12-24 18:16 | normal pick now | request now
