@@ -1,9 +1,9 @@
-Track status, artists filed under JO (built Sun Dec 27, 3:25 PM PST (23:25 UTC)). Times in UTC.
+Track status, artists filed under JO (built Sun Dec 27, 3:35 PM PST (23:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-26 05:41 | normal pick now | request now
-WAIT Jockstrap — Concrete Over Water | last aired 2026-12-26 11:34 | normal pick from 2026-12-27 23:34 | request now
-OK   Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-12-26 05:01 | normal pick now | request now
+OK   Jockstrap — Concrete Over Water | last aired 2026-12-26 11:34 | normal pick now | request now
+WAIT Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-12-27 23:25 | normal pick from 2026-12-29 11:25 | request from 2026-12-28 19:25
 WAIT Joe Cocker — With A Little Help From My Friends | last aired 2026-12-26 15:40 | normal pick from 2026-12-28 03:40 | request now
 WAIT Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired 2026-12-27 10:15 | normal pick from 2026-12-28 22:15 | request from 2026-12-28 06:15
 WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-12-26 04:00 | normal pick from 2026-12-28 04:00 | request from 2026-12-28 04:00
@@ -38,7 +38,7 @@ OK   John T. Williams — Anything Goes | last aired 2026-12-25 18:57 | normal p
 WAIT John Williams — Theme From Superman (Concert Version) | last aired 2026-12-27 22:18 | normal pick from 2026-12-29 10:18 | request from 2026-12-28 18:18
 WAIT Johnny Cash — Folsom Prison Blues | last aired 2026-12-27 01:18 | normal pick from 2026-12-28 13:18 | request now
 WAIT Johnny Cash — Hurt (Album Version) | last aired 2026-12-26 15:00 | normal pick from 2026-12-28 15:00 | request from 2026-12-28 15:00
-OK   Johnny Cash — Redemption Day (Album Version) | last aired 2026-12-25 05:01 | normal pick now | request now
+WAIT Johnny Cash — Redemption Day (Album Version) | last aired 2026-12-27 23:30 | normal pick from 2026-12-29 11:30 | request from 2026-12-28 19:30
 WAIT Johnny Cash — Ring of Fire | last aired 2026-12-26 17:30 | normal pick from 2026-12-28 05:30 | request now
 OK   Johnny Flynn — Detectorists (Original Soundtrack from the TV Series) | last aired 2026-12-05 05:56 | normal pick now | request now
 OK   Johnny Logan — Hold Me Now (Album Version) | last aired 2026-12-26 10:00 | normal pick now | request now
