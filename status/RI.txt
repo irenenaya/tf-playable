@@ -1,4 +1,4 @@
-Track status, artists filed under RI (built Sat Dec 26, 5:55 PM PST (01:55 UTC Sun)). Times in UTC.
+Track status, artists filed under RI (built Sat Dec 26, 6:05 PM PST (02:05 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ricchi E Poveri — Sarà perché ti amo | last aired 2026-12-21 16:23 | normal pick now | request now
@@ -10,5 +10,5 @@ OK   Rick Astley — Never Gonna Give You Up | last aired 2026-12-05 02:04 | nor
 OK   Rick Springfield — Jessie's Girl | last aired 2026-12-24 00:32 | normal pick now | request now
 WAIT Ride — Vapour Trail | last aired 2026-12-26 03:44 | normal pick from 2026-12-27 15:44 | request now
 OK   Rihanna — Umbrella (Album Version) | last aired 2026-12-05 13:54 | normal pick now | request now
-WAIT Rio Reiser — Für immer und dich (Album Version) | last aired 2026-12-26 06:03 | normal pick from 2026-12-27 18:03 | request from 2026-12-27 02:03
+WAIT Rio Reiser — Für immer und dich (Album Version) | last aired 2026-12-26 06:03 | normal pick from 2026-12-27 18:03 | request now
 WAIT Rival Consoles — Untravel | last aired 2026-12-26 03:49 | normal pick from 2026-12-27 15:49 | request now
