@@ -1,10 +1,10 @@
-Track status, artists filed under TA (built Sun Dec 27, 7:45 AM PST (15:45 UTC)). Times in UTC.
+Track status, artists filed under TA (built Sun Dec 27, 7:55 AM PST (15:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Tabu — Dobra Vila | last aired 2026-12-05 13:25 | normal pick now | request now
 OK   Taeko Onuki — 4:00 A.M. | last aired 2026-12-05 11:11 | normal pick now | request now
 OK   Takako Mamiya — LOVE TRIP | last aired 2026-12-04 14:26 | normal pick now | request now
-OK   Takako Mamiya — Nagisade Dance | last aired 2026-12-05 04:44 | normal pick now | request now
+WAIT Takako Mamiya — Nagisade Dance | last aired 2026-12-27 15:49 | normal pick from 2026-12-29 03:49 | request from 2026-12-28 11:49
 OK   Talk Talk — After The Flood | last aired 2026-12-08 03:15 | normal pick now | request now
 OK   Talk Talk — I Believe in You (1997 Remaster) | last aired 2026-12-04 04:48 | normal pick now | request now
 OK   Talk Talk — Life's What You Make It (1997 Remaster) | last aired 2026-12-23 18:18 | normal pick now | request now
