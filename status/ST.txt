@@ -1,4 +1,4 @@
-Track status, artists filed under ST (built Sat Dec 26, 7:55 PM PST (03:55 UTC Sun)). Times in UTC.
+Track status, artists filed under ST (built Sat Dec 26, 8:05 PM PST (04:05 UTC Sun)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   St Germain — Rose rouge | last aired 2026-12-08 10:27 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT Stardust — Music Sounds Better With You | last aired 2026-12-26 16:32 | n
 WAIT Stars of the Lid — Requiem for Dying Mothers, Pt. 1 | last aired 2026-12-25 07:50 | normal pick from 2026-12-28 07:50 | request from 2026-12-28 07:50
 WAIT Stars of the Lid — Requiem for Dying Mothers, Pt. 2 | last aired 2026-12-26 07:27 | normal pick from 2026-12-28 07:27 | request from 2026-12-28 07:27
 WAIT Stealers Wheel — Stuck In The Middle With You | last aired 2026-12-27 03:03 | normal pick from 2026-12-28 15:03 | request from 2026-12-27 23:03
-WAIT Steely Dan — Almost Gothic (Album Version) | last aired 2026-12-27 01:09 | normal pick from 2026-12-28 13:09 | request from 2026-12-27 21:09
+WAIT Steely Dan — Almost Gothic (Album Version) | last aired 2026-12-27 01:10 | normal pick from 2026-12-28 13:10 | request from 2026-12-27 21:10
 OK   Steely Dan — Babylon Sisters | last aired 2026-12-19 21:21 | normal pick now | request now
 WAIT Steely Dan — Home At Last | last aired 2026-12-26 03:07 | normal pick from 2026-12-28 03:07 | request from 2026-12-28 03:07
 WAIT Steely Dan — Jack of Speed (Album Version) | last aired 2026-12-26 22:26 | normal pick from 2026-12-28 10:26 | request from 2026-12-27 18:26
@@ -26,7 +26,7 @@ OK   Stevie Wonder — Happy Birthday | last aired 2026-12-25 10:18 | normal pic
 WAIT Stevie Wonder — Higher Ground (Album Version) | last aired 2026-12-25 10:34 | normal pick from 2026-12-28 10:34 | request from 2026-12-28 10:34
 WAIT Stevie Wonder — I Wish | last aired 2026-12-26 14:37 | normal pick from 2026-12-28 14:37 | request from 2026-12-28 14:37
 WAIT Stevie Wonder — Isn't She Lovely | last aired 2026-12-25 08:15 | normal pick from 2026-12-27 08:15 | request from 2026-12-27 08:15
-WAIT Stevie Wonder — Living For The City (Album Version) | last aired 2026-12-27 02:08 | normal pick from 2026-12-28 14:08 | request from 2026-12-27 22:08
+WAIT Stevie Wonder — Living For The City (Album Version) | last aired 2026-12-27 02:09 | normal pick from 2026-12-28 14:09 | request from 2026-12-27 22:09
 WAIT Stevie Wonder — Master Blaster (Jammin') | last aired 2026-12-26 17:05 | normal pick from 2026-12-28 05:05 | request from 2026-12-27 13:05
 WAIT Stevie Wonder — Sir Duke | last aired 2026-12-25 08:33 | normal pick from 2026-12-27 08:33 | request from 2026-12-27 08:33
 OK   Stevie Wonder — Summer Soft | last aired 2026-12-24 18:27 | normal pick now | request now
