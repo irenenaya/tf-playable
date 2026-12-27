@@ -1,8 +1,8 @@
-Track status, song titles filed under AM (built Sun Dec 27, 7:05 AM PST (15:05 UTC)). Times in UTC.
+Track status, song titles filed under AM (built Sun Dec 27, 7:15 AM PST (15:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT A Minha Menina — Os Mutantes | last aired 2026-12-26 19:28 | normal pick from 2026-12-28 07:28 | request from 2026-12-27 15:28
-OK   Am Fenster — City | last aired 2026-12-07 02:01 | normal pick now | request now
+WAIT Am Fenster — City | last aired 2026-12-27 15:10 | normal pick from 2026-12-29 03:10 | request from 2026-12-28 11:10
 OK   Amar pelos Dois — Salvador Sobral | last aired 2026-12-05 20:17 | normal pick now | request now
 OK   Amaze Amaze Amaze (Life on Erid) (from "Project Hail Mary") — Daniel Pemberton | last aired 2026-12-05 23:07 | normal pick now | request now
 OK   Amazing Grace — The Blind Boys Of Alabama | last aired 2026-12-24 17:14 | normal pick now | request now
