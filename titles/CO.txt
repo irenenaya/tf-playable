@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Sun Dec 27, 8:15 AM PST (16:15 UTC)). Times in UTC.
+Track status, song titles filed under CO (built Sun Dec 27, 8:25 AM PST (16:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Coat of Many Colors — Dolly Parton | last aired 2026-12-24 16:43 | normal pick now | request now
@@ -32,4 +32,4 @@ OK   Court And Spark — Herbie Hancock | last aired 2026-12-24 21:44 | normal p
 OK   Cowboy Nudes — Geese | last aired 2026-11-08 03:17 | normal pick now | request now
 OK   Coyote Dance — Robbie Robertson | last aired 2026-12-15 23:40 | normal pick now | request now
 OK   The Code — Nemo | last aired 2026-12-21 17:57 | normal pick now | request now
-OK   The Colour Of Spring — Mark Hollis | last aired 2026-12-03 13:52 | normal pick now | request now
+WAIT The Colour Of Spring — Mark Hollis | last aired 2026-12-27 16:21 | normal pick from 2026-12-29 04:21 | request from 2026-12-28 12:21
