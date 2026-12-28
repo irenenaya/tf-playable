@@ -1,4 +1,4 @@
-Track status, artists filed under RO (built Sun Dec 27, 11:55 PM PST (07:55 UTC Mon)). Times in UTC.
+Track status, artists filed under RO (built Mon Dec 28, 12:05 AM PST (08:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Robbie Dupree — Steal Away | last aired 2026-12-05 01:23 | normal pick now | request now
@@ -27,6 +27,6 @@ OK   Rozen — Voice of NO Return | last aired 2026-12-09 02:05 | normal pick no
 OK   Róisín Murphy — Murphy's Law (Album Version) | last aired 2026-12-26 09:15 | normal pick now | request now
 OK   Röyksopp — Eple | last aired 2026-12-25 03:13 | normal pick now | request now
 WAIT The Rolling Stones — Paint It, Black | last aired 2026-12-27 05:12 | normal pick from 2026-12-28 17:12 | request now
-WAIT The Rolling Stones — Street Fighting Man | last aired 2026-12-26 20:03 | normal pick from 2026-12-28 08:03 | request now
+OK   The Rolling Stones — Street Fighting Man | last aired 2026-12-26 20:03 | normal pick now | request now
 OK   The Rolling Stones — Sweet Sounds Of Heaven | last aired 2026-12-09 00:09 | normal pick now | request now
 WAIT The Rolling Stones — You Can't Always Get What You Want | last aired 2026-12-28 01:24 | normal pick from 2026-12-29 13:24 | request from 2026-12-28 21:24
