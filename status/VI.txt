@@ -1,4 +1,4 @@
-Track status, artists filed under VI (built Mon Dec 28, 4:55 AM PST (12:55 UTC)). Times in UTC.
+Track status, artists filed under VI (built Mon Dec 28, 5:05 AM PST (13:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Vicente Fernández — El Rey | last aired 2026-12-21 09:15 | normal pick now | request now
@@ -9,4 +9,4 @@ OK   Vince Guaraldi Trio — Skating (Remastered 2012) | last aired 2026-12-25 0
 OK   Vinicius Cantuaria — Lua e Estrela | last aired 2026-12-25 06:16 | normal pick now | request now
 OK   Virus — Imágenes Paganas | last aired 2026-11-23 02:25 | normal pick now | request now
 OK   Visage — Fade To Grey | last aired 2026-12-01 23:37 | normal pick now | request now
-WAIT Vitamin String Quartet — Kiss From a Rose | last aired 2026-12-27 16:58 | normal pick from 2026-12-29 04:58 | request from 2026-12-28 12:58
+WAIT Vitamin String Quartet — Kiss From a Rose | last aired 2026-12-27 16:58 | normal pick from 2026-12-29 04:58 | request now
