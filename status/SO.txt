@@ -1,4 +1,4 @@
-Track status, artists filed under SO (built Mon Dec 28, 3:15 PM PST (23:15 UTC)). Times in UTC.
+Track status, artists filed under SO (built Mon Dec 28, 3:25 PM PST (23:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Soda Stereo — De Música Ligera (Remasterizado 2007) | last aired 2026-12-26 19:11 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT Solange — Cranes in the Sky | last aired 2026-12-27 13:35 | normal pick f
 OK   Solarstone — Evensong | last aired 2026-12-07 14:25 | normal pick now | request now
 OK   Solisti e Orchestre del Cinema Italiano — L'uomo dell'armonica | last aired 2026-12-07 17:29 | normal pick now | request now
 OK   Sons Of Apollo — Desolate July | last aired 2026-11-28 12:57 | normal pick now | request now
-OK   Sophie Hunger — Le vent nous portera | last aired 2026-12-07 12:46 | normal pick now | request now
+WAIT Sophie Hunger — Le vent nous portera | last aired 2026-12-28 23:15 | normal pick from 2026-12-30 11:15 | request from 2026-12-29 19:15
 OK   Sophie Hunger — Shape | last aired 2026-12-05 02:00 | normal pick now | request now
 OK   Sophie Hunger — Supermoon | last aired 2026-12-26 04:53 | normal pick now | request now
 OK   Soul Coughing — Screenwriter's Blues | last aired 2026-12-17 16:01 | normal pick now | request now
