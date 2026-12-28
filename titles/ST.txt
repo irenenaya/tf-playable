@@ -1,10 +1,10 @@
-Track status, song titles filed under ST (built Sun Dec 27, 5:35 PM PST (01:35 UTC Mon)). Times in UTC.
+Track status, song titles filed under ST (built Sun Dec 27, 5:45 PM PST (01:45 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT S.T.A.Y. — Hans Zimmer | last aired 2026-12-27 03:53 | normal pick from 2026-12-28 15:53 | request now
 OK   St. James Infirmary — Jim James | last aired 2026-12-24 02:55 | normal pick now | request now
 OK   Stacy's Mom — Fountains Of Wayne | last aired 2026-12-05 13:10 | normal pick now | request now
-WAIT Stairway to Heaven (Remaster) — Led Zeppelin | last aired 2026-12-27 05:44 | normal pick from 2026-12-28 17:44 | request from 2026-12-28 01:44
+WAIT Stairway to Heaven (Remaster) — Led Zeppelin | last aired 2026-12-27 05:44 | normal pick from 2026-12-28 17:44 | request now
 WAIT Stand By Me — Ben E. King | last aired 2026-12-26 15:37 | normal pick from 2026-12-28 15:37 | request from 2026-12-28 15:37
 OK   Stand By Your Man (Album Version) — Tammy Wynette | last aired 2026-12-02 14:12 | normal pick now | request now
 OK   Star Fruit Surf Rider (Damon Albarn Remix) — Cornelius | last aired 2026-11-24 22:32 | normal pick now | request now
@@ -33,7 +33,7 @@ OK   Strange — Patsy Cline | last aired 2026-11-27 14:36 | normal pick now | r
 OK   Stranger in Moscow — Michael Jackson | last aired 2026-12-16 17:46 | normal pick now | request now
 OK   Stranger On The Shore — Acker Bilk | last aired 2026-12-26 02:20 | normal pick now | request now
 OK   Stratosfear (Digital Remastered) — Tangerine Dream | last aired 2026-12-09 07:38 | normal pick now | request now
-WAIT Strawberry Fields Forever — The Beatles | last aired 2026-12-26 13:42 | normal pick from 2026-12-28 01:42 | request now
+OK   Strawberry Fields Forever — The Beatles | last aired 2026-12-26 13:42 | normal pick now | request now
 WAIT Strawberry Letter 23 (Album Version) — The Brothers Johnson | last aired 2026-12-27 14:50 | normal pick from 2026-12-29 02:50 | request from 2026-12-28 10:50
 WAIT Street Fighting Man — The Rolling Stones | last aired 2026-12-26 20:03 | normal pick from 2026-12-28 08:03 | request now
 OK   Street Lights — Josh Rouse | last aired 2026-12-24 23:54 | normal pick now | request now
