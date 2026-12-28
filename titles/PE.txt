@@ -1,9 +1,9 @@
-Track status, song titles filed under PE (built Mon Dec 28, 9:55 AM PST (17:55 UTC)). Times in UTC.
+Track status, song titles filed under PE (built Mon Dec 28, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   pe$o$ — Evan Fong | last aired 2026-11-23 14:28 | normal pick now | request now
 OK   Peace — Horace Silver Quintet | last aired 2026-12-17 05:31 | normal pick now | request now
-WAIT Peace Piece (Album Version) — Bill Evans | last aired 2026-12-28 14:41 | normal pick from 2026-12-31 14:41 | request from 2026-12-31 14:41
+WAIT Peace Piece (Album Version) — Bill Evans | last aired 2026-12-28 14:41 | normal pick from 2027-01-01 14:41 | request from 2027-01-01 14:41
 OK   Peg — Steely Dan | last aired 2026-12-19 20:54 | normal pick now | request now
 OK   Penelope's Song The Odyssey — Celtic Siren Noreen | last aired 2026-12-20 06:54 | normal pick now | request now
 WAIT People Everywhere ii — Khruangbin | last aired 2026-12-28 04:35 | normal pick from 2026-12-29 16:35 | request from 2026-12-29 00:35
@@ -15,5 +15,5 @@ OK   Perfect — Ed Sheeran | last aired 2026-12-08 16:36 | normal pick now | re
 WAIT Perfekte Welle — Juli | last aired 2026-12-28 15:02 | normal pick from 2026-12-30 03:02 | request from 2026-12-29 11:02
 OK   Perform This Way (Parody of "Born This Way" by Lady Gaga) — Weird Al Yankovic | last aired 2026-11-09 21:52 | normal pick now | request now
 WAIT Perhaps You'll Wonder Why (The Paris Sessions) — Melody Gardot | last aired 2026-12-27 08:14 | normal pick from 2026-12-29 08:14 | request from 2026-12-29 08:14
-WAIT Perpetuum Mobile — Penguin Cafe Orchestra | last aired 2026-12-28 17:16 | normal pick from 2026-12-30 05:16 | request from 2026-12-29 13:16
+WAIT Perpetuum Mobile — Penguin Cafe Orchestra | last aired 2026-12-28 17:17 | normal pick from 2026-12-30 17:17 | request from 2026-12-30 17:17
 WAIT Petit pays — Cesária Evora | last aired 2026-12-26 19:15 | normal pick from 2026-12-29 19:15 | request from 2026-12-29 19:15
