@@ -1,8 +1,8 @@
-Track status, song titles filed under SW (built Mon Dec 28, 4:45 AM PST (12:45 UTC)). Times in UTC.
+Track status, song titles filed under SW (built Mon Dec 28, 4:55 AM PST (12:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Swan Lake Suite, Op. 20a - Tchaikovsky: Swan Lake Suite, Op. 20a: I. Scene "Swan Theme". Moderato — Mstislav Rostropovich | last aired 2026-12-27 20:14 | normal pick from 2026-12-29 08:14 | request from 2026-12-28 16:14
-OK   Sweet Caroline — Neil Diamond | last aired 2026-12-20 00:43 | normal pick now | request now
+WAIT Sweet Caroline — Neil Diamond | last aired 2026-12-28 12:47 | normal pick from 2026-12-30 00:47 | request from 2026-12-29 08:47
 WAIT Sweet Child O' Mine — Guns N' Roses | last aired 2026-12-28 03:16 | normal pick from 2026-12-29 15:16 | request from 2026-12-28 23:16
 OK   Sweet Dreams (Are Made of This) [2018 Remastered] — Eurythmics, Annie Lennox, Dave Stewart | last aired 2026-12-18 01:30 | normal pick now | request now
 OK   Sweet Jane (Full Length Version; 2015 Remaster) — The Velvet Underground | last aired 2026-12-09 00:53 | normal pick now | request now
@@ -11,7 +11,7 @@ WAIT Sweet Jane — Cowboy Junkies | last aired 2026-12-27 20:56 | normal pick f
 OK   Sweet Little Mountain Bird — The Ray Charles Singers | last aired 2026-12-22 13:05 | normal pick now | request now
 WAIT Sweet Love — Anita Baker | last aired 2026-12-27 14:16 | normal pick from 2026-12-29 14:16 | request from 2026-12-29 14:16
 OK   Sweet Sounds Of Heaven — The Rolling Stones | last aired 2026-12-09 00:09 | normal pick now | request now
-OK   Sweet Surrender (Album Version) — Sarah McLachlan | last aired 2026-12-23 08:48 | normal pick now | request now
+WAIT Sweet Surrender (Album Version) — Sarah McLachlan | last aired 2026-12-28 12:50 | normal pick from 2026-12-30 00:50 | request from 2026-12-29 08:50
 OK   Sweet Transvestite — Tim Curry | last aired 2026-12-23 04:02 | normal pick now | request now
 OK   Switched-on Wendy — Luca Di Sabatino | last aired 2026-12-04 18:14 | normal pick now | request now
 OK   The Sweetest Taboo (Remastered Version) — Sade | last aired 2026-12-16 15:18 | normal pick now | request now
