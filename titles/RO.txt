@@ -1,4 +1,4 @@
-Track status, song titles filed under RO (built Sun Dec 27, 7:05 PM PST (03:05 UTC Mon)). Times in UTC.
+Track status, song titles filed under RO (built Sun Dec 27, 7:15 PM PST (03:15 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   'Round Midnight (Remastered 2013) — Thelonious Monk | last aired 2026-12-24 01:46 | normal pick now | request now
@@ -21,5 +21,5 @@ OK   Roots Bloody Roots (2017 Remaster) — Sepultura | last aired 2026-12-03 16
 OK   Rosanna (Album Version) — Toto | last aired 2026-12-24 00:26 | normal pick now | request now
 WAIT Rose rouge — St Germain | last aired 2026-12-27 16:48 | normal pick from 2026-12-29 04:48 | request from 2026-12-28 12:48
 WAIT Route 66 (Nightbird) — Eva Cassidy | last aired 2026-12-27 23:51 | normal pick from 2026-12-29 11:51 | request from 2026-12-28 19:51
-OK   Roxanne (Remastered 2003) — The Police | last aired 2026-12-04 15:38 | normal pick now | request now
+WAIT Roxanne (Remastered 2003) — The Police | last aired 2026-12-28 03:05 | normal pick from 2026-12-29 15:05 | request from 2026-12-28 23:05
 OK   Roygbiv — Boards of Canada | last aired 2026-12-20 10:09 | normal pick now | request now
