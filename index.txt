@@ -1,4 +1,4 @@
-THINKING FREQUENCIES — PLAYLIST HELPER (built Mon Dec 28, 8:05 AM PST (16:05 UTC))
+THINKING FREQUENCIES — PLAYLIST HELPER (built Mon Dec 28, 8:15 AM PST (16:15 UTC))
 
 playable.txt : 50 tracks you can play right now.
 
@@ -14,8 +14,8 @@ Know the song but not the artist? Same rule on the TITLE, in the titles folder:
   (Sittin' On) The Dock of the Bay -> titles/SI.txt   All versions/covers of a song sit together.
 
 CRATE DIGS: songs that haven't aired in a while, longest silent first (all fine to play now):
-  90+ days (or never): silent/90d-1.txt (19 songs)
-  60-89 days: silent/60d-1.txt (37 songs)
+  90+ days (or never): silent/90d-1.txt (20 songs)
+  60-89 days: silent/60d-1.txt (36 songs)
   30-59 days: silent/30d-1.txt to silent/30d-3.txt (167 songs)
   14-29 days: silent/14d-1.txt to silent/14d-12.txt (680 songs)
 
