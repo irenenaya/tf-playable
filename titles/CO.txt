@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Mon Dec 28, 12:05 AM PST (08:05 UTC)). Times in UTC.
+Track status, song titles filed under CO (built Mon Dec 28, 12:15 AM PST (08:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Coat of Many Colors — Dolly Parton | last aired 2026-12-24 16:43 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Colorful Array — Neuro-sama | last aired 2026-11-22 16:20 | normal pick n
 OK   Come On Get Higher — Matt Nathanson | last aired 2026-11-27 22:51 | normal pick now | request now
 OK   Come Tomorrow (Duet With Barry Gibb (Album Version)) — Various Interprets | last aired 2026-10-26 03:00 | normal pick now | request now
 OK   Comfortably Numb — Pink Floyd | last aired 2026-12-15 16:53 | normal pick now | request now
-OK   Coming Back to Life — Pink Floyd | last aired 2026-12-12 23:27 | normal pick now | request now
+WAIT Coming Back to Life — Pink Floyd | last aired 2026-12-28 08:04 | normal pick from 2026-12-29 20:04 | request from 2026-12-29 04:04
 OK   Coming Down from Love — Bobby Caldwell | last aired 2026-12-17 14:53 | normal pick now | request now
 WAIT Coming Home — Leon Bridges | last aired 2026-12-28 02:08 | normal pick from 2026-12-31 02:08 | request from 2026-12-31 02:08
 OK   Common People (Full Length Version; Album Version) — Pulp | last aired 2026-12-07 05:02 | normal pick now | request now
