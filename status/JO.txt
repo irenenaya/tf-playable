@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Sun Dec 27, 7:55 PM PST (03:55 UTC Mon)). Times in UTC.
+Track status, artists filed under JO (built Sun Dec 27, 8:05 PM PST (04:05 UTC Mon)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-26 05:41 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Jockstrap — Concrete Over Water | last aired 2026-12-26 11:34 | normal pi
 WAIT Joe Cocker — The Letter (Live At The Fillmore East/1970) | last aired 2026-12-27 23:25 | normal pick from 2026-12-29 11:25 | request from 2026-12-28 19:25
 OK   Joe Cocker — With A Little Help From My Friends | last aired 2026-12-26 15:40 | normal pick now | request now
 WAIT Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired 2026-12-27 10:15 | normal pick from 2026-12-28 22:15 | request from 2026-12-28 06:15
-WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-12-26 04:00 | normal pick from 2026-12-28 04:00 | request from 2026-12-28 04:00
+OK   Joe Hisaishi — a Wish to the Moon | last aired 2026-12-26 04:00 | normal pick now | request now
 WAIT Joe Hisaishi — Asian Dream Song | last aired 2026-12-27 07:44 | normal pick from 2026-12-28 19:44 | request now
 OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-12-26 02:24 | normal pick now | request now
 WAIT Joe Hisaishi — Departures (from 'Departures') | last aired 2026-12-27 18:12 | normal pick from 2026-12-29 18:12 | request from 2026-12-29 18:12
@@ -17,7 +17,7 @@ OK   Joe Hisaishi — Ponyo's Sisters Lend a Hand - A Song for Mothers and the S
 OK   Joe Hisaishi — Summer (from 'Kikujiro') | last aired 2026-12-21 06:38 | normal pick now | request now
 OK   Joe Hisaishi — Symphonic Suite “Princess Mononoke”2021 : V. Mononoke Hime (Live) | last aired 2026-12-17 08:53 | normal pick now | request now
 OK   Joe Hisaishi — The Path of the Wind (from 'My Neighbor Totoro') | last aired 2026-12-25 13:06 | normal pick now | request now
-WAIT Joe Hisaishi — アシタカとサン (from 'Princess Mononoke') | last aired 2026-12-27 07:56 | normal pick from 2026-12-28 19:56 | request from 2026-12-28 03:56
+WAIT Joe Hisaishi — アシタカとサン (from 'Princess Mononoke') | last aired 2026-12-27 07:56 | normal pick from 2026-12-28 19:56 | request now
 OK   Joel Pott — Chances | last aired 2026-10-26 11:28 | normal pick now | request now
 WAIT Johann Johannsson — Flight From The City - Jóhannsson: Flight from the City | last aired 2026-12-27 07:28 | normal pick from 2026-12-29 07:28 | request from 2026-12-29 07:28
 OK   John Carpenter — Halloween Theme | last aired 2026-12-09 04:43 | normal pick now | request now
