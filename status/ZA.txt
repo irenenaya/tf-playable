@@ -1,5 +1,5 @@
-Track status, artists filed under ZA (built Tue Dec 29, 2:15 PM PST (22:15 UTC)). Times in UTC.
+Track status, artists filed under ZA (built Tue Dec 29, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Zaz — Champs-Elysées | last aired 2026-12-28 18:24 | normal pick from 2026-12-30 18:24 | request from 2026-12-30 18:24
-OK   Zaz — Sous le ciel de Paris | last aired 2026-12-27 15:18 | normal pick now | request now
+WAIT Zaz — Sous le ciel de Paris | last aired 2026-12-29 22:12 | normal pick from 2026-12-31 10:12 | request from 2026-12-30 18:12
