@@ -1,4 +1,4 @@
-Track status, artists filed under NI (built Mon Dec 28, 6:25 PM PST (02:25 UTC Tue)). Times in UTC.
+Track status, artists filed under NI (built Mon Dec 28, 6:35 PM PST (02:35 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Nick Cave & The Bad Seeds — (I'll Love You) Till The End Of The World | last aired 2026-12-23 17:55 | normal pick now | request now
@@ -15,7 +15,7 @@ WAIT Nils Frahm — Familiar | last aired 2026-12-27 11:57 | normal pick from 20
 WAIT Nils Frahm — Says | last aired 2026-12-28 10:36 | normal pick from 2026-12-31 10:36 | request from 2026-12-31 10:36
 WAIT Nina Simone — Feeling Good | last aired 2026-12-28 18:58 | normal pick from 2026-12-31 18:58 | request from 2026-12-31 18:58
 OK   Nina Simone — Mood Indigo (G-Swing Featuring Ludovic Allen Remix) | last aired 2026-11-30 18:11 | normal pick now | request now
-OK   Nina Simone — Wild Is The Wind | last aired 2026-12-24 16:32 | normal pick now | request now
+WAIT Nina Simone — Wild Is The Wind | last aired 2026-12-29 02:28 | normal pick from 2027-01-01 02:28 | request from 2027-01-01 02:28
 OK   Nine Inch Nails — Heresy (Nine Inch Noize Version) | last aired 2026-11-23 02:40 | normal pick now | request now
 OK   Nine Inch Nails — Hurt | last aired 2026-12-18 03:47 | normal pick now | request now
 OK   Nine Inch Nails — Less Than | last aired 2026-11-26 15:06 | normal pick now | request now
