@@ -1,4 +1,4 @@
-Track status, song titles filed under YO (built Tue Dec 29, 10:05 AM PST (18:05 UTC)). Times in UTC.
+Track status, song titles filed under YO (built Tue Dec 29, 10:15 AM PST (18:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   You and I — Papooz | last aired 2026-12-05 03:17 | normal pick now | request now
@@ -26,4 +26,4 @@ OK   Your Latest Trick — Dire Straits | last aired 2026-12-25 00:41 | normal p
 OK   Your Love Is King — Serge Clivio | last aired 2026-10-21 15:15 | normal pick now | request now
 OK   Your Mrs — JAY1 | last aired 2026-11-19 08:48 | normal pick now | request now
 OK   Your Neighborhood Spaceman — Peeping Tom | last aired 2026-12-24 03:37 | normal pick now | request now
-WAIT Yours Truly, 2095 — Electric Light Orchestra | last aired 2026-12-28 22:14 | normal pick from 2026-12-30 10:14 | request from 2026-12-29 18:14
+WAIT Yours Truly, 2095 — Electric Light Orchestra | last aired 2026-12-28 22:14 | normal pick from 2026-12-30 10:14 | request now
