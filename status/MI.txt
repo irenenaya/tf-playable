@@ -1,4 +1,4 @@
-Track status, artists filed under MI (built Mon Dec 28, 6:15 PM PST (02:15 UTC Tue)). Times in UTC.
+Track status, artists filed under MI (built Mon Dec 28, 6:25 PM PST (02:25 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mica Levi — Love | last aired 2026-12-06 21:10 | normal pick now | request now
@@ -21,7 +21,7 @@ OK   Mike Oldfield — Moonlight Shadow | last aired 2026-12-26 04:49 | normal p
 WAIT Mikis Theodorakis — Zorba the Greek: Zorba's Dance | last aired 2026-12-28 23:33 | normal pick from 2026-12-30 11:33 | request from 2026-12-29 19:33
 WAIT Miles Davis — Blue in Green | last aired 2026-12-27 16:02 | normal pick from 2026-12-30 16:02 | request from 2026-12-30 16:02
 WAIT Miles Davis — Flamenco Sketches | last aired 2026-12-27 21:03 | normal pick from 2026-12-29 21:03 | request from 2026-12-29 21:03
-OK   Miles Davis — So What | last aired 2026-12-24 11:04 | normal pick now | request now
+WAIT Miles Davis — So What | last aired 2026-12-29 02:18 | normal pick from 2026-12-31 02:18 | request from 2026-12-31 02:18
 OK   Miley Cyrus — Flowers | last aired 2026-12-04 12:02 | normal pick now | request now
 OK   Miley Cyrus — Party In The U.S.A. | last aired 2026-12-04 04:27 | normal pick now | request now
 OK   Milt Jackson — Bag's New Groove | last aired 2026-12-09 14:19 | normal pick now | request now
