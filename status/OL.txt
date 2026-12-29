@@ -1,4 +1,4 @@
-Track status, artists filed under OL (built Tue Dec 29, 10:55 AM PST (18:55 UTC)). Times in UTC.
+Track status, artists filed under OL (built Tue Dec 29, 11:05 AM PST (19:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Olatunji — Akiwowo (Chant to the Trainman) | last aired 2026-12-29 10:14 | normal pick from 2026-12-30 22:14 | request from 2026-12-30 06:14
@@ -8,4 +8,4 @@ OK   Olivia Foa'i — Aulelei | last aired 2026-12-17 09:15 | normal pick now | 
 OK   Olivia Rodrigo — the cure | last aired 2026-11-21 23:05 | normal pick now | request now
 OK   Olivia Rodrigo — vampire | last aired 2026-12-03 23:07 | normal pick now | request now
 WAIT Ólafur Arnalds — Near Light | last aired 2026-12-29 18:19 | normal pick from 2027-01-01 18:19 | request from 2027-01-01 18:19
-OK   Ólafur Arnalds — saman | last aired 2026-12-27 18:43 | normal pick now | request now
+WAIT Ólafur Arnalds — saman | last aired 2026-12-29 18:53 | normal pick from 2026-12-31 18:53 | request from 2026-12-31 18:53
