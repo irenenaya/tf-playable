@@ -1,7 +1,7 @@
-Track status, artists filed under PE (built Tue Dec 29, 9:05 AM PST (17:05 UTC)). Times in UTC.
+Track status, artists filed under PE (built Tue Dec 29, 9:15 AM PST (17:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Pearl Jam — Yellow Ledbetter | last aired 2026-12-07 23:44 | normal pick now | request now
+WAIT Pearl Jam — Yellow Ledbetter | last aired 2026-12-29 17:10 | normal pick from 2026-12-31 05:10 | request from 2026-12-30 13:10
 OK   Pebe Sebert — City's Burning | last aired 2026-11-18 17:39 | normal pick now | request now
 OK   Pedro Infante — Amorcito corazón | last aired 2026-12-21 09:12 | normal pick now | request now
 OK   Peeping Tom — Your Neighborhood Spaceman | last aired 2026-12-24 03:37 | normal pick now | request now
