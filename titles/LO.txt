@@ -1,4 +1,4 @@
-Track status, song titles filed under LO (built Tue Dec 29, 1:25 PM PST (21:25 UTC)). Times in UTC.
+Track status, song titles filed under LO (built Tue Dec 29, 1:35 PM PST (21:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L-O-V-E — Nat King Cole | last aired 2026-12-24 13:24 | normal pick now | request now
@@ -9,7 +9,7 @@ WAIT London Calling — The Clash | last aired 2026-12-28 18:39 | normal pick fr
 OK   Lonely in the Future — The Strokes | last aired 2026-12-12 19:32 | normal pick now | request now
 WAIT Long Time Running — The Tragically Hip | last aired 2026-12-28 22:36 | normal pick from 2026-12-30 10:36 | request now
 WAIT Longing — Nusrat Fateh Ali Khan | last aired 2026-12-28 10:29 | normal pick from 2026-12-29 22:29 | request now
-OK   Loser — Beck | last aired 2026-12-26 22:22 | normal pick now | request now
+WAIT Loser — Beck | last aired 2026-12-29 21:29 | normal pick from 2026-12-31 09:29 | request from 2026-12-30 17:29
 OK   Losing Faith — Tom Konkle | last aired 2026-12-08 00:55 | normal pick now | request now
 WAIT Lost Coastlines — Okkervil River | last aired 2026-12-28 13:32 | normal pick from 2026-12-30 01:32 | request now
 OK   Lost in Music (1995 Remaster) (LP Version) — Sister Sledge | last aired 2026-12-27 03:59 | normal pick now | request now
