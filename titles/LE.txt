@@ -1,4 +1,4 @@
-Track status, song titles filed under LE (built Mon Dec 28, 5:35 PM PST (01:35 UTC Tue)). Times in UTC.
+Track status, song titles filed under LE (built Mon Dec 28, 5:45 PM PST (01:45 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Le Chant des oiseaux — La Fenice | last aired 2026-12-27 13:24 | normal pick now | request now
@@ -22,6 +22,6 @@ OK   Let's Dance (2018 Remaster) — David Bowie | last aired 2026-12-18 01:33 |
 OK   Let's Get It On — Marvin Gaye | last aired 2026-12-19 23:47 | normal pick now | request now
 WAIT Let's Groove (Album Version) — Earth, Wind & Fire | last aired 2026-12-27 04:38 | normal pick from 2026-12-29 04:38 | request from 2026-12-29 04:38
 WAIT Let's Stay Together — Al Green | last aired 2026-12-27 02:01 | normal pick from 2026-12-30 02:01 | request from 2026-12-30 02:01
-OK   The Ledge — Fleetwood Mac | last aired 2026-12-07 02:21 | normal pick now | request now
+WAIT The Ledge — Fleetwood Mac | last aired 2026-12-29 01:32 | normal pick from 2026-12-30 13:32 | request from 2026-12-29 21:32
 WAIT The Less I Know The Better — Tame Impala | last aired 2026-12-27 05:59 | normal pick from 2026-12-29 05:59 | request from 2026-12-29 05:59
 WAIT The Letter (Live At The Fillmore East/1970) — Joe Cocker | last aired 2026-12-27 23:25 | normal pick from 2026-12-29 11:25 | request now

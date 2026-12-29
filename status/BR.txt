@@ -1,10 +1,10 @@
-Track status, artists filed under BR (built Mon Dec 28, 5:35 PM PST (01:35 UTC Tue)). Times in UTC.
+Track status, artists filed under BR (built Mon Dec 28, 5:45 PM PST (01:45 UTC Tue)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Brainstory — Mnemophobia | last aired 2026-12-01 18:27 | normal pick now | request now
 OK   Brandi Carlile — The Joke | last aired 2026-12-19 18:41 | normal pick now | request now
 OK   Breakbot — Baby I'm Yours | last aired 2026-12-08 22:23 | normal pick now | request now
-WAIT Breakestra — Back At The Boathouse | last aired 2026-12-27 13:39 | normal pick from 2026-12-29 01:39 | request now
+OK   Breakestra — Back At The Boathouse | last aired 2026-12-27 13:39 | normal pick now | request now
 OK   Brenda Lee — Rockin' Around The Christmas Tree | last aired 2026-12-25 11:01 | normal pick now | request now
 WAIT Brian Eno — An Ending (Ascent) (Remastered 2019) | last aired 2026-12-27 06:56 | normal pick from 2026-12-29 06:56 | request from 2026-12-29 06:56
 WAIT Brian Eno — Capsule | last aired 2026-12-27 22:52 | normal pick from 2026-12-29 22:52 | request from 2026-12-29 22:52
@@ -20,7 +20,7 @@ WAIT Bruce Springsteen — Born to Run | last aired 2026-12-28 03:53 | normal pi
 OK   Bruce Springsteen — No Surrender | last aired 2026-12-25 05:22 | normal pick now | request now
 OK   Bruce Springsteen — Streets of Philadelphia (Single Edit) | last aired 2026-12-27 03:45 | normal pick now | request now
 OK   Bruce Springsteen — The River | last aired 2026-12-26 02:52 | normal pick now | request now
-OK   Bruce Springsteen — Thunder Road | last aired 2026-12-24 10:49 | normal pick now | request now
+WAIT Bruce Springsteen — Thunder Road | last aired 2026-12-29 01:38 | normal pick from 2026-12-31 01:38 | request from 2026-12-31 01:38
 OK   Bruno Battisti D'Amario — Omaggio a giuliani | last aired 2026-11-26 07:00 | normal pick now | request now
 OK   Bruno Mars — Gorilla | last aired 2026-12-18 21:14 | normal pick now | request now
 OK   Bruno Mars — I Just Might | last aired 2026-12-18 20:52 | normal pick now | request now
