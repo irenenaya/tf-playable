@@ -1,4 +1,4 @@
-Track status, song titles filed under SO (built Tue Dec 29, 8:05 AM PST (16:05 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Tue Dec 29, 8:15 AM PST (16:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT So Long, Marianne — Leonard Cohen | last aired 2026-12-28 05:40 | normal 
 OK   So Real — Jeff Buckley | last aired 2026-11-16 15:40 | normal pick now | request now
 WAIT So What — Miles Davis | last aired 2026-12-29 02:19 | normal pick from 2026-12-31 02:19 | request from 2026-12-31 02:19
 OK   So What — P!nk | last aired 2026-12-02 06:18 | normal pick now | request now
-WAIT Sodade — Cesária Evora | last aired 2026-12-27 18:58 | normal pick from 2026-12-29 18:58 | request from 2026-12-29 18:58
+WAIT Sodade — Cesária Evora | last aired 2026-12-29 16:03 | normal pick from 2026-12-31 16:03 | request from 2026-12-31 16:03
 OK   Solidarity Forever — Pete Seeger | last aired 2026-12-01 22:55 | normal pick now | request now
 OK   Solitude — Geoffrey Oryema | last aired 2026-12-05 00:42 | normal pick now | request now
 WAIT Some Place We Called Home — Piotr Musial | last aired 2026-12-28 08:11 | normal pick from 2026-12-29 20:11 | request now
@@ -28,7 +28,7 @@ OK   Souk Eye — Gorillaz | last aired 2026-12-01 00:41 | normal pick now | req
 WAIT Soukora — Ali Farka Touré | last aired 2026-12-28 18:04 | normal pick from 2026-12-30 18:04 | request from 2026-12-30 18:04
 OK   Sound and Vision (2017 Remaster) — David Bowie | last aired 2026-12-25 12:26 | normal pick now | request now
 OK   Soundtrack to Me and You — Swan Dive | last aired 2026-12-05 01:15 | normal pick now | request now
-WAIT Sour Flower — Lianne La Havas | last aired 2026-12-27 16:14 | normal pick from 2026-12-29 16:14 | request from 2026-12-29 16:14
+OK   Sour Flower — Lianne La Havas | last aired 2026-12-27 16:14 | normal pick now | request now
 OK   Sour Times — Portishead | last aired 2026-12-26 16:23 | normal pick now | request now
 OK   Sous le ciel de Paris — Zaz | last aired 2026-12-27 15:18 | normal pick now | request now
 OK   The Song Of Solomon (2018 Remaster) — Kate Bush | last aired 2026-12-07 09:29 | normal pick now | request now
