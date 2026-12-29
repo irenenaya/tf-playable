@@ -1,4 +1,4 @@
-Track status, artists filed under HA (built Tue Dec 29, 4:15 AM PST (12:15 UTC)). Times in UTC.
+Track status, artists filed under HA (built Tue Dec 29, 4:35 AM PST (12:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Haddaway — What Is Love (7" Mix) (Remastered 2025) (7" Mix / Remastered 2025) | last aired 2026-12-23 18:31 | normal pick now | request now
@@ -9,7 +9,7 @@ OK   Halo — Halo Theme Mjolnir Mix | last aired 2026-11-19 16:01 | normal pick
 OK   Hammerfall — Hearts On Fire | last aired 2026-12-04 01:31 | normal pick now | request now
 WAIT Hammock — Maybe They Will Sing for Us Tomorrow | last aired 2026-12-29 11:07 | normal pick from 2026-12-31 11:07 | request from 2026-12-31 11:07
 WAIT Hammock — Tape Recorder | last aired 2026-12-28 08:46 | normal pick from 2026-12-30 08:46 | request from 2026-12-30 08:46
-WAIT Hania Rani — Eden | last aired 2026-12-27 12:20 | normal pick from 2026-12-29 12:20 | request from 2026-12-29 12:20
+OK   Hania Rani — Eden | last aired 2026-12-27 12:20 | normal pick now | request now
 OK   Hania Rani — Glass | last aired 2026-12-26 13:00 | normal pick now | request now
 OK   Hank Williams — I'm So Lonesome I Could Cry (Single Version) | last aired 2026-12-06 22:21 | normal pick now | request now
 WAIT Hans Tanz — Neues Land | last aired 2026-12-29 08:58 | normal pick from 2026-12-30 20:58 | request from 2026-12-30 04:58
