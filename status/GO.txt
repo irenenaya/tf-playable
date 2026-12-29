@@ -1,4 +1,4 @@
-Track status, artists filed under GO (built Tue Dec 29, 12:35 PM PST (20:35 UTC)). Times in UTC.
+Track status, artists filed under GO (built Tue Dec 29, 12:45 PM PST (20:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Go_A — SHUM | last aired 2026-12-28 23:50 | normal pick from 2026-12-30 11:50 | request now
@@ -6,7 +6,7 @@ OK   GoGo Penguin — Hopopono | last aired 2026-12-06 18:25 | normal pick now |
 OK   GoGo Penguin — Raven | last aired 2026-12-05 14:41 | normal pick now | request now
 WAIT Golden Earring — Radar Love | last aired 2026-12-29 01:14 | normal pick from 2026-12-30 13:14 | request from 2026-12-29 21:14
 WAIT Goldmund — Threnody | last aired 2026-12-29 07:21 | normal pick from 2026-12-31 07:21 | request from 2026-12-31 07:21
-OK   Gonzales — Gogol | last aired 2026-12-27 17:58 | normal pick now | request now
+WAIT Gonzales — Gogol | last aired 2026-12-29 20:39 | normal pick from 2026-12-31 08:39 | request from 2026-12-30 16:39
 OK   Gordon Lightfoot — Wherefore and Why (LP Version) | last aired 2026-11-29 02:54 | normal pick now | request now
 OK   Gorillaz — Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired 2026-12-27 15:40 | normal pick now | request now
 OK   Gorillaz — Empire Ants (feat. Little Dragon) | last aired 2026-12-03 13:37 | normal pick now | request now
