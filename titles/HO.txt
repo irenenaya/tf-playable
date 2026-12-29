@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Tue Dec 29, 3:45 AM PST (11:45 UTC)). Times in UTC.
+Track status, song titles filed under HO (built Tue Dec 29, 3:55 AM PST (11:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Hold Me Now (Album Version) — Johnny Logan | last aired 2026-12-26 10:00 | normal pick now | request now
@@ -19,7 +19,7 @@ WAIT Hoppípolla — Sigur Rós | last aired 2026-12-27 19:20 | normal pick from
 OK   HOT TO GO! — Chappell Roan | last aired 2026-12-04 06:39 | normal pick now | request now
 WAIT Hotel California (2013 Remaster) — Eagles | last aired 2026-12-28 03:09 | normal pick from 2026-12-30 03:09 | request from 2026-12-30 03:09
 OK   Houdini — Dua Lipa | last aired 2026-12-07 21:07 | normal pick now | request now
-WAIT House of the Rising Sun — Erik Grönwall | last aired 2026-12-27 23:54 | normal pick from 2026-12-29 11:54 | request now
+OK   House of the Rising Sun — Erik Grönwall | last aired 2026-12-27 23:54 | normal pick now | request now
 WAIT House Where Nobody Lives — Tom Waits | last aired 2026-12-29 02:36 | normal pick from 2026-12-31 02:36 | request from 2026-12-31 02:36
 WAIT How Deep Is The Ocean — Diana Krall | last aired 2026-12-28 13:52 | normal pick from 2026-12-31 13:52 | request from 2026-12-31 13:52
 OK   How Do — Sneaker Pimps | last aired 2026-12-14 03:10 | normal pick now | request now
