@@ -1,4 +1,4 @@
-Track status, artists filed under CU (built Tue Dec 29, 9:55 AM PST (17:55 UTC)). Times in UTC.
+Track status, artists filed under CU (built Tue Dec 29, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cuco — One and Only | last aired 2026-12-04 03:24 | normal pick now | request now
@@ -10,7 +10,7 @@ OK   Curve — Fait Accompli | last aired 2026-12-04 02:59 | normal pick now | r
 OK   The Cure — A Forest | last aired 2026-12-20 01:44 | normal pick now | request now
 OK   The Cure — Burn (Live) | last aired 2026-12-08 21:14 | normal pick now | request now
 WAIT The Cure — Just Like Heaven (Album Version) | last aired 2026-12-29 14:18 | normal pick from 2026-12-31 02:18 | request from 2026-12-30 10:18
-OK   The Cure — Lovesong (2010 Remaster) | last aired 2026-12-04 20:46 | normal pick now | request now
+WAIT The Cure — Lovesong (2010 Remaster) | last aired 2026-12-29 17:54 | normal pick from 2026-12-31 05:54 | request from 2026-12-30 13:54
 OK   The Cure — Pictures of You | last aired 2026-12-28 04:27 | normal pick now | request now
 OK   The Cure — Plainsong (Remastered) | last aired 2026-12-07 15:55 | normal pick now | request now
 OK   The Cure — The Last Day Of Summer | last aired 2026-12-08 01:53 | normal pick now | request now
