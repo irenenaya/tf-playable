@@ -1,4 +1,4 @@
-Track status, song titles filed under CO (built Tue Dec 29, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, song titles filed under CO (built Tue Dec 29, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Coat of Many Colors — Dolly Parton | last aired 2026-12-29 00:04 | normal pick from 2026-12-31 00:04 | request from 2026-12-31 00:04
@@ -21,7 +21,7 @@ OK   Concerto grosso in G Minor, Op. 6 No. 8 "Christmas Concerto" - Corelli: Con
 OK   Concrete Over Water — Jockstrap | last aired 2026-12-26 11:34 | normal pick now | request now
 WAIT Conquest of Paradise — Vangelis | last aired 2026-12-27 22:31 | normal pick from 2026-12-29 10:31 | request now
 OK   Construção — Chico Buarque | last aired 2026-12-25 16:15 | normal pick now | request now
-WAIT Cool Change — Little River Band | last aired 2026-12-28 13:04 | normal pick from 2026-12-30 01:04 | request from 2026-12-29 09:04
+WAIT Cool Change — Little River Band | last aired 2026-12-28 13:04 | normal pick from 2026-12-30 01:04 | request now
 OK   Cool Down — Bernard Purdie | last aired 2026-12-04 15:20 | normal pick now | request now
 WAIT Corcovado (Quiet Nights Of Quiet Stars) — Stan Getz | last aired 2026-12-28 06:17 | normal pick from 2026-12-31 06:17 | request from 2026-12-31 06:17
 OK   Cornfield Chase — Hans Zimmer | last aired 2026-12-27 03:15 | normal pick now | request now
