@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Tue Dec 29, 12:35 AM PST (08:35 UTC)). Times in UTC.
+Track status, artists filed under BE (built Tue Dec 29, 12:45 AM PST (08:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Beach House — Bluebird | last aired 2026-12-28 09:25 | normal pick from 2026-12-30 09:25 | request from 2026-12-30 09:25
@@ -29,7 +29,7 @@ OK   Benny Sings — Rolled Up | last aired 2026-12-03 21:31 | normal pick now |
 OK   Benny Sings — Sailing | last aired 2026-12-25 23:31 | normal pick now | request now
 OK   Benson Boone — Beautiful Things | last aired 2026-12-05 16:52 | normal pick now | request now
 WAIT Berlin — Take My Breath Away | last aired 2026-12-27 22:03 | normal pick from 2026-12-29 10:03 | request now
-WAIT Berliner Philharmoniker — Boléro, M. 81 | last aired 2026-12-27 20:39 | normal pick from 2026-12-29 08:39 | request now
+OK   Berliner Philharmoniker — Boléro, M. 81 | last aired 2026-12-27 20:39 | normal pick now | request now
 OK   Bernard Purdie — Cool Down | last aired 2026-12-04 15:20 | normal pick now | request now
 OK   Bert Kaempfert — A Swingin' Safari | last aired 2026-12-25 13:41 | normal pick now | request now
 OK   Betty Carter — Moonlight in Vermont | last aired 2026-12-26 23:49 | normal pick now | request now
