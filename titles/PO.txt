@@ -1,4 +1,4 @@
-Track status, song titles filed under PO (built Tue Dec 29, 1:15 AM PST (09:15 UTC)). Times in UTC.
+Track status, song titles filed under PO (built Tue Dec 29, 1:25 AM PST (09:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Poison & Wine — The Civil Wars | last aired 2026-12-28 02:18 | normal pick from 2026-12-30 02:18 | request from 2026-12-30 02:18
@@ -6,7 +6,7 @@ OK   Poisoning Pigeons in the Park — Tom Lehrer | last aired 2026-12-22 13:08 
 OK   Policy of Truth — Depeche Mode | last aired 2026-12-20 06:02 | normal pick now | request now
 OK   Polyhedrons — Sea Power | last aired 2026-12-27 10:53 | normal pick now | request now
 OK   Ponyo's Sisters Lend a Hand - A Song for Mothers and the Sea (from 'Ponyo on the Cliff by the Sea') — Joe Hisaishi | last aired 2026-11-15 18:13 | normal pick now | request now
-OK   Por una Cabeza — Carlos Gardel | last aired 2026-12-20 06:38 | normal pick now | request now
-OK   Postales — Federico Aubele | last aired 2026-12-20 06:50 | normal pick now | request now
+WAIT Por una Cabeza — Carlos Gardel | last aired 2026-12-29 09:15 | normal pick from 2026-12-30 21:15 | request from 2026-12-30 05:15
+WAIT Postales — Federico Aubele | last aired 2026-12-29 09:21 | normal pick from 2026-12-30 21:21 | request from 2026-12-30 05:21
 OK   Powercore — Nekrogoblikon | last aired 2026-11-19 00:06 | normal pick now | request now
 OK   The Power Of Love — Huey Lewis And The News | last aired 2026-12-25 15:28 | normal pick now | request now
