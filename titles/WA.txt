@@ -1,4 +1,4 @@
-Track status, song titles filed under WA (built Tue Dec 29, 4:45 AM PST (12:45 UTC)). Times in UTC.
+Track status, song titles filed under WA (built Tue Dec 29, 4:55 AM PST (12:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT The Way You Look Tonight — Tony Bennett & Faith Hill | last aired 2026-12-28 11:45 | normal pick from 2026-12-30 11:45 | request from 2026-12-30 11:45
@@ -24,5 +24,5 @@ WAIT Water No Get Enemy — Fela Kuti | last aired 2026-12-28 21:20 | normal pic
 OK   Water — Tyla | last aired 2026-12-02 12:01 | normal pick now | request now
 OK   Waterloo (English Version) — ABBA | last aired 2026-12-18 09:32 | normal pick now | request now
 WAIT Waterloo Sunset — The Kinks | last aired 2026-12-28 20:54 | normal pick from 2026-12-30 08:54 | request from 2026-12-29 16:54
-OK   Watermelon Sugar — Harry Styles | last aired 2026-12-27 14:42 | normal pick now | request now
+WAIT Watermelon Sugar — Harry Styles | last aired 2026-12-29 12:46 | normal pick from 2026-12-31 00:46 | request from 2026-12-30 08:46
 WAIT Wave — Antonio Carlos Jobim | last aired 2026-12-27 10:06 | normal pick from 2026-12-30 10:06 | request from 2026-12-30 10:06
