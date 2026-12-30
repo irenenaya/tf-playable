@@ -1,4 +1,4 @@
-Track status, song titles filed under MO (built Wed Dec 30, 3:15 PM PST (23:15 UTC)). Times in UTC.
+Track status, song titles filed under MO (built Wed Dec 30, 3:25 PM PST (23:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Molitva — Marija Šerifović | last aired 2026-12-18 09:10 | normal pick now | request now
@@ -12,7 +12,7 @@ OK   Moon River (Remastered) — Henry Mancini | last aired 2026-12-24 17:21 | n
 OK   Moon River — Melody Gardot | last aired 2026-12-26 11:03 | normal pick now | request now
 WAIT Moon River — Petra Haden | last aired 2026-12-30 14:18 | normal pick from 2027-01-01 14:18 | request from 2027-01-01 14:18
 WAIT Moon Song — Phoebe Bridgers | last aired 2026-12-29 11:55 | normal pick from 2026-12-31 11:55 | request from 2026-12-31 11:55
-WAIT Moonage Daydream (2012 Remaster) — David Bowie | last aired 2026-12-29 11:20 | normal pick from 2026-12-30 23:20 | request now
+OK   Moonage Daydream (2012 Remaster) — David Bowie | last aired 2026-12-29 11:20 | normal pick now | request now
 OK   Moonbeam Levels (2019 Remaster) — Prince | last aired 2026-12-23 23:24 | normal pick now | request now
 WAIT Moonlight in Vermont — Betty Carter | last aired 2026-12-30 20:57 | normal pick from 2027-01-01 20:57 | request from 2027-01-01 20:57
 WAIT Moonlight Shadow — Mike Oldfield | last aired 2026-12-30 00:50 | normal pick from 2026-12-31 12:50 | request now
