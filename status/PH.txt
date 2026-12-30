@@ -1,8 +1,8 @@
-Track status, artists filed under PH (built Wed Dec 30, 2:05 PM PST (22:05 UTC)). Times in UTC.
+Track status, artists filed under PH (built Wed Dec 30, 2:15 PM PST (22:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Phil Collins — In the Air Tonight (2015 Remaster) | last aired 2026-12-29 21:04 | normal pick from 2026-12-31 09:04 | request now
-WAIT Phoebe Bridgers — Kyoto | last aired 2026-12-29 10:10 | normal pick from 2026-12-30 22:10 | request now
+OK   Phoebe Bridgers — Kyoto | last aired 2026-12-29 10:10 | normal pick now | request now
 WAIT Phoebe Bridgers — Moon Song | last aired 2026-12-29 11:55 | normal pick from 2026-12-31 11:55 | request from 2026-12-31 11:55
 OK   Phoebe Bridgers — Smoke Signals | last aired 2026-12-23 15:42 | normal pick now | request now
 OK   Phoenix — Lisztomania | last aired 2026-12-28 15:36 | normal pick now | request now
