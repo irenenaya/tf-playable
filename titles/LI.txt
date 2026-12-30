@@ -1,4 +1,4 @@
-Track status, song titles filed under LI (built Wed Dec 30, 3:05 AM PST (11:05 UTC)). Times in UTC.
+Track status, song titles filed under LI (built Wed Dec 30, 3:15 AM PST (11:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Li Beirut (after Joaquín Rodrigo) — Karim Sulayman | last aired 2026-12-29 16:43 | normal pick from 2026-12-31 04:43 | request from 2026-12-30 12:43
@@ -8,7 +8,7 @@ WAIT Libertango — Rodrigo y Gabriela | last aired 2026-12-29 16:51 | normal pi
 OK   Libertango — Yo-Yo Ma | last aired 2026-12-26 13:39 | normal pick now | request now
 OK   Lid — Christian Löffler | last aired 2026-12-04 11:33 | normal pick now | request now
 OK   Life Is Strange — Lord Huron | last aired 2026-12-17 12:50 | normal pick now | request now
-OK   Life Is Sweet — Maria McKee | last aired 2026-12-28 12:35 | normal pick now | request now
+WAIT Life Is Sweet — Maria McKee | last aired 2026-12-30 11:06 | normal pick from 2026-12-31 23:06 | request from 2026-12-31 07:06
 OK   Life Itself — Glass Animals | last aired 2026-12-12 09:03 | normal pick now | request now
 OK   Life Letters (Slowed+Reverb) — Never Get Used To People | last aired 2026-11-26 04:28 | normal pick now | request now
 OK   LIFE — Neuro-sama | last aired 2026-11-27 22:37 | normal pick now | request now
