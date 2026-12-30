@@ -1,4 +1,4 @@
-Track status, artists filed under EL (built Wed Dec 30, 12:25 PM PST (20:25 UTC)). Times in UTC.
+Track status, artists filed under EL (built Wed Dec 30, 12:35 PM PST (20:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Electric Light Orchestra — Evil Woman | last aired 2026-12-30 08:04 | normal pick from 2026-12-31 20:04 | request from 2026-12-31 04:04
@@ -9,7 +9,7 @@ OK   Elis Regina — Águas De Marco | last aired 2026-12-25 16:37 | normal pick
 WAIT Ella Fitzgerald — Bewitched, Bothered And Bewildered | last aired 2026-12-30 02:28 | normal pick from 2027-01-02 02:28 | request from 2027-01-02 02:28
 OK   Ella Fitzgerald — Bewitched, Bothered And Bewildered (Ella Fitzgerald and Her Famous Orchestra Bewitched, Bothered And Bewildered) | last aired 2026-12-25 17:40 | normal pick now | request now
 OK   Ella Fitzgerald — Sleigh Ride | last aired 2026-12-25 11:18 | normal pick now | request now
-OK   Ella Fitzgerald — Summertime | last aired 2026-12-26 01:23 | normal pick now | request now
+WAIT Ella Fitzgerald — Summertime | last aired 2026-12-30 20:24 | normal pick from 2027-01-02 20:24 | request from 2027-01-02 20:24
 OK   Elliott Smith — Angeles | last aired 2026-12-27 08:07 | normal pick now | request now
 WAIT Elliott Smith — Independence Day | last aired 2026-12-30 04:51 | normal pick from 2027-01-01 04:51 | request from 2027-01-01 04:51
 OK   Elton John — Electricity (Remastered) | last aired 2026-12-15 23:53 | normal pick now | request now
