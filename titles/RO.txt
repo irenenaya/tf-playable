@@ -1,4 +1,4 @@
-Track status, song titles filed under RO (built Wed Dec 30, 1:55 AM PST (09:55 UTC)). Times in UTC.
+Track status, song titles filed under RO (built Wed Dec 30, 2:05 AM PST (10:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   'Round Midnight (Remastered 2013) — Thelonious Monk | last aired 2026-12-28 08:01 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Robbers — The 1975 | last aired 2026-12-04 09:22 | normal pick now | requ
 OK   Rock And Roll All Nite — Kiss | last aired 2026-12-08 04:23 | normal pick now | request now
 OK   Rock On — Michael Damian | last aired 2026-12-07 15:39 | normal pick now | request now
 OK   Rock Steady (Album Version) — Aretha Franklin | last aired 2026-12-26 20:18 | normal pick now | request now
-WAIT Rock The Boat — Aaliyah | last aired 2026-12-28 21:56 | normal pick from 2026-12-30 09:56 | request now
+OK   Rock The Boat — Aaliyah | last aired 2026-12-28 21:56 | normal pick now | request now
 OK   Rock the House — Gorillaz | last aired 2026-12-07 15:19 | normal pick now | request now
 WAIT Rock with You (Single Version) — Michael Jackson | last aired 2026-12-28 15:45 | normal pick from 2026-12-30 15:45 | request from 2026-12-30 15:45
 WAIT Rocket Man (I Think It's Going To Be A Long, Long Time) — Elton John | last aired 2026-12-28 21:15 | normal pick from 2026-12-30 21:15 | request from 2026-12-30 21:15
