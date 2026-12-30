@@ -1,4 +1,4 @@
-Track status, song titles filed under GR (built Wed Dec 30, 12:25 AM PST (08:25 UTC)). Times in UTC.
+Track status, song titles filed under GR (built Wed Dec 30, 12:35 AM PST (08:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Grace — Jeff Buckley | last aired 2026-12-30 03:58 | normal pick from 2026-12-31 15:58 | request from 2026-12-30 23:58
@@ -6,7 +6,7 @@ OK   Grace Kelly — MIKA | last aired 2026-12-03 19:22 | normal pick now | requ
 WAIT Gracias a la Vida (En Vivo NY) — Mercedes Sosa | last aired 2026-12-29 22:20 | normal pick from 2026-12-31 22:20 | request from 2026-12-31 22:20
 OK   Grandpa (Tell Me 'Bout The Good Old Days) — The Judds | last aired 2026-11-27 03:39 | normal pick now | request now
 OK   greedy — Tate McRae | last aired 2026-12-17 15:44 | normal pick now | request now
-WAIT Green Onions — Booker T. & The M.G.'s | last aired 2026-12-28 20:28 | normal pick from 2026-12-30 08:28 | request now
+OK   Green Onions — Booker T. & The M.G.'s | last aired 2026-12-28 20:28 | normal pick now | request now
 OK   The Great Gig in the Sky (2023 Remaster) — Pink Floyd | last aired 2026-12-27 05:02 | normal pick now | request now
 OK   The Great Pretender (Single Version) — The Platters | last aired 2026-12-03 11:42 | normal pick now | request now
 OK   The Greatest — Cat Power | last aired 2026-12-27 08:01 | normal pick now | request now
