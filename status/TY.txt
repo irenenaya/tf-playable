@@ -1,7 +1,7 @@
-Track status, artists filed under TY (built Tue Dec 29, 11:05 PM PST (07:05 UTC Wed)). Times in UTC.
+Track status, artists filed under TY (built Tue Dec 29, 11:15 PM PST (07:15 UTC Wed)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-WAIT Tycho — A Walk | last aired 2026-12-28 07:09 | normal pick from 2026-12-30 07:09 | request from 2026-12-30 07:09
+OK   Tycho — A Walk | last aired 2026-12-28 07:09 | normal pick now | request now
 WAIT Tycho — Awake | last aired 2026-12-27 11:35 | normal pick from 2026-12-30 11:35 | request from 2026-12-30 11:35
 WAIT Tycho — Dive | last aired 2026-12-28 07:17 | normal pick from 2026-12-30 07:17 | request from 2026-12-30 07:17
 OK   Tyla — Water | last aired 2026-12-02 12:01 | normal pick now | request now
