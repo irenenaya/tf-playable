@@ -1,4 +1,4 @@
-Track status, song titles filed under EV (built Wed Dec 30, 12:05 AM PST (08:05 UTC)). Times in UTC.
+Track status, song titles filed under EV (built Wed Dec 30, 12:15 AM PST (08:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (Every Time I Turn Around) Back In Love Again (Album Version) — L.T.D. | last aired 2026-12-07 00:51 | normal pick now | request now
@@ -16,4 +16,4 @@ WAIT Everything Is Everything — Booker T. Jones | last aired 2026-12-30 02:23 
 OK   Everything You Know Is Wrong — Weird Al Yankovic | last aired 2026-12-07 15:43 | normal pick now | request now
 OK   Everything Zen (Remastered) — Bush | last aired 2026-12-07 06:44 | normal pick now | request now
 OK   Everytime We Touch — Cascada | last aired 2026-11-30 14:41 | normal pick now | request now
-OK   Evil Woman — Electric Light Orchestra | last aired 2026-12-07 00:29 | normal pick now | request now
+WAIT Evil Woman — Electric Light Orchestra | last aired 2026-12-30 08:04 | normal pick from 2026-12-31 20:04 | request from 2026-12-31 04:04
