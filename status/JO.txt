@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Wed Dec 30, 2:15 AM PST (10:15 UTC)). Times in UTC.
+Track status, artists filed under JO (built Wed Dec 30, 2:25 AM PST (10:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-26 05:41 | normal pick now | request now
@@ -8,7 +8,7 @@ WAIT Joe Cocker — With A Little Help From My Friends | last aired 2026-12-29 0
 WAIT Joe Hisaishi — A Town with an Ocean View (from 'Kiki's Delivery Service') | last aired 2026-12-29 16:47 | normal pick from 2026-12-31 16:47 | request from 2026-12-31 16:47
 WAIT Joe Hisaishi — a Wish to the Moon | last aired 2026-12-29 06:06 | normal pick from 2026-12-31 06:06 | request from 2026-12-31 06:06
 OK   Joe Hisaishi — Asian Dream Song | last aired 2026-12-27 07:44 | normal pick now | request now
-OK   Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-12-26 02:24 | normal pick now | request now
+WAIT Joe Hisaishi — Deep Sea Pastures (from 'Ponyo on the Cliff by the Sea') | last aired 2026-12-30 10:17 | normal pick from 2026-12-31 22:17 | request from 2026-12-31 06:17
 OK   Joe Hisaishi — Departures (from 'Departures') | last aired 2026-12-27 18:12 | normal pick now | request now
 OK   Joe Hisaishi — Innocent (from 'Castle in the Sky') | last aired 2026-12-23 11:20 | normal pick now | request now
 OK   Joe Hisaishi — Merry-Go-Round of Life (from 'Howl’s Moving Castle') | last aired 2026-12-27 18:34 | normal pick now | request now
