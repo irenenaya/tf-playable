@@ -1,4 +1,4 @@
-Track status, song titles filed under SU (built Wed Dec 30, 11:15 AM PST (19:15 UTC)). Times in UTC.
+Track status, song titles filed under SU (built Wed Dec 30, 11:35 AM PST (19:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Subterraneans (2017 Remaster) — David Bowie | last aired 2026-12-19 10:21 | normal pick now | request now
@@ -12,8 +12,8 @@ OK   Summer (from 'Kikujiro') — Joe Hisaishi | last aired 2026-12-21 06:38 | n
 OK   Summer 91 (Looking Back) (Acoustic) — Noizu | last aired 2026-12-01 16:11 | normal pick now | request now
 OK   Summer 91 (Looking Back) — Noizu | last aired 2026-12-08 03:25 | normal pick now | request now
 OK   Summer Moved On (2019 Remaster) — A-Ha | last aired 2026-12-28 06:34 | normal pick now | request now
-WAIT Summer Soft — Stevie Wonder | last aired 2026-12-28 19:17 | normal pick from 2026-12-30 19:17 | request from 2026-12-30 19:17
-WAIT Summertime Blue — Norah Jones | last aired 2026-12-29 02:45 | normal pick from 2027-01-02 02:45 | request from 2027-01-02 02:45
+OK   Summer Soft — Stevie Wonder | last aired 2026-12-28 19:17 | normal pick now | request now
+WAIT Summertime Blue — Norah Jones | last aired 2026-12-30 19:28 | normal pick from 2027-01-03 19:28 | request from 2027-01-03 19:28
 OK   Summertime — Ella Fitzgerald | last aired 2026-12-26 01:23 | normal pick now | request now
 OK   Sunny — Boney M. | last aired 2026-12-28 19:09 | normal pick now | request now
 OK   Sunny — James Brown | last aired 2026-11-29 22:04 | normal pick now | request now
