@@ -1,11 +1,11 @@
-Track status, artists filed under DA (built Wed Dec 30, 2:45 PM PST (22:45 UTC)). Times in UTC.
+Track status, artists filed under DA (built Wed Dec 30, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D'Angelo — Untitled (How Does It Feel) | last aired 2026-12-22 02:47 | normal pick now | request now
 OK   Daft Punk — Around the World | last aired 2026-12-26 14:20 | normal pick now | request now
 OK   Daft Punk — Face to Face | last aired 2026-12-28 15:49 | normal pick now | request now
 OK   Daft Punk feat. Julian Casablancas — Instant Crush (feat. Julian Casablancas) | last aired 2026-11-18 23:26 | normal pick now | request now
-WAIT Daft Punk — Harder, Better, Faster, Stronger | last aired 2026-12-30 18:26 | normal pick from 2027-01-01 06:26 | request from 2026-12-31 14:26
+WAIT Daft Punk — Harder, Better, Faster, Stronger | last aired 2026-12-30 18:27 | normal pick from 2027-01-01 06:27 | request from 2026-12-31 14:27
 OK   Daft Punk — One More Time | last aired 2026-12-28 15:16 | normal pick now | request now
 OK   Daft Punk — Something About Us | last aired 2026-12-22 06:40 | normal pick now | request now
 OK   Daft Punk — Touch It / Technologic | last aired 2026-12-08 03:41 | normal pick now | request now
@@ -31,6 +31,7 @@ OK   David Bowie — Changes (Live at the Montreux Jazz Festival, 18th July, 200
 OK   David Bowie — Dancing in the Street (2002 Remaster) | last aired 2026-12-26 14:56 | normal pick now | request now
 OK   David Bowie — Dollar Days | last aired 2026-12-03 13:18 | normal pick now | request now
 OK   David Bowie — Golden Years (2016 Remaster) | last aired 2026-12-29 10:35 | normal pick now | request now
+WAIT David Bowie — Lazarus | last aired 2026-12-30 19:53 | normal pick from 2027-01-01 07:53 | request from 2026-12-31 15:53
 OK   David Bowie — Let's Dance (2018 Remaster) | last aired 2026-12-18 01:33 | normal pick now | request now
 OK   David Bowie — Life on Mars? (2015 Remaster) | last aired 2026-12-27 05:32 | normal pick now | request now
 WAIT David Bowie — Moonage Daydream (2012 Remaster) | last aired 2026-12-29 11:20 | normal pick from 2026-12-30 23:20 | request now
