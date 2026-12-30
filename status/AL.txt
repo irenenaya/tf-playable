@@ -1,9 +1,9 @@
-Track status, artists filed under AL (built Wed Dec 30, 12:35 AM PST (08:35 UTC)). Times in UTC.
+Track status, artists filed under AL (built Wed Dec 30, 12:45 AM PST (08:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-12-07 17:33 | normal pick now | request now
 OK   Al Di Meola — Libertango | last aired 2026-12-09 01:18 | normal pick now | request now
-WAIT Al Di Meola — Passion, Grace & Fire (Album Version) | last aired 2026-12-28 20:43 | normal pick from 2026-12-30 08:43 | request now
+OK   Al Di Meola — Passion, Grace & Fire (Album Version) | last aired 2026-12-28 20:43 | normal pick now | request now
 WAIT Al Di Meola — Red Moon | last aired 2026-12-28 20:49 | normal pick from 2026-12-30 08:49 | request now
 WAIT Al Green — Let's Stay Together | last aired 2026-12-30 05:05 | normal pick from 2027-01-02 05:05 | request from 2027-01-02 05:05
 WAIT Al Green — Love and Happiness | last aired 2026-12-29 14:59 | normal pick from 2026-12-31 14:59 | request from 2026-12-31 14:59
@@ -12,7 +12,7 @@ OK   Al Green — The Lord Will Make a Way | last aired 2026-12-26 01:49 | norma
 OK   Al Stewart — Year of the Cat | last aired 2026-12-25 04:47 | normal pick now | request now
 OK   Alabama 3 — Sad Eyed Lady Of The Low Life | last aired 2026-12-03 16:58 | normal pick now | request now
 OK   Alabama 3 — Thank you | last aired 2026-12-26 20:55 | normal pick now | request now
-WAIT Alabama 3 — Woke Up This Morning | last aired 2026-12-29 12:36 | normal pick from 2026-12-31 00:36 | request from 2026-12-30 08:36
+WAIT Alabama 3 — Woke Up This Morning | last aired 2026-12-29 12:36 | normal pick from 2026-12-31 00:36 | request now
 OK   Albert Hammond — When I'm Gone | last aired 2026-12-02 06:10 | normal pick now | request now
 OK   Albert King — Born Under A Bad Sign | last aired 2026-12-06 01:02 | normal pick now | request now
 OK   Alestorm — Captain Morgan`s Revenge | last aired 2026-12-26 02:26 | normal pick now | request now
