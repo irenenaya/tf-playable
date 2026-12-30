@@ -1,4 +1,4 @@
-Track status, song titles filed under GO (built Wed Dec 30, 2:25 PM PST (22:25 UTC)). Times in UTC.
+Track status, song titles filed under GO (built Wed Dec 30, 2:35 PM PST (22:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go Home — Stevie Wonder | last aired 2026-12-28 02:42 | normal pick now | request now
@@ -14,7 +14,7 @@ OK   golden hour — Jvke | last aired 2026-12-28 19:49 | normal pick now | requ
 OK   Golden — Jill Scott | last aired 2026-12-23 00:22 | normal pick now | request now
 WAIT Golden Lady — Stevie Wonder | last aired 2026-12-28 19:01 | normal pick from 2026-12-31 19:01 | request from 2026-12-31 19:01
 OK   Golden Slumbers (Remastered) — The Beatles | last aired 2026-12-29 01:53 | normal pick now | request now
-WAIT Golden Years (2016 Remaster) — David Bowie | last aired 2026-12-29 10:35 | normal pick from 2026-12-30 22:35 | request now
+OK   Golden Years (2016 Remaster) — David Bowie | last aired 2026-12-29 10:35 | normal pick now | request now
 OK   Goo Goo Muck — The Cramps | last aired 2026-11-23 02:08 | normal pick now | request now
 OK   Good Luck, Babe! — Chappell Roan | last aired 2026-12-03 19:32 | normal pick now | request now
 WAIT Good Times (2018 Remaster) — Chic | last aired 2026-12-29 23:05 | normal pick from 2026-12-31 23:05 | request from 2026-12-31 23:05
