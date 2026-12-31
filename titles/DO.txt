@@ -1,4 +1,4 @@
-Track status, song titles filed under DO (built Thu Dec 31, 7:55 AM PST (15:55 UTC)). Times in UTC.
+Track status, song titles filed under DO (built Thu Dec 31, 8:05 AM PST (16:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT (Don't Fear) The Reaper — Blue Öyster Cult | last aired 2026-12-31 03:41 | normal pick from 2027-01-01 15:41 | request from 2026-12-31 23:41
@@ -26,6 +26,6 @@ OK   Double Concerto — Al Di Meola | last aired 2026-12-07 17:33 | normal pick
 WAIT Doused — DIIV | last aired 2026-12-31 03:07 | normal pick from 2027-01-01 15:07 | request from 2026-12-31 23:07
 OK   Down in the Valley — The Head And The Heart | last aired 2026-12-22 17:40 | normal pick now | request now
 WAIT Down To The River To Pray (Live) — Alison Krauss | last aired 2026-12-30 14:31 | normal pick from 2027-01-01 02:31 | request now
-OK   Down Under — Men At Work | last aired 2026-12-27 06:30 | normal pick now | request now
+WAIT Down Under — Men At Work | last aired 2026-12-31 15:59 | normal pick from 2027-01-02 03:59 | request from 2027-01-01 11:59
 OK   Downstream (Remastered, 2024) — Shira Kammen | last aired 2026-12-28 21:38 | normal pick now | request now
 OK   The Door — Teddy Swims | last aired 2026-12-04 15:16 | normal pick now | request now
