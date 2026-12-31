@@ -1,4 +1,4 @@
-Track status, artists filed under PA (built Thu Dec 31, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, artists filed under PA (built Thu Dec 31, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Paco de Lucía — Entre Dos Aguas | last aired 2026-12-31 06:53 | normal pick from 2027-01-01 18:53 | request from 2027-01-01 02:53
@@ -18,7 +18,7 @@ OK   Patsy Cline — Crazy (Single Version) | last aired 2026-12-29 03:40 | norm
 OK   Patsy Cline — Strange | last aired 2026-11-27 14:36 | normal pick now | request now
 OK   Patti LaBelle — If Only You Knew | last aired 2026-12-28 09:15 | normal pick now | request now
 OK   Patti LaBelle — On My Own | last aired 2026-12-03 22:57 | normal pick now | request now
-OK   Patti Smith — Gloria : In Excelsis Deo - Gloria | last aired 2026-12-29 03:52 | normal pick now | request now
+WAIT Patti Smith — Gloria : In Excelsis Deo - Gloria | last aired 2026-12-31 23:01 | normal pick from 2027-01-02 11:01 | request from 2027-01-01 19:01
 WAIT Patti Smith Group — Dancing Barefoot | last aired 2026-12-31 18:54 | normal pick from 2027-01-02 06:54 | request from 2027-01-01 14:54
 OK   Patti Smith — People Have the Power | last aired 2026-12-30 07:58 | normal pick now | request now
 OK   Patti Smith — Wing | last aired 2026-12-30 08:51 | normal pick now | request now
