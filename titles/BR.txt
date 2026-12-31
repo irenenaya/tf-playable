@@ -1,8 +1,8 @@
-Track status, song titles filed under BR (built Thu Dec 31, 1:15 PM PST (21:15 UTC)). Times in UTC.
+Track status, song titles filed under BR (built Thu Dec 31, 1:25 PM PST (21:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Brandenburg Concerto No. 3 in G Major, BWV 1048: I. Allegro — Herbert Waltl | last aired 2026-12-24 19:44 | normal pick now | request now
-OK   Bread and Roses — Judy Collins | last aired 2026-12-29 12:00 | normal pick now | request now
+WAIT Bread and Roses — Judy Collins | last aired 2026-12-31 21:19 | normal pick from 2027-01-02 21:19 | request from 2027-01-02 21:19
 OK   Break The Night With Colour — Richard Ashcroft | last aired 2026-12-23 19:00 | normal pick now | request now
 OK   Breaking Glass (2017 Remaster) — David Bowie | last aired 2026-11-26 14:53 | normal pick now | request now
 OK   Breaking the Law — Judas Priest | last aired 2026-11-26 01:24 | normal pick now | request now
