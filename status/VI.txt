@@ -1,4 +1,4 @@
-Track status, artists filed under VI (built Wed Dec 30, 7:15 PM PST (03:15 UTC Thu)). Times in UTC.
+Track status, artists filed under VI (built Wed Dec 30, 7:25 PM PST (03:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Vicente Fernández — El Rey | last aired 2026-12-21 09:15 | normal pick now | request now
@@ -7,6 +7,6 @@ OK   Victor Leksell — Skriker mitt namn | last aired 2026-12-01 04:59 | normal
 WAIT Vince Guaraldi Trio — Christmas Time Is Here (Instrumental) | last aired 2026-12-29 06:50 | normal pick from 2026-12-31 06:50 | request from 2026-12-31 06:50
 OK   Vince Guaraldi Trio — Skating (Remastered 2012) | last aired 2026-12-29 12:57 | normal pick now | request now
 OK   Vinicius Cantuaria — Lua e Estrela | last aired 2026-12-25 06:16 | normal pick now | request now
-OK   Virus — Imágenes Paganas | last aired 2026-11-23 02:25 | normal pick now | request now
+WAIT Virus — Imágenes Paganas | last aired 2026-12-31 03:14 | normal pick from 2027-01-01 15:14 | request from 2026-12-31 23:14
 WAIT Visage — Fade To Grey | last aired 2026-12-30 09:38 | normal pick from 2026-12-31 21:38 | request from 2026-12-31 05:38
 OK   Vitamin String Quartet — Kiss From a Rose | last aired 2026-12-27 16:58 | normal pick now | request now
