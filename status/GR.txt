@@ -1,4 +1,4 @@
-Track status, artists filed under GR (built Thu Dec 31, 6:05 AM PST (14:05 UTC)). Times in UTC.
+Track status, artists filed under GR (built Thu Dec 31, 6:15 AM PST (14:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   G.Rag & die Landlergschwister — Odessa | last aired 2026-12-05 22:43 | normal pick now | request now
@@ -19,4 +19,4 @@ OK   Grossstadtgeflüster — Fickt-Euch-Allee | last aired 2026-09-18 10:29 | n
 WAIT Grouper — Alien Observer | last aired 2026-12-30 07:49 | normal pick from 2027-01-01 07:49 | request from 2027-01-01 07:49
 OK   Grouper — Holding | last aired 2026-12-19 07:10 | normal pick now | request now
 WAIT Grover Washington Jr. — Mister Magic | last aired 2026-12-31 04:30 | normal pick from 2027-01-01 16:30 | request from 2027-01-01 00:30
-OK   The Green — Love I | last aired 2026-10-30 15:06 | normal pick now | request now
+WAIT The Green — Love I | last aired 2026-12-31 14:05 | normal pick from 2027-01-02 02:05 | request from 2027-01-01 10:05
