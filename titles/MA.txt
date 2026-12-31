@@ -1,4 +1,4 @@
-Track status, song titles filed under MA (built Wed Dec 30, 6:55 PM PST (02:55 UTC Thu)). Times in UTC.
+Track status, song titles filed under MA (built Wed Dec 30, 7:05 PM PST (03:05 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   MacArthur Park (Single Version) — Donna Summer | last aired 2026-12-26 18:09 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Madder — Groove Armada | last aired 2026-12-01 10:00 | normal pick now | 
 OK   Madwoman — Laufey | last aired 2026-12-29 02:49 | normal pick now | request now
 OK   Magic Wanda — Daikaiju | last aired 2026-12-04 05:58 | normal pick now | request now
 OK   Main Theme — Filippo Beck Peccoz | last aired 2026-11-14 00:17 | normal pick now | request now
-OK   Mais je t'aime — Grand Corps Malade | last aired 2026-12-07 12:49 | normal pick now | request now
+WAIT Mais je t'aime — Grand Corps Malade | last aired 2026-12-31 02:56 | normal pick from 2027-01-01 14:56 | request from 2026-12-31 22:56
 OK   Make a Wish — Azawi | last aired 2026-12-08 09:25 | normal pick now | request now
 OK   Make Me Feel — Janelle Monáe | last aired 2026-12-01 16:43 | normal pick now | request now
 OK   Malaika — Angélique Kidjo | last aired 2026-12-28 05:59 | normal pick now | request now
