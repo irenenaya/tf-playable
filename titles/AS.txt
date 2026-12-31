@@ -1,9 +1,9 @@
-Track status, song titles filed under AS (built Wed Dec 30, 11:25 PM PST (07:25 UTC Thu)). Times in UTC.
+Track status, song titles filed under AS (built Wed Dec 30, 11:35 PM PST (07:35 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   A Simple Game — The Moody Blues | last aired 2026-12-26 22:10 | normal pick now | request now
 WAIT A Song for You — Donny Hathaway | last aired 2026-12-30 05:18 | normal pick from 2027-01-01 05:18 | request from 2027-01-01 05:18
-WAIT A Sorta Fairytale (2023 Remaster) — Tori Amos | last aired 2026-12-29 19:34 | normal pick from 2026-12-31 07:34 | request now
+OK   A Sorta Fairytale (2023 Remaster) — Tori Amos | last aired 2026-12-29 19:34 | normal pick now | request now
 WAIT A Stream With Bright Fish (2005 Digital Remaster) — Harold Budd | last aired 2026-12-30 07:05 | normal pick from 2027-01-01 07:05 | request from 2027-01-01 07:05
 OK   A Swingin' Safari — Bert Kaempfert | last aired 2026-12-29 09:03 | normal pick now | request now
 OK   As (Album Version) — George Michael Duet with Mary J. Blige | last aired 2026-12-08 22:47 | normal pick now | request now
