@@ -1,10 +1,10 @@
-Track status, song titles filed under BE (built Thu Dec 31, 2:45 PM PST (22:45 UTC)). Times in UTC.
+Track status, song titles filed under BE (built Thu Dec 31, 2:55 PM PST (22:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Be (Introduction Of Jonathan) — Neil Diamond | last aired 2026-12-16 01:42 | normal pick now | request now
 OK   Beach House — The Opium Cartel | last aired 2026-11-24 10:26 | normal pick now | request now
 OK   Beautiful as the Moon; Terrible as an Army with Banners — Henry Cow | last aired 2026-12-23 19:42 | normal pick now | request now
-OK   Beautiful Day (Remastered 2020) — U2 | last aired 2026-12-26 18:32 | normal pick now | request now
+WAIT Beautiful Day (Remastered 2020) — U2 | last aired 2026-12-31 22:46 | normal pick from 2027-01-02 10:46 | request from 2027-01-01 18:46
 OK   Beautiful People (feat. Khalid) — Ed Sheeran | last aired 2026-12-08 00:44 | normal pick now | request now
 OK   Beautiful Tango (Remastered Version) — Hindi Zahra | last aired 2026-12-29 09:35 | normal pick now | request now
 OK   Beautiful Things — Benson Boone | last aired 2026-12-05 16:52 | normal pick now | request now

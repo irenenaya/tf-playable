@@ -1,10 +1,10 @@
-Track status, song titles filed under LA (built Thu Dec 31, 2:45 PM PST (22:45 UTC)). Times in UTC.
+Track status, song titles filed under LA (built Thu Dec 31, 2:55 PM PST (22:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   L'Amour Looks Something Like You (2018 Remaster) — Kate Bush | last aired 2026-12-30 06:44 | normal pick now | request now
 OK   La bonne étoile (Live 2020) — -M- | last aired 2026-12-25 01:24 | normal pick now | request now
 WAIT La chanson des vieux amants — Melody Gardot | last aired 2026-12-31 02:24 | normal pick from 2027-01-01 14:24 | request now
-WAIT La differenza (Gold) — Gianna Nannini | last aired 2026-12-31 02:52 | normal pick from 2027-01-01 14:52 | request from 2026-12-31 22:52
+WAIT La differenza (Gold) — Gianna Nannini | last aired 2026-12-31 02:52 | normal pick from 2027-01-01 14:52 | request now
 WAIT La femme d'argent — Air | last aired 2026-12-31 09:26 | normal pick from 2027-01-03 09:26 | request from 2027-01-03 09:26
 OK   La Fontaine De Sang — The Vampire Lestat | last aired 2026-10-26 01:58 | normal pick now | request now
 OK   La Isla Bonita (Guitar Version) — Manuel Granada | last aired 2026-12-02 00:18 | normal pick now | request now
@@ -17,7 +17,7 @@ OK   La Revacholiere — Sea Power | last aired 2026-12-27 10:43 | normal pick n
 WAIT La Serena — Azam Ali | last aired 2026-12-31 19:14 | normal pick from 2027-01-02 19:14 | request from 2027-01-02 19:14
 WAIT La valse d'Amélie — Yann Tiersen | last aired 2026-12-30 13:40 | normal pick from 2027-01-01 01:40 | request now
 WAIT La Vie en rose — Edith Piaf | last aired 2026-12-30 05:58 | normal pick from 2027-01-01 05:58 | request from 2027-01-01 05:58
-WAIT Labios Rotos (Live 8.11.14) — Zoé | last aired 2026-12-31 02:47 | normal pick from 2027-01-01 14:47 | request from 2026-12-31 22:47
+WAIT Labios Rotos (Live 8.11.14) — Zoé | last aired 2026-12-31 02:47 | normal pick from 2027-01-01 14:47 | request now
 OK   lagunas — Ed Maverick | last aired 2026-12-08 21:37 | normal pick now | request now
 OK   Laisser Lucie faire — Guts | last aired 2026-12-02 17:29 | normal pick now | request now
 OK   Lamento Boliviano — Los Enanitos Verdes | last aired 2026-12-28 18:27 | normal pick now | request now
