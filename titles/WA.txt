@@ -1,4 +1,4 @@
-Track status, song titles filed under WA (built Thu Dec 31, 12:25 AM PST (08:25 UTC)). Times in UTC.
+Track status, song titles filed under WA (built Thu Dec 31, 12:35 AM PST (08:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Way You Look Tonight — Tony Bennett & Faith Hill | last aired 2026-12-28 11:45 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Wait — M83 | last aired 2026-12-12 04:27 | normal pick now | request now
 WAIT Waiting Room — Fugazi | last aired 2026-12-31 03:11 | normal pick from 2027-01-01 15:11 | request from 2026-12-31 23:11
 OK   Wake Me Up — Becky Levi and the Nightjars | last aired 2026-10-22 06:23 | normal pick now | request now
 OK   Walkin' On The Sun — Smash Mouth | last aired 2026-12-28 19:28 | normal pick now | request now
-WAIT Walking On The Moon (Remastered 2003) — The Police | last aired 2026-12-30 12:26 | normal pick from 2027-01-01 00:26 | request from 2026-12-31 08:26
+WAIT Walking On The Moon (Remastered 2003) — The Police | last aired 2026-12-30 12:26 | normal pick from 2027-01-01 00:26 | request now
 WAIT Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. — Peter Jablonski | last aired 2026-12-29 20:02 | normal pick from 2026-12-31 20:02 | request from 2026-12-31 20:02
 OK   Waltzing Back — No Vacation | last aired 2026-12-02 06:02 | normal pick now | request now
 WAIT Wandering Star — Portishead | last aired 2026-12-30 00:54 | normal pick from 2027-01-01 00:54 | request from 2027-01-01 00:54
@@ -19,7 +19,7 @@ OK   Wasteland, Baby! — Hozier | last aired 2026-12-25 12:34 | normal pick now
 OK   watashi igai watashi ja naino — gesunokiwamiotome | last aired 2026-12-04 05:32 | normal pick now | request now
 OK   Watching The Detectives (Single Version) — Elvis Costello | last aired 2026-12-23 00:32 | normal pick now | request now
 OK   Watching The Wheels (Remastered 2010) — John Lennon | last aired 2026-12-29 08:53 | normal pick now | request now
-WAIT Water From An Ancient Well — Abdullah Ibrahim | last aired 2026-12-29 20:33 | normal pick from 2026-12-31 08:33 | request now
+OK   Water From An Ancient Well — Abdullah Ibrahim | last aired 2026-12-29 20:33 | normal pick now | request now
 WAIT Water No Get Enemy — Fela Kuti | last aired 2026-12-30 21:17 | normal pick from 2027-01-01 21:17 | request from 2027-01-01 21:17
 WAIT Water — Tyla | last aired 2026-12-31 05:43 | normal pick from 2027-01-01 17:43 | request from 2027-01-01 01:43
 OK   Waterloo (English Version) — ABBA | last aired 2026-12-18 09:32 | normal pick now | request now
