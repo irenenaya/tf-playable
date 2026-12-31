@@ -1,7 +1,7 @@
-Track status, song titles filed under BO (built Wed Dec 30, 6:25 PM PST (02:25 UTC Thu)). Times in UTC.
+Track status, song titles filed under BO (built Wed Dec 30, 6:35 PM PST (02:35 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Bocca di rosa — Fabrizio De Andrè | last aired 2026-12-29 06:30 | normal pick now | request now
+WAIT Bocca di rosa — Fabrizio De Andrè | last aired 2026-12-31 02:31 | normal pick from 2027-01-01 14:31 | request from 2026-12-31 22:31
 WAIT Body and Soul — Coleman Hawkins & His Orchestra | last aired 2026-12-30 05:55 | normal pick from 2026-12-31 17:55 | request now
 OK   Bohemian Rhapsody (Remastered 2011) — Queen | last aired 2026-12-27 03:39 | normal pick now | request now
 OK   Bohemian Rhapsody — Pellek | last aired 2026-11-18 18:01 | normal pick now | request now
