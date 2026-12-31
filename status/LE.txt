@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Thu Dec 31, 7:45 AM PST (15:45 UTC)). Times in UTC.
+Track status, artists filed under LE (built Thu Dec 31, 7:55 AM PST (15:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-12-09 00:06 | normal pick now | request now
@@ -13,7 +13,7 @@ OK   Lena — Satellite | last aired 2026-12-29 09:40 | normal pick now | reques
 WAIT Leon Bridges — Coming Home | last aired 2026-12-29 15:14 | normal pick from 2027-01-01 15:14 | request from 2027-01-01 15:14
 OK   Leon Larregui — Brillas | last aired 2026-11-26 08:04 | normal pick now | request now
 OK   Leon Larregui — Locos | last aired 2026-12-01 22:35 | normal pick now | request now
-WAIT Leonard Bernstein — Candide: Overture | last aired 2026-12-30 03:53 | normal pick from 2026-12-31 15:53 | request now
+OK   Leonard Bernstein — Candide: Overture | last aired 2026-12-30 03:53 | normal pick now | request now
 OK   Leonard Bernstein — The Rite of Spring (1913 Version) - Le Sacre du Printemps (The Rite of Spring): Les augures printaniers (Danses des adolescentes) [The Augurs of Spring (Dance of the Young Girls)] (1913 Version) | last aired 2026-11-10 02:39 | normal pick now | request now
 WAIT Leonard Cohen — Anthem | last aired 2026-12-30 04:34 | normal pick from 2026-12-31 16:34 | request now
 OK   Leonard Cohen — Avalanche | last aired 2026-12-18 18:53 | normal pick now | request now
