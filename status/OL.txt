@@ -1,10 +1,10 @@
-Track status, artists filed under OL (built Thu Dec 31, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, artists filed under OL (built Thu Dec 31, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Olatunji — Akiwowo (Chant to the Trainman) | last aired 2026-12-29 10:14 | normal pick now | request now
-OK   Olatunji — Jin-Go-Lo-Ba (Jin-Go-Low-Bah) (Album Version) | last aired 2026-12-29 06:39 | normal pick now | request now
+WAIT Olatunji — Jin-Go-Lo-Ba (Jin-Go-Low-Bah) (Album Version) | last aired 2026-12-31 12:01 | normal pick from 2027-01-02 00:01 | request from 2027-01-01 08:01
 OK   Olejniczak Janusz — Nocturne in C minor, Op. 48, No. 1 | last aired 2026-11-27 11:09 | normal pick now | request now
-WAIT Olivia Foa'i — Aulelei | last aired 2026-12-31 11:02 | normal pick from 2027-01-01 23:02 | request from 2027-01-01 07:02
+WAIT Olivia Foa'i — Aulelei | last aired 2026-12-31 11:03 | normal pick from 2027-01-01 23:03 | request from 2027-01-01 07:03
 OK   Olivia Rodrigo — the cure | last aired 2026-11-21 23:05 | normal pick now | request now
 OK   Olivia Rodrigo — vampire | last aired 2026-12-03 23:07 | normal pick now | request now
 WAIT Ólafur Arnalds — Near Light | last aired 2026-12-29 18:19 | normal pick from 2027-01-01 18:19 | request from 2027-01-01 18:19
