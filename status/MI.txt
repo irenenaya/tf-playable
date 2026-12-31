@@ -1,4 +1,4 @@
-Track status, artists filed under MI (built Thu Dec 31, 7:25 AM PST (15:25 UTC)). Times in UTC.
+Track status, artists filed under MI (built Thu Dec 31, 7:35 AM PST (15:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Mica Levi — Love | last aired 2026-12-06 21:10 | normal pick now | request now
@@ -26,7 +26,7 @@ OK   Miley Cyrus — Flowers | last aired 2026-12-04 12:02 | normal pick now | r
 OK   Miley Cyrus — Party In The U.S.A. | last aired 2026-12-04 04:27 | normal pick now | request now
 WAIT Milt Jackson — Bag's New Groove | last aired 2026-12-31 04:02 | normal pick from 2027-01-01 16:02 | request from 2027-01-01 00:02
 WAIT Milton Nascimento — Bridges (Travessia) | last aired 2026-12-31 14:18 | normal pick from 2027-01-02 02:18 | request from 2027-01-01 10:18
-OK   Minako Yoshida — I'll Teach You All About Love | last aired 2026-12-07 05:28 | normal pick now | request now
+WAIT Minako Yoshida — I'll Teach You All About Love | last aired 2026-12-31 15:23 | normal pick from 2027-01-02 03:23 | request from 2027-01-01 11:23
 OK   Ministry — Just One Fix (Album Version) | last aired 2026-12-07 20:46 | normal pick now | request now
 WAIT Minnie Riperton — Lovin' You | last aired 2026-12-29 15:43 | normal pick from 2026-12-31 15:43 | request from 2026-12-31 15:43
 WAIT Miracles of Modern Science — Dear Pressure | last aired 2026-12-30 16:34 | normal pick from 2027-01-01 04:34 | request now
