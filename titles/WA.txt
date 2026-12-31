@@ -1,4 +1,4 @@
-Track status, song titles filed under WA (built Thu Dec 31, 3:45 PM PST (23:45 UTC)). Times in UTC.
+Track status, song titles filed under WA (built Thu Dec 31, 3:55 PM PST (23:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT The Way You Look Tonight — Tony Bennett & Faith Hill | last aired 2026-12-31 11:33 | normal pick from 2027-01-02 11:33 | request from 2027-01-02 11:33
@@ -8,7 +8,7 @@ WAIT Waiting Room — Fugazi | last aired 2026-12-31 03:11 | normal pick from 20
 OK   Wake Me Up — Becky Levi and the Nightjars | last aired 2026-10-22 06:23 | normal pick now | request now
 OK   Walkin' On The Sun — Smash Mouth | last aired 2026-12-28 19:28 | normal pick now | request now
 WAIT Walking On The Moon (Remastered 2003) — The Police | last aired 2026-12-30 12:26 | normal pick from 2027-01-01 00:26 | request now
-OK   Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. — Peter Jablonski | last aired 2026-12-29 20:02 | normal pick now | request now
+WAIT Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. — Peter Jablonski | last aired 2026-12-31 23:45 | normal pick from 2027-01-02 23:45 | request from 2027-01-02 23:45
 OK   Waltzing Back — No Vacation | last aired 2026-12-02 06:02 | normal pick now | request now
 WAIT Wandering Star — Portishead | last aired 2026-12-30 00:54 | normal pick from 2027-01-01 00:54 | request from 2027-01-01 00:54
 OK   War — Edwin Starr | last aired 2026-12-02 20:35 | normal pick now | request now
