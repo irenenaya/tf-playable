@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Thu Dec 31, 4:35 AM PST (12:35 UTC)). Times in UTC.
+Track status, artists filed under AL (built Thu Dec 31, 4:45 AM PST (12:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-12-07 17:33 | normal pick now | request now
@@ -32,5 +32,5 @@ WAIT Alison Krauss — Down To The River To Pray (Live) | last aired 2026-12-30 
 WAIT Almendra — Plegaria para un Niño Dormido | last aired 2026-12-30 22:55 | normal pick from 2027-01-01 10:55 | request from 2026-12-31 18:55
 OK   Alvin Lucier — I Am Sitting in a Room | last aired 2026-12-09 07:03 | normal pick now | request now
 OK   Alvvays — Belinda Says | last aired 2026-12-12 19:00 | normal pick now | request now
-OK   Alèmayèhu Eshèté — Tashamanaletch | last aired 2026-12-27 09:33 | normal pick now | request now
+WAIT Alèmayèhu Eshèté — Tashamanaletch | last aired 2026-12-31 12:35 | normal pick from 2027-01-02 00:35 | request from 2027-01-01 08:35
 OK   The Altons — When You Go (That's When You'll Know) | last aired 2026-12-05 08:47 | normal pick now | request now
