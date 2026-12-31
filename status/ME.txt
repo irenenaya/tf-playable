@@ -1,4 +1,4 @@
-Track status, artists filed under ME (built Thu Dec 31, 2:15 PM PST (22:15 UTC)). Times in UTC.
+Track status, artists filed under ME (built Thu Dec 31, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Meat Beat Manifesto — Prime Audio Soup | last aired 2026-10-18 11:27 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Megadeth — Tipping Point | last aired 2026-12-05 14:37 | normal pick now 
 OK   Megan Moroney — Tennessee Orange | last aired 2026-11-29 06:30 | normal pick now | request now
 WAIT Melody Gardot — If I Tell You I Love You | last aired 2026-12-31 17:46 | normal pick from 2027-01-02 05:46 | request from 2027-01-01 13:46
 OK   Melody Gardot — If You Love Me | last aired 2026-12-30 00:16 | normal pick now | request now
-WAIT Melody Gardot — La chanson des vieux amants | last aired 2026-12-31 02:24 | normal pick from 2027-01-01 14:24 | request from 2026-12-31 22:24
+WAIT Melody Gardot — La chanson des vieux amants | last aired 2026-12-31 02:24 | normal pick from 2027-01-01 14:24 | request now
 OK   Melody Gardot — Moon River | last aired 2026-12-26 11:03 | normal pick now | request now
 WAIT Melody Gardot — Over The Rainbow (Live) | last aired 2026-12-31 08:23 | normal pick from 2027-01-01 20:23 | request from 2027-01-01 04:23
 OK   Melody Gardot — Perhaps You'll Wonder Why (The Paris Sessions) | last aired 2026-12-27 08:14 | normal pick now | request now
@@ -16,7 +16,7 @@ WAIT Melody Gardot — Worrisome Heart (Album Version) | last aired 2026-12-31 1
 WAIT Men At Work — Down Under | last aired 2026-12-31 15:59 | normal pick from 2027-01-02 03:59 | request from 2027-01-01 11:59
 WAIT Men At Work — Overkill | last aired 2026-12-31 13:19 | normal pick from 2027-01-02 01:19 | request from 2027-01-01 09:19
 OK   Men I Trust — Show Me How | last aired 2026-12-28 09:00 | normal pick now | request now
-WAIT Mercedes Sosa — Gracias a la Vida (En Vivo NY) | last aired 2026-12-29 22:20 | normal pick from 2026-12-31 22:20 | request from 2026-12-31 22:20
+OK   Mercedes Sosa — Gracias a la Vida (En Vivo NY) | last aired 2026-12-29 22:20 | normal pick now | request now
 OK   Mercury Rev — Little Rhymes | last aired 2026-12-13 08:39 | normal pick now | request now
 OK   Metallica — Enter Sandman | last aired 2026-12-08 01:28 | normal pick now | request now
 OK   Metallica — Master of Puppets (Live at Irvine Meadows Amphitheatre, Irvine, CA, 8/4/1996) | last aired 2026-11-17 22:50 | normal pick now | request now
