@@ -1,4 +1,4 @@
-Track status, song titles filed under SO (built Thu Dec 31, 11:15 AM PST (19:15 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Thu Dec 31, 11:25 AM PST (19:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   So Alive — Love and Rockets | last aired 2026-11-18 01:54 | normal pick now | request now
@@ -25,7 +25,7 @@ WAIT Song To The Siren — This Mortal Coil | last aired 2026-12-31 08:36 | norm
 OK   Songbird — Kenny G | last aired 2026-10-11 11:23 | normal pick now | request now
 OK   Soon It Will Be Cold Enough to Build Fires — Emancipator | last aired 2026-12-29 01:25 | normal pick now | request now
 OK   Souk Eye — Gorillaz | last aired 2026-12-01 00:41 | normal pick now | request now
-OK   Soukora — Ali Farka Touré | last aired 2026-12-28 18:04 | normal pick now | request now
+WAIT Soukora — Ali Farka Touré | last aired 2026-12-31 19:19 | normal pick from 2027-01-02 19:19 | request from 2027-01-02 19:19
 OK   Sound and Vision (2017 Remaster) — David Bowie | last aired 2026-12-25 12:26 | normal pick now | request now
 OK   Soundtrack to Me and You — Swan Dive | last aired 2026-12-05 01:15 | normal pick now | request now
 OK   Sour Flower — Lianne La Havas | last aired 2026-12-27 16:14 | normal pick now | request now
