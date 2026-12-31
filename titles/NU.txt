@@ -1,6 +1,6 @@
-Track status, song titles filed under NU (built Thu Dec 31, 8:55 AM PST (16:55 UTC)). Times in UTC.
+Track status, song titles filed under NU (built Thu Dec 31, 9:05 AM PST (17:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Numb — Linkin Park | last aired 2026-12-07 23:37 | normal pick now | request now
 OK   Nuvole Bianche — Ludovico Einaudi | last aired 2026-12-28 14:18 | normal pick now | request now
-OK   Núi Xưa — Ngo Hong Quang | last aired 2026-12-26 19:06 | normal pick now | request now
+WAIT Núi Xưa — Ngo Hong Quang | last aired 2026-12-31 16:56 | normal pick from 2027-01-02 04:56 | request from 2027-01-01 12:56
