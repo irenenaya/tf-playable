@@ -1,4 +1,4 @@
-Track status, artists filed under PE (built Wed Dec 30, 10:15 PM PST (06:15 UTC Thu)). Times in UTC.
+Track status, artists filed under PE (built Wed Dec 30, 10:25 PM PST (06:25 UTC Thu)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Pearl Jam — Yellow Ledbetter | last aired 2026-12-29 17:10 | normal pick now | request now
@@ -20,7 +20,7 @@ OK   Pete Seeger — Solidarity Forever | last aired 2026-12-01 22:55 | normal p
 OK   Pete Seeger — Which Side are You On? | last aired 2026-12-05 23:24 | normal pick now | request now
 WAIT Peter Broderick — A Little Lost | last aired 2026-12-30 10:30 | normal pick from 2026-12-31 22:30 | request from 2026-12-31 06:30
 OK   Peter Fox — Alles neu (Album Version) | last aired 2026-12-03 03:59 | normal pick now | request now
-OK   Peter Fox — Haus am See | last aired 2026-12-24 12:50 | normal pick now | request now
+WAIT Peter Fox — Haus am See | last aired 2026-12-31 06:20 | normal pick from 2027-01-01 18:20 | request from 2027-01-01 02:20
 OK   Peter Gabriel — Don't Give Up (2012 Remaster) | last aired 2026-12-28 00:53 | normal pick now | request now
 OK   Peter Gabriel — Sky Blue | last aired 2026-12-29 08:12 | normal pick now | request now
 WAIT Peter Gabriel — Sledgehammer | last aired 2026-12-29 21:46 | normal pick from 2026-12-31 09:46 | request now
