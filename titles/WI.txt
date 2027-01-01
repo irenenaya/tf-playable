@@ -1,4 +1,4 @@
-Track status, song titles filed under WI (built Thu Dec 31, 9:25 PM PST (05:25 UTC Fri)). Times in UTC.
+Track status, song titles filed under WI (built Thu Dec 31, 9:35 PM PST (05:35 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Wichita Lineman (Remastered 2001) — Glen Campbell | last aired 2026-12-30 16:15 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Wicked Game (Remastered Album Version) — Chris Isaak | last aired 2026-12
 OK   Wild Horses — The Sundays | last aired 2026-12-30 00:40 | normal pick now | request now
 OK   Wild Indian Woman — Free | last aired 2026-12-04 01:27 | normal pick now | request now
 OK   Wild Is the Wind (2016 Remaster) — David Bowie | last aired 2026-12-26 15:30 | normal pick now | request now
-OK   Wild Is The Wind — Nina Simone | last aired 2026-12-29 02:28 | normal pick now | request now
+WAIT Wild Is The Wind — Nina Simone | last aired 2027-01-01 05:29 | normal pick from 2027-01-04 05:29 | request from 2027-01-04 05:29
 OK   Window Seat — Erykah Badu | last aired 2026-12-28 13:58 | normal pick now | request now
 OK   Windowlicker — Aphex Twin | last aired 2026-11-17 13:44 | normal pick now | request now
 OK   Wing — Patti Smith | last aired 2026-12-30 08:51 | normal pick now | request now
