@@ -1,4 +1,4 @@
-Track status, artists filed under CR (built Fri Jan 1, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, artists filed under CR (built Fri Jan 1, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Crazy Town — Butterfly | last aired 2026-10-21 04:21 | normal pick now | request now
@@ -9,6 +9,6 @@ OK   Crosby, Stills, Nash & Young — Helpless | last aired 2026-12-25 19:22 | n
 WAIT Crowded House — Don't Dream It's Over | last aired 2026-12-31 10:54 | normal pick from 2027-01-01 22:54 | request now
 WAIT Crowded House — Weather With You | last aired 2026-12-31 06:39 | normal pick from 2027-01-01 18:39 | request now
 OK   The Cramps — Goo Goo Muck | last aired 2026-11-23 02:08 | normal pick now | request now
-WAIT The Cranberries — Dreams | last aired 2027-01-01 08:28 | normal pick from 2027-01-02 20:28 | request from 2027-01-02 04:28
+WAIT The Cranberries — Dreams | last aired 2027-01-01 08:28 | normal pick from 2027-01-03 08:28 | request from 2027-01-03 08:28
 OK   The Crystal Method — Busy Child | last aired 2026-12-08 23:08 | normal pick now | request now
 OK   The Crystal Method — Cherry Twist | last aired 2026-12-07 21:27 | normal pick now | request now

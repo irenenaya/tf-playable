@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Fri Jan 1, 12:55 AM PST (08:55 UTC)). Times in UTC.
+Track status, artists filed under AL (built Fri Jan 1, 1:05 AM PST (09:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-12-07 17:33 | normal pick now | request now
@@ -27,7 +27,7 @@ WAIT Alfa Mist — Organic Rust | last aired 2026-12-31 04:06 | normal pick from
 WAIT Ali Farka Touré — Soukora | last aired 2026-12-31 19:19 | normal pick from 2027-01-02 19:19 | request from 2027-01-02 19:19
 OK   Alice Coltrane — Journey In Satchidananda | last aired 2026-12-30 05:47 | normal pick now | request now
 WAIT Alice In Chains — Man in the Box | last aired 2026-12-31 03:32 | normal pick from 2027-01-01 15:32 | request now
-WAIT Alicia Keys — Fallin' (Album Version) | last aired 2027-01-01 05:10 | normal pick from 2027-01-02 17:10 | request from 2027-01-02 01:10
+WAIT Alicia Keys — Fallin' (Album Version) | last aired 2027-01-01 05:10 | normal pick from 2027-01-03 05:10 | request from 2027-01-03 05:10
 OK   Alison Krauss — Down To The River To Pray (Live) | last aired 2026-12-30 14:31 | normal pick now | request now
 WAIT Almendra — Plegaria para un Niño Dormido | last aired 2026-12-30 22:55 | normal pick from 2027-01-01 10:55 | request now
 OK   Alvin Lucier — I Am Sitting in a Room | last aired 2026-12-09 07:03 | normal pick now | request now
