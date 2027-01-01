@@ -1,4 +1,4 @@
-Track status, artists filed under AL (built Thu Dec 31, 10:45 PM PST (06:45 UTC Fri)). Times in UTC.
+Track status, artists filed under AL (built Thu Dec 31, 10:55 PM PST (06:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Al Di Meola — Double Concerto | last aired 2026-12-07 17:33 | normal pick now | request now
@@ -22,7 +22,7 @@ OK   Alex Andre — thanks, my day is ruined | last aired 2026-11-21 23:56 | nor
 WAIT Alexander Malter — Pärt: Für Alina | last aired 2026-12-31 22:27 | normal pick from 2027-01-02 10:27 | request from 2027-01-01 18:27
 OK   Alexander Rybak — Fairytale | last aired 2026-12-25 14:29 | normal pick now | request now
 WAIT Alexandre Tharaud — Gnossienne No.1 - Gnossienne: No. 1 | last aired 2026-12-31 22:23 | normal pick from 2027-01-03 22:23 | request from 2027-01-03 22:23
-OK   Alexi Murdoch — Orange Sky | last aired 2026-12-30 02:47 | normal pick now | request now
+WAIT Alexi Murdoch — Orange Sky | last aired 2027-01-01 06:51 | normal pick from 2027-01-02 18:51 | request from 2027-01-02 02:51
 WAIT Alfa Mist — Organic Rust | last aired 2026-12-31 04:06 | normal pick from 2027-01-01 16:06 | request now
 WAIT Ali Farka Touré — Soukora | last aired 2026-12-31 19:19 | normal pick from 2027-01-02 19:19 | request from 2027-01-02 19:19
 OK   Alice Coltrane — Journey In Satchidananda | last aired 2026-12-30 05:47 | normal pick now | request now
