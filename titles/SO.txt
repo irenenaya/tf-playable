@@ -1,8 +1,8 @@
-Track status, song titles filed under SO (built Fri Jan 1, 2:15 PM PST (22:15 UTC)). Times in UTC.
+Track status, song titles filed under SO (built Fri Jan 1, 2:25 PM PST (22:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT So Alive — Love and Rockets | last aired 2027-01-01 19:43 | normal pick from 2027-01-03 07:43 | request from 2027-01-02 15:43
-WAIT So Far Away — Carole King | last aired 2026-12-30 16:03 | normal pick from 2027-01-02 16:03 | request from 2027-01-02 16:03
+WAIT So Far Away — Carole King | last aired 2027-01-01 22:12 | normal pick from 2027-01-04 22:12 | request from 2027-01-04 22:12
 OK   So Long, Marianne — Leonard Cohen | last aired 2026-12-30 16:55 | normal pick now | request now
 OK   So Real — Jeff Buckley | last aired 2026-12-30 04:23 | normal pick now | request now
 OK   So What — Miles Davis | last aired 2026-12-30 20:41 | normal pick now | request now
@@ -16,7 +16,7 @@ OK   Somebody to Love (Album Version) — George Michael | last aired 2026-12-17
 OK   Somebody To Love — Queen | last aired 2026-12-27 05:38 | normal pick now | request now
 OK   Someone Somewhere (In Summertime) — Simple Minds | last aired 2026-12-28 19:37 | normal pick now | request now
 OK   Something About Us — Daft Punk | last aired 2026-12-22 06:40 | normal pick now | request now
-WAIT Sometimes It Snows in April (LP Version) — Prince | last aired 2027-01-01 02:16 | normal pick from 2027-01-02 14:16 | request from 2027-01-01 22:16
+WAIT Sometimes It Snows in April (LP Version) — Prince | last aired 2027-01-01 02:16 | normal pick from 2027-01-02 14:16 | request now
 OK   Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) — The Ray Conniff Singers | last aired 2026-12-07 11:36 | normal pick now | request now
 WAIT Son Of A Preacher Man — Pornophonique | last aired 2027-01-01 16:10 | normal pick from 2027-01-03 04:10 | request from 2027-01-02 12:10
 OK   Sonate Pacifique — L'Impératrice | last aired 2026-11-29 05:27 | normal pick now | request now
