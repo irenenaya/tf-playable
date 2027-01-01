@@ -1,4 +1,4 @@
-Track status, artists filed under BE (built Fri Jan 1, 6:35 AM PST (14:35 UTC)). Times in UTC.
+Track status, artists filed under BE (built Fri Jan 1, 6:45 AM PST (14:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Beach House — Bluebird | last aired 2026-12-28 09:25 | normal pick now | request now
@@ -51,5 +51,5 @@ OK   The Beatles — Rain (Remastered) | last aired 2026-12-22 17:09 | normal pi
 OK   The Beatles — Revolution 9 (Remastered 2009) | last aired 2026-11-09 21:05 | normal pick now | request now
 OK   The Beatles — Strawberry Fields Forever | last aired 2026-12-29 17:46 | normal pick now | request now
 OK   The Beatles — This Boy (Remastered) | last aired 2026-12-29 06:47 | normal pick now | request now
-OK   The Beatles — With A Little Help From My Friends (2017 Mix) | last aired 2026-12-24 15:57 | normal pick now | request now
+WAIT The Beatles — With A Little Help From My Friends (2017 Mix) | last aired 2027-01-01 14:40 | normal pick from 2027-01-03 02:40 | request from 2027-01-02 10:40
 OK   The Beatles — Yesterday (Remastered) | last aired 2026-12-28 22:11 | normal pick now | request now
