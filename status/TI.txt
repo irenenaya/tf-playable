@@ -1,4 +1,4 @@
-Track status, artists filed under TI (built Fri Jan 1, 3:45 AM PST (11:45 UTC)). Times in UTC.
+Track status, artists filed under TI (built Fri Jan 1, 3:55 AM PST (11:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   TilaR — More Than A Friend | last aired 2026-12-03 06:16 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Tim Curry — Sweet Transvestite | last aired 2026-12-30 23:17 | normal pic
 OK   Tim Hecker — Black Refraction | last aired 2026-12-25 07:47 | normal pick now | request now
 OK   Tim Hecker — Harmony in Blue I | last aired 2026-12-29 07:42 | normal pick now | request now
 OK   Tim Hecker — In the Fog I | last aired 2026-12-29 08:02 | normal pick now | request now
-OK   Tim Hecker — In the Fog II | last aired 2026-12-26 07:41 | normal pick now | request now
+WAIT Tim Hecker — In the Fog II | last aired 2027-01-01 11:51 | normal pick from 2027-01-02 23:51 | request from 2027-01-02 07:51
 OK   Tim Hugh — Cello Concerto in A Minor, Wq. 170, H. 432 - II. Andante | last aired 2026-12-25 20:04 | normal pick now | request now
 WAIT Tim Maia — Réu Confesso | last aired 2026-12-31 05:09 | normal pick from 2027-01-01 17:09 | request now
 OK   Tina Turner — Private Dancer (Single Edit) | last aired 2026-12-27 01:00 | normal pick now | request now
