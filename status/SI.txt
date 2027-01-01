@@ -1,4 +1,4 @@
-Track status, artists filed under SI (built Fri Jan 1, 1:35 PM PST (21:35 UTC)). Times in UTC.
+Track status, artists filed under SI (built Fri Jan 1, 1:45 PM PST (21:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Siddhartha — 00:00 | last aired 2026-12-21 09:27 | normal pick now | request now
@@ -16,7 +16,7 @@ WAIT Simon & Garfunkel — The Boxer | last aired 2027-01-01 05:00 | normal pick
 OK   Simon & Garfunkel — The Sound of Silence (Acoustic Version) | last aired 2026-12-26 13:47 | normal pick now | request now
 WAIT Simon Trpčeski — Suite bergamasque, CD 82, L. 75: III. Clair de lune | last aired 2026-12-30 07:33 | normal pick from 2027-01-02 07:33 | request from 2027-01-02 07:33
 WAIT Simple Minds — Alive And Kicking (Remastered 2002) | last aired 2027-01-01 00:08 | normal pick from 2027-01-02 12:08 | request now
-OK   Simple Minds — Don't You (Forget About Me) | last aired 2026-12-27 03:07 | normal pick now | request now
+WAIT Simple Minds — Don't You (Forget About Me) | last aired 2027-01-01 21:40 | normal pick from 2027-01-03 09:40 | request from 2027-01-02 17:40
 OK   Simple Minds — Someone Somewhere (In Summertime) | last aired 2026-12-28 19:37 | normal pick now | request now
 OK   Simple Plan — Untitled (How Could This Happen to Me?) | last aired 2026-12-06 00:20 | normal pick now | request now
 OK   Sinéad O'Connor — Nothing Compares 2 U (2009 Remaster) | last aired 2026-12-28 11:21 | normal pick now | request now
