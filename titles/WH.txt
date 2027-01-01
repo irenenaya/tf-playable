@@ -1,4 +1,4 @@
-Track status, song titles filed under WH (built Fri Jan 1, 11:45 AM PST (19:45 UTC)). Times in UTC.
+Track status, song titles filed under WH (built Fri Jan 1, 11:55 AM PST (19:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The Whistleblowers — Laibach | last aired 2026-12-30 06:02 | normal pick now | request now
@@ -15,7 +15,7 @@ OK   What's Going On — Marvin Gaye | last aired 2026-12-28 09:21 | normal pick
 OK   When Did Love Become A Test — Tom Konkle | last aired 2026-12-01 05:54 | normal pick now | request now
 WAIT When I Met You — Apo Hiking Society | last aired 2026-12-31 16:10 | normal pick from 2027-01-02 04:10 | request now
 OK   When I'm Gone — Albert Hammond | last aired 2026-12-02 06:10 | normal pick now | request now
-OK   When Love Comes To Town (Album Version) — U2 | last aired 2026-12-26 20:37 | normal pick now | request now
+WAIT When Love Comes To Town (Album Version) — U2 | last aired 2027-01-01 19:51 | normal pick from 2027-01-03 07:51 | request from 2027-01-02 15:51
 WAIT when the party's over — Billie Eilish | last aired 2027-01-01 13:48 | normal pick from 2027-01-03 01:48 | request from 2027-01-02 09:48
 OK   When the Sun Goes Down — The Jetzons | last aired 2026-11-21 09:30 | normal pick now | request now
 OK   When You Go (That's When You'll Know) — The Altons | last aired 2026-12-05 08:47 | normal pick now | request now
