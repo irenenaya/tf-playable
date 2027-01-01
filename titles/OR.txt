@@ -1,4 +1,4 @@
-Track status, song titles filed under OR (built Fri Jan 1, 3:05 AM PST (11:05 UTC)). Times in UTC.
+Track status, song titles filed under OR (built Fri Jan 1, 3:15 AM PST (11:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) — Gorillaz | last aired 2026-12-31 18:29 | normal pick from 2027-01-02 06:29 | request from 2027-01-01 14:29
@@ -6,5 +6,5 @@ OK   Orange Crush (Remastered) — R.E.M. | last aired 2026-12-28 09:29 | normal
 WAIT Orange Sky — Alexi Murdoch | last aired 2027-01-01 06:51 | normal pick from 2027-01-02 18:51 | request from 2027-01-02 02:51
 OK   Orchestral Suite No. 3 in D Major, BMV 1068 "Air On The G String" - Air on the G String — Khatia Buniatishvili | last aired 2026-12-27 20:30 | normal pick now | request now
 OK   ORDER:SCORE — Pent Up Pup | last aired 2026-11-24 09:38 | normal pick now | request now
-WAIT Ordinary World — Duran Duran | last aired 2026-12-30 23:11 | normal pick from 2027-01-01 11:11 | request now
+OK   Ordinary World — Duran Duran | last aired 2026-12-30 23:11 | normal pick now | request now
 WAIT Organic Rust — Alfa Mist | last aired 2026-12-31 04:06 | normal pick from 2027-01-01 16:06 | request now
