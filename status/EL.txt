@@ -1,9 +1,9 @@
-Track status, artists filed under EL (built Thu Dec 31, 8:15 PM PST (04:15 UTC Fri)). Times in UTC.
+Track status, artists filed under EL (built Thu Dec 31, 8:25 PM PST (04:25 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Electric Light Orchestra — Evil Woman | last aired 2026-12-30 08:04 | normal pick now | request now
 WAIT Electric Light Orchestra — Mr. Blue Sky | last aired 2026-12-31 10:18 | normal pick from 2027-01-02 10:18 | request from 2027-01-02 10:18
-WAIT Electric Light Orchestra — Telephone Line | last aired 2026-12-30 16:18 | normal pick from 2027-01-01 04:18 | request now
+OK   Electric Light Orchestra — Telephone Line | last aired 2026-12-30 16:18 | normal pick now | request now
 OK   Electric Light Orchestra — Yours Truly, 2095 | last aired 2026-12-28 22:14 | normal pick now | request now
 WAIT Elis Regina — Águas De Marco | last aired 2027-01-01 03:07 | normal pick from 2027-01-03 03:07 | request from 2027-01-03 03:07
 WAIT Ella Fitzgerald — Bewitched, Bothered And Bewildered | last aired 2026-12-30 02:28 | normal pick from 2027-01-02 02:28 | request from 2027-01-02 02:28
