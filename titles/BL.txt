@@ -1,4 +1,4 @@
-Track status, song titles filed under BL (built Fri Jan 1, 2:45 AM PST (10:45 UTC)). Times in UTC.
+Track status, song titles filed under BL (built Fri Jan 1, 2:55 AM PST (10:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Black Coffee (Single Version) — Peggy Lee | last aired 2027-01-01 09:11 | normal pick from 2027-01-02 21:11 | request from 2027-01-02 05:11
@@ -9,7 +9,7 @@ OK   Black Magic Woman — Percy Faith & His Orchestra | last aired 2026-12-03 1
 WAIT Black Magic Woman — Santana | last aired 2026-12-30 19:17 | normal pick from 2027-01-01 19:17 | request from 2027-01-01 19:17
 OK   Black Refraction — Tim Hecker | last aired 2026-12-25 07:47 | normal pick now | request now
 WAIT Black Roses — Barrington Levy | last aired 2027-01-01 04:10 | normal pick from 2027-01-02 16:10 | request from 2027-01-02 00:10
-OK   Black Sea (Live at Elbphilharmonie) — Hundreds | last aired 2026-12-30 21:37 | normal pick now | request now
+WAIT Black Sea (Live at Elbphilharmonie) — Hundreds | last aired 2027-01-01 10:46 | normal pick from 2027-01-02 22:46 | request from 2027-01-02 06:46
 OK   BLACKOUT — Turnstile | last aired 2026-12-07 19:19 | normal pick now | request now
 OK   Blaue Augen — Ideal | last aired 2026-12-16 09:22 | normal pick now | request now
 OK   Bleached By The Sun — Dot Allison | last aired 2026-12-28 06:53 | normal pick now | request now

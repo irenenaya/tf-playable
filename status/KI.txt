@@ -1,4 +1,4 @@
-Track status, artists filed under KI (built Fri Jan 1, 2:45 AM PST (10:45 UTC)). Times in UTC.
+Track status, artists filed under KI (built Fri Jan 1, 2:55 AM PST (10:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Kid Cudi — Enter Galactic (Love Connection Part I) (Album Version (Explicit)) | last aired 2026-12-12 15:32 | normal pick now | request now
@@ -12,4 +12,4 @@ WAIT King Gizzard & The Lizard Wizard — Crumbling Castle | last aired 2026-12-
 WAIT Kings Of Convenience — Rocky Trail | last aired 2026-12-30 13:25 | normal pick from 2027-01-01 13:25 | request from 2027-01-01 13:25
 OK   Kiss — Rock And Roll All Nite | last aired 2026-12-08 04:23 | normal pick now | request now
 OK   The Killers — Mr. Brightside | last aired 2026-12-28 03:27 | normal pick now | request now
-OK   The Kinks — Waterloo Sunset | last aired 2026-12-30 13:59 | normal pick now | request now
+WAIT The Kinks — Waterloo Sunset | last aired 2027-01-01 10:43 | normal pick from 2027-01-02 22:43 | request from 2027-01-02 06:43
