@@ -1,4 +1,4 @@
-Track status, song titles filed under VI (built Fri Jan 1, 10:15 AM PST (18:15 UTC)). Times in UTC.
+Track status, song titles filed under VI (built Fri Jan 1, 10:25 AM PST (18:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Via Con Me — Paolo Conte | last aired 2026-12-31 01:59 | normal pick from 2027-01-02 01:59 | request from 2027-01-02 01:59
@@ -9,5 +9,5 @@ OK   Vienna (2008 Remaster) — Ultravox | last aired 2026-12-03 12:42 | normal 
 OK   Vienna (Album Version) — Billy Joel | last aired 2026-12-30 17:07 | normal pick now | request now
 WAIT Vienna Calling — Falco | last aired 2026-12-31 23:41 | normal pick from 2027-01-02 11:41 | request from 2027-01-01 19:41
 OK   Viernes, 3AM (2019 Remasterizado) — Serú Girán | last aired 2026-12-03 21:52 | normal pick now | request now
-OK   Vincent — Don McLean | last aired 2026-12-30 16:38 | normal pick now | request now
+WAIT Vincent — Don McLean | last aired 2027-01-01 18:12 | normal pick from 2027-01-03 18:12 | request from 2027-01-03 18:12
 WAIT Vía Láctea — Zoé | last aired 2027-01-01 06:06 | normal pick from 2027-01-02 18:06 | request from 2027-01-02 02:06
