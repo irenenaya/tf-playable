@@ -1,9 +1,10 @@
-Track status, artists filed under PO (built Fri Jan 1, 9:55 AM PST (17:55 UTC)). Times in UTC.
+Track status, artists filed under PO (built Fri Jan 1, 10:05 AM PST (18:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Polar Sun — Caribou | last aired 2026-12-03 03:18 | normal pick now | request now
 OK   Pop Evil — Breathe Again | last aired 2026-12-04 19:19 | normal pick now | request now
 OK   Pornophonique — Sad Robot | last aired 2026-12-04 21:21 | normal pick now | request now
+WAIT Pornophonique — Son Of A Preacher Man | last aired 2027-01-01 16:10 | normal pick from 2027-01-03 04:10 | request from 2027-01-02 12:10
 OK   Portishead — Glory Box (Album Version) | last aired 2026-12-26 13:54 | normal pick now | request now
 OK   Portishead — It Could Be Sweet | last aired 2026-12-30 11:11 | normal pick now | request now
 OK   Portishead — Roads | last aired 2026-12-27 15:49 | normal pick now | request now
