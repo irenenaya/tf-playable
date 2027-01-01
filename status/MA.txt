@@ -1,4 +1,4 @@
-Track status, artists filed under MA (built Fri Jan 1, 3:15 PM PST (23:15 UTC)). Times in UTC.
+Track status, artists filed under MA (built Fri Jan 1, 3:25 PM PST (23:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   M/A/R/R/S — Pump Up The Volume (UK 12" Remix) | last aired 2026-12-04 09:15 | normal pick now | request now
@@ -27,7 +27,7 @@ OK   Mariah Carey — O Holy Night | last aired 2026-12-25 17:36 | normal pick n
 OK   Marie Vaunt — That Acid | last aired 2026-11-18 16:12 | normal pick now | request now
 OK   Marija Šerifović — Molitva | last aired 2026-12-18 09:10 | normal pick now | request now
 OK   Marilyn Manson — The Love Song | last aired 2026-11-21 22:35 | normal pick now | request now
-WAIT Marisa Monte — Beija Eu | last aired 2027-01-01 03:20 | normal pick from 2027-01-02 15:20 | request from 2027-01-01 23:20
+WAIT Marisa Monte — Beija Eu | last aired 2027-01-01 03:20 | normal pick from 2027-01-02 15:20 | request now
 OK   Mariya Takeuchi — Plastic Love | last aired 2026-12-30 15:10 | normal pick now | request now
 WAIT Mariza — Ó gente da minha terra | last aired 2027-01-01 00:20 | normal pick from 2027-01-02 12:20 | request now
 OK   Mark Hollis — A Life (1895 - 1915) | last aired 2026-11-30 00:28 | normal pick now | request now
@@ -74,6 +74,6 @@ OK   The Magnetic Fields — Absolutely Cuckoo | last aired 2026-11-23 13:10 | n
 WAIT The Magnetic Fields — All My Little Words | last aired 2027-01-01 19:48 | normal pick from 2027-01-03 07:48 | request from 2027-01-02 15:48
 OK   The Magnetic Fields — Born on a Train | last aired 2026-12-29 10:02 | normal pick now | request now
 OK   The Magnetic Fields — Papa Was a Rodeo | last aired 2026-12-23 21:17 | normal pick now | request now
-WAIT The Magnetic Fields — The Book of Love | last aired 2026-12-31 11:18 | normal pick from 2027-01-01 23:18 | request now
+OK   The Magnetic Fields — The Book of Love | last aired 2026-12-31 11:18 | normal pick now | request now
 OK   The Mamas & The Papas — California Dreamin' (Single Version) | last aired 2026-12-30 17:48 | normal pick now | request now
 OK   The Marías — Cariño | last aired 2026-11-30 00:36 | normal pick now | request now

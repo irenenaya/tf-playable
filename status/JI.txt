@@ -1,9 +1,9 @@
-Track status, artists filed under JI (built Fri Jan 1, 3:15 PM PST (23:15 UTC)). Times in UTC.
+Track status, artists filed under JI (built Fri Jan 1, 3:25 PM PST (23:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Jill Scott — Golden | last aired 2027-01-01 14:31 | normal pick from 2027-01-03 14:31 | request from 2027-01-03 14:31
 OK   Jim Croce — Operator (That's Not the Way It Feels) | last aired 2026-12-29 05:05 | normal pick now | request now
-OK   Jim James — St. James Infirmary | last aired 2026-12-30 20:00 | normal pick now | request now
+WAIT Jim James — St. James Infirmary | last aired 2027-01-01 23:21 | normal pick from 2027-01-03 11:21 | request from 2027-01-02 19:21
 OK   Jim White — Static on the Radio | last aired 2026-12-29 14:06 | normal pick now | request now
 OK   Jimi Hendrix — Hey Joe (Live At Winterland, San Francisco, CA) | last aired 2026-12-28 20:21 | normal pick now | request now
 OK   Jimi Hendrix — Voodoo Child (Slight Return) | last aired 2026-12-27 06:10 | normal pick now | request now
