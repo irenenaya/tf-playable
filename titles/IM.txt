@@ -1,8 +1,8 @@
-Track status, song titles filed under IM (built Thu Dec 31, 4:05 PM PST (00:05 UTC Fri)). Times in UTC.
+Track status, song titles filed under IM (built Thu Dec 31, 4:15 PM PST (00:15 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   I'm Coming Out — Diana Ross | last aired 2026-12-27 04:28 | normal pick now | request now
-OK   I'm Gonna Be (500 Miles) — The Proclaimers | last aired 2026-12-28 19:53 | normal pick now | request now
+WAIT I'm Gonna Be (500 Miles) — The Proclaimers | last aired 2027-01-01 00:03 | normal pick from 2027-01-02 12:03 | request from 2027-01-01 20:03
 OK   I'm Not Okay (I Promise) — My Chemical Romance | last aired 2026-12-06 00:03 | normal pick now | request now
 OK   I'm So Lonesome I Could Cry (Single Version) — Hank Williams | last aired 2026-12-06 22:21 | normal pick now | request now
 OK   Images — Sun Ra | last aired 2026-12-24 03:30 | normal pick now | request now
