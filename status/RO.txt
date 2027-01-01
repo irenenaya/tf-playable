@@ -1,4 +1,4 @@
-Track status, artists filed under RO (built Thu Dec 31, 8:55 PM PST (04:55 UTC Fri)). Times in UTC.
+Track status, artists filed under RO (built Thu Dec 31, 9:05 PM PST (05:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Robbie Dupree — Steal Away | last aired 2026-12-05 01:23 | normal pick now | request now
@@ -10,6 +10,7 @@ WAIT Roberta Flack — Killing Me Softly With His Song | last aired 2026-12-30 0
 WAIT Roberta Flack — The First Time Ever I Saw Your Face (2020 Remaster) | last aired 2026-12-30 23:27 | normal pick from 2027-01-01 23:27 | request from 2027-01-01 23:27
 OK   Robin Packalen — Kesärenkaat | last aired 2026-12-04 04:23 | normal pick now | request now
 OK   Rock appetizers — Child in Time (Special Version) | last aired 2026-09-22 21:18 | normal pick now | request now
+WAIT Rod Stewart — Auld Lang Syne | last aired 2027-01-01 00:00 | normal pick from 2027-01-02 12:00 | request from 2027-01-01 20:00
 OK   Rodrigo Leão — Pasión (Album Version) | last aired 2026-12-29 09:06 | normal pick now | request now
 OK   Rodrigo y Gabriela — Libertango | last aired 2026-12-29 16:51 | normal pick now | request now
 OK   Roland Dyens — Fuoco (Libra Sonatine) | last aired 2026-12-28 20:31 | normal pick now | request now
@@ -25,7 +26,7 @@ OK   Roy Orbison — Oh, Pretty Woman | last aired 2026-12-27 01:21 | normal pic
 OK   Royal Blood — Boilermaker | last aired 2026-12-05 22:19 | normal pick now | request now
 OK   Rozen — Voice of NO Return | last aired 2026-12-09 02:05 | normal pick now | request now
 OK   Róisín Murphy — Murphy's Law (Album Version) | last aired 2026-12-26 09:15 | normal pick now | request now
-WAIT Röyksopp — Eple | last aired 2027-01-01 02:27 | normal pick from 2027-01-03 02:27 | request from 2027-01-03 02:27
+WAIT Röyksopp — Eple | last aired 2027-01-01 02:28 | normal pick from 2027-01-03 02:28 | request from 2027-01-03 02:28
 OK   The Rolling Stones — Paint It, Black | last aired 2026-12-29 01:02 | normal pick now | request now
 OK   The Rolling Stones — Street Fighting Man | last aired 2026-12-26 20:03 | normal pick now | request now
 OK   The Rolling Stones — Sweet Sounds Of Heaven | last aired 2026-12-09 00:09 | normal pick now | request now
