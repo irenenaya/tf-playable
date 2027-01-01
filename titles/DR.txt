@@ -1,4 +1,4 @@
-Track status, song titles filed under DR (built Fri Jan 1, 6:15 AM PST (14:15 UTC)). Times in UTC.
+Track status, song titles filed under DR (built Fri Jan 1, 6:25 AM PST (14:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   DRAW THE LINE — From Fall to Spring | last aired 2026-12-04 12:51 | normal pick now | request now
@@ -6,7 +6,7 @@ WAIT Dream 3 (in the midst of my life) — Max Richter | last aired 2027-01-01 1
 OK   Dream Brother — Jeff Buckley | last aired 2026-12-30 04:28 | normal pick now | request now
 WAIT Dream On — Aerosmith | last aired 2026-12-31 18:03 | normal pick from 2027-01-02 06:03 | request now
 OK   Dreamin' (Album Version) — George Benson | last aired 2026-12-16 05:38 | normal pick now | request now
-OK   Dreams (2001 Remaster) — Fleetwood Mac | last aired 2026-12-21 22:46 | normal pick now | request now
+WAIT Dreams (2001 Remaster) — Fleetwood Mac | last aired 2027-01-01 14:21 | normal pick from 2027-01-03 14:21 | request from 2027-01-03 14:21
 OK   Dreams (2004 Remaster) — Fleetwood Mac | last aired 2026-12-28 16:05 | normal pick now | request now
 WAIT Dreams — The Cranberries | last aired 2027-01-01 08:28 | normal pick from 2027-01-03 08:28 | request from 2027-01-03 08:28
 OK   Drink — Alestorm | last aired 2026-12-09 22:27 | normal pick now | request now

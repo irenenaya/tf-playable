@@ -1,9 +1,9 @@
-Track status, artists filed under PE (built Fri Jan 1, 6:15 AM PST (14:15 UTC)). Times in UTC.
+Track status, artists filed under PE (built Fri Jan 1, 6:25 AM PST (14:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Pearl Jam — Yellow Ledbetter | last aired 2026-12-29 17:10 | normal pick now | request now
 OK   Pebe Sebert — City's Burning | last aired 2026-11-18 17:39 | normal pick now | request now
-WAIT Pedro Infante — Amorcito corazón | last aired 2026-12-31 02:21 | normal pick from 2027-01-01 14:21 | request now
+OK   Pedro Infante — Amorcito corazón | last aired 2026-12-31 02:21 | normal pick now | request now
 OK   Peeping Tom — Your Neighborhood Spaceman | last aired 2026-12-24 03:37 | normal pick now | request now
 OK   Peggy Gou — Starry Night | last aired 2026-12-29 04:10 | normal pick now | request now
 WAIT Peggy Lee — Black Coffee (Single Version) | last aired 2027-01-01 09:12 | normal pick from 2027-01-02 21:12 | request from 2027-01-02 05:12
@@ -27,5 +27,5 @@ OK   Peter Gabriel — Sledgehammer | last aired 2026-12-29 21:46 | normal pick 
 WAIT Peter Gabriel — The Feeling Begins (Remastered 2002) | last aired 2026-12-31 12:17 | normal pick from 2027-01-02 00:17 | request now
 WAIT Peter Jablonski — Waltz No.19 in A minor, Op.posth. - Chopin: Waltz No. 19 in A minor, Op. posth. | last aired 2026-12-31 23:45 | normal pick from 2027-01-02 23:45 | request from 2027-01-02 23:45
 OK   Petit Biscuit — Sunset Lover | last aired 2026-12-28 19:57 | normal pick now | request now
-WAIT Petra Haden — Moon River | last aired 2026-12-30 14:18 | normal pick from 2027-01-01 14:18 | request from 2027-01-01 14:18
+OK   Petra Haden — Moon River | last aired 2026-12-30 14:18 | normal pick now | request now
 OK   Petra — This Means War | last aired 2026-11-11 22:27 | normal pick now | request now
