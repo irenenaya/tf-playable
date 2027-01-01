@@ -1,7 +1,7 @@
-Track status, artists filed under JI (built Fri Jan 1, 6:25 AM PST (14:25 UTC)). Times in UTC.
+Track status, artists filed under JI (built Fri Jan 1, 6:35 AM PST (14:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Jill Scott — Golden | last aired 2026-12-23 00:22 | normal pick now | request now
+WAIT Jill Scott — Golden | last aired 2027-01-01 14:31 | normal pick from 2027-01-03 14:31 | request from 2027-01-03 14:31
 OK   Jim Croce — Operator (That's Not the Way It Feels) | last aired 2026-12-29 05:05 | normal pick now | request now
 OK   Jim James — St. James Infirmary | last aired 2026-12-30 20:00 | normal pick now | request now
 OK   Jim White — Static on the Radio | last aired 2026-12-29 14:06 | normal pick now | request now
