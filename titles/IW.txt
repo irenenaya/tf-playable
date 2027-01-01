@@ -1,4 +1,4 @@
-Track status, song titles filed under IW (built Fri Jan 1, 12:55 PM PST (20:55 UTC)). Times in UTC.
+Track status, song titles filed under IW (built Fri Jan 1, 1:05 PM PST (21:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   I Wanna Be Adored — The Stone Roses | last aired 2026-12-22 10:03 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   I Want It That Way — Backstreet Boys | last aired 2026-12-04 00:55 | norm
 OK   I Want To Come Home For Christmas (Long Version) — Marvin Gaye | last aired 2026-12-25 19:56 | normal pick now | request now
 WAIT I Will Always Love You — Dolly Parton | last aired 2027-01-01 15:53 | normal pick from 2027-01-03 03:53 | request from 2027-01-02 11:53
 OK   I Will Follow Him (karaoke-version) As Made Famous By: Whoopi Goldberg — Studio Group | last aired 2026-11-22 13:14 | normal pick now | request now
-OK   I Will Survive — Gloria Gaynor | last aired 2026-10-30 02:48 | normal pick now | request now
+WAIT I Will Survive — Gloria Gaynor | last aired 2027-01-01 20:58 | normal pick from 2027-01-03 08:58 | request from 2027-01-02 16:58
 OK   I Wish — Stevie Wonder | last aired 2026-12-30 15:01 | normal pick now | request now
 OK   I Won't Back Down — Tom Petty | last aired 2026-12-26 20:21 | normal pick now | request now
 OK   I Wonder (Album Version) — Mahavishnu Orchestra | last aired 2026-12-03 04:57 | normal pick now | request now
