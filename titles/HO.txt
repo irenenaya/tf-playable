@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Thu Dec 31, 4:45 PM PST (00:45 UTC Fri)). Times in UTC.
+Track status, song titles filed under HO (built Thu Dec 31, 4:55 PM PST (00:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Hold Me Now (Album Version) — Johnny Logan | last aired 2026-12-26 10:00 | normal pick now | request now
@@ -13,7 +13,7 @@ WAIT Homeward Bound — Simon & Garfunkel | last aired 2026-12-31 00:54 | normal
 OK   Honesty (Album Version) — Billy Joel | last aired 2026-12-08 00:31 | normal pick now | request now
 OK   Honey Bones — Dope Lemon | last aired 2026-12-29 12:40 | normal pick now | request now
 OK   Hong Kong — Gorillaz | last aired 2026-12-08 01:59 | normal pick now | request now
-WAIT Hope Road (A-Z Route) — Anne Clark | last aired 2026-12-30 12:54 | normal pick from 2027-01-01 00:54 | request now
+OK   Hope Road (A-Z Route) — Anne Clark | last aired 2026-12-30 12:54 | normal pick now | request now
 OK   Hopopono — GoGo Penguin | last aired 2026-12-06 18:25 | normal pick now | request now
 WAIT Hoppípolla — Sigur Rós | last aired 2026-12-31 11:41 | normal pick from 2027-01-03 11:41 | request from 2027-01-03 11:41
 OK   HOT TO GO! — Chappell Roan | last aired 2026-12-04 06:39 | normal pick now | request now
