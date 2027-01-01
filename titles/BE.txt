@@ -1,4 +1,4 @@
-Track status, song titles filed under BE (built Thu Dec 31, 7:55 PM PST (03:55 UTC Fri)). Times in UTC.
+Track status, song titles filed under BE (built Thu Dec 31, 8:05 PM PST (04:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Be (Introduction Of Jonathan) — Neil Diamond | last aired 2026-12-16 01:42 | normal pick now | request now
@@ -13,7 +13,7 @@ WAIT Beija Eu — Marisa Monte | last aired 2027-01-01 03:19 | normal pick from 
 OK   Being Is Bewildering — Moloko | last aired 2026-12-15 05:40 | normal pick now | request now
 OK   Belinda Says — Alvvays | last aired 2026-12-12 19:00 | normal pick now | request now
 OK   Berghain — ROSALÍA | last aired 2026-11-05 04:35 | normal pick now | request now
-OK   Berimbau/Consolacao (Album Version) — Sergio Mendes | last aired 2026-12-21 20:42 | normal pick now | request now
+WAIT Berimbau/Consolacao (Album Version) — Sergio Mendes | last aired 2027-01-01 03:53 | normal pick from 2027-01-02 15:53 | request from 2027-01-01 23:53
 WAIT Better Together — Jack Johnson | last aired 2026-12-31 06:08 | normal pick from 2027-01-03 06:08 | request from 2027-01-03 06:08
 OK   Better Version Of Me (Album Version) — Fiona Apple | last aired 2026-12-28 12:27 | normal pick now | request now
 OK   Betting on Trains (Remastered 2025) — Hem | last aired 2026-12-29 10:06 | normal pick now | request now

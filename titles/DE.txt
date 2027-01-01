@@ -1,4 +1,4 @@
-Track status, song titles filed under DE (built Thu Dec 31, 7:55 PM PST (03:55 UTC Fri)). Times in UTC.
+Track status, song titles filed under DE (built Thu Dec 31, 8:05 PM PST (04:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT De Música Ligera (Remasterizado 2007) — Soda Stereo | last aired 2027-01-01 03:10 | normal pick from 2027-01-02 15:10 | request from 2027-01-01 23:10
@@ -15,7 +15,7 @@ OK   Denkmal — Wir Sind Helden | last aired 2026-12-02 16:14 | normal pick now
 WAIT Departures (from 'Departures') — Joe Hisaishi | last aired 2026-12-31 01:00 | normal pick from 2027-01-02 01:00 | request from 2027-01-02 01:00
 WAIT Desert Rose (Album Version) — Sting | last aired 2026-12-31 22:38 | normal pick from 2027-01-02 10:38 | request from 2027-01-01 18:38
 OK   Desolate July — Sons Of Apollo | last aired 2026-11-28 12:57 | normal pick now | request now
-OK   Despacito — Luis Fonsi | last aired 2026-12-08 14:50 | normal pick now | request now
+WAIT Despacito — Luis Fonsi | last aired 2027-01-01 03:58 | normal pick from 2027-01-02 15:58 | request from 2027-01-01 23:58
 OK   Desperado (Live On MTV, 1994) — Eagles | last aired 2026-12-25 04:01 | normal pick now | request now
 OK   Desperados III Main Theme — Filippo Beck Peccoz | last aired 2026-11-20 22:51 | normal pick now | request now
 OK   Detectorists (Original Soundtrack from the TV Series) — Johnny Flynn | last aired 2026-12-30 03:31 | normal pick now | request now
