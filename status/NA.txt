@@ -1,4 +1,4 @@
-Track status, artists filed under NA (built Fri Jan 1, 3:25 PM PST (23:25 UTC)). Times in UTC.
+Track status, artists filed under NA (built Fri Jan 1, 3:35 PM PST (23:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Nancy Wilson — Guess Who I Saw Today | last aired 2026-12-23 17:59 | normal pick now | request now
@@ -7,7 +7,7 @@ OK   Nanowar of Steel — Valhalleluja | last aired 2026-12-05 16:17 | normal pi
 OK   Nat King Cole — (I Love You) For Sentimental Reasons | last aired 2026-12-25 22:25 | normal pick now | request now
 OK   Nat King Cole — Autumn Leaves | last aired 2026-12-27 23:40 | normal pick now | request now
 OK   Nat King Cole — L-O-V-E | last aired 2026-12-30 02:08 | normal pick now | request now
-OK   Nat King Cole — Nature Boy | last aired 2026-12-25 08:46 | normal pick now | request now
+WAIT Nat King Cole — Nature Boy | last aired 2027-01-01 23:27 | normal pick from 2027-01-03 23:27 | request from 2027-01-03 23:27
 OK   Nat King Cole — The Christmas Song (Merry Christmas To You) | last aired 2026-12-25 12:58 | normal pick now | request now
 OK   Natalie Cole — At Last | last aired 2026-12-25 19:39 | normal pick now | request now
 OK   Natalie Imbruglia — Torn | last aired 2026-12-27 17:08 | normal pick now | request now
