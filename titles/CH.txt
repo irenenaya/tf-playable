@@ -1,4 +1,4 @@
-Track status, song titles filed under CH (built Thu Dec 31, 9:45 PM PST (05:45 UTC Fri)). Times in UTC.
+Track status, song titles filed under CH (built Thu Dec 31, 9:55 PM PST (05:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Cha Cha Cha — Käärijä | last aired 2026-12-30 06:35 | normal pick now | request now
@@ -35,4 +35,4 @@ OK   Christmas Time Is Here (Instrumental) — Vince Guaraldi Trio | last aired 
 OK   Christmas Time Is Here — Diana Krall | last aired 2026-12-25 12:02 | normal pick now | request now
 OK   Christmas Wrapping — The Waitresses | last aired 2026-12-25 09:12 | normal pick now | request now
 OK   The Christmas Song (Merry Christmas To You) — Nat King Cole | last aired 2026-12-25 12:58 | normal pick now | request now
-OK   The Christmas Waltz — Norah Jones | last aired 2026-12-25 14:04 | normal pick now | request now
+WAIT The Christmas Waltz — Norah Jones | last aired 2027-01-01 05:48 | normal pick from 2027-01-03 05:48 | request from 2027-01-03 05:48
