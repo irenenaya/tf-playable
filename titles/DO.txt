@@ -1,4 +1,4 @@
-Track status, song titles filed under DO (built Fri Jan 1, 10:25 AM PST (18:25 UTC)). Times in UTC.
+Track status, song titles filed under DO (built Fri Jan 1, 10:35 AM PST (18:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   (Don't Fear) The Reaper — Blue Öyster Cult | last aired 2026-12-31 03:41 | normal pick now | request now
@@ -14,7 +14,7 @@ OK   Don't Delete The Kisses — Wolf Alice | last aired 2026-12-30 22:41 | norm
 WAIT Don't Dream It's Over — Crowded House | last aired 2026-12-31 10:54 | normal pick from 2027-01-01 22:54 | request now
 WAIT Don't Give Up (2012 Remaster) — Peter Gabriel | last aired 2026-12-31 19:48 | normal pick from 2027-01-02 07:48 | request now
 OK   Don't Look Any Further (Single Version) — Dennis Edwards | last aired 2026-12-30 15:05 | normal pick now | request now
-WAIT Don't Shut Me Down — ABBA | last aired 2026-12-31 06:30 | normal pick from 2027-01-01 18:30 | request now
+OK   Don't Shut Me Down — ABBA | last aired 2026-12-31 06:30 | normal pick now | request now
 OK   Don't Start Now — Dua Lipa | last aired 2026-12-27 04:12 | normal pick now | request now
 WAIT Don't Stop Believin' (Album Version) — Journey | last aired 2026-12-31 16:48 | normal pick from 2027-01-02 04:48 | request now
 WAIT Don't Stop Me Now (Remastered 2011) — Queen | last aired 2027-01-01 16:35 | normal pick from 2027-01-03 04:35 | request from 2027-01-02 12:35
