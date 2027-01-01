@@ -1,4 +1,4 @@
-Track status, artists filed under RA (built Fri Jan 1, 2:55 PM PST (22:55 UTC)). Times in UTC.
+Track status, artists filed under RA (built Fri Jan 1, 3:05 PM PST (23:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Radiohead — Paranoid Android | last aired 2027-01-01 18:28 | normal pick from 2027-01-03 18:28 | request from 2027-01-03 18:28
@@ -14,4 +14,4 @@ OK   Rayland Baxter — Objects In The Mirror | last aired 2026-11-28 02:32 | no
 OK   The Rah Band — Clouds Across the Moon | last aired 2026-12-28 19:42 | normal pick now | request now
 OK   The Rah Band — Messages from the Stars (Remaster) | last aired 2026-12-31 09:43 | normal pick now | request now
 OK   The Ray Charles Singers — Sweet Little Mountain Bird | last aired 2026-12-22 13:05 | normal pick now | request now
-OK   The Ray Conniff Singers — Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) | last aired 2026-12-07 11:36 | normal pick now | request now
+WAIT The Ray Conniff Singers — Somewhere, My Love (Lara's Theme from "Doctor Zhivago") (Album Version) | last aired 2027-01-01 22:54 | normal pick from 2027-01-03 10:54 | request from 2027-01-02 18:54
