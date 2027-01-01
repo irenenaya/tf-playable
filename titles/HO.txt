@@ -1,4 +1,4 @@
-Track status, song titles filed under HO (built Fri Jan 1, 2:25 AM PST (10:25 UTC)). Times in UTC.
+Track status, song titles filed under HO (built Fri Jan 1, 2:35 AM PST (10:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Hold Me Now (Album Version) — Johnny Logan | last aired 2026-12-26 10:00 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT Holding Out for a Hero (From "Footloose" Soundtrack) — Bonnie Tyler | las
 OK   Holiday (Remastered 2015) — Scorpions | last aired 2026-11-19 22:21 | normal pick now | request now
 WAIT Holiday — Madonna | last aired 2026-12-31 17:36 | normal pick from 2027-01-02 05:36 | request from 2027-01-01 13:36
 WAIT Holocene — Bon Iver | last aired 2026-12-31 08:11 | normal pick from 2027-01-03 08:11 | request from 2027-01-03 08:11
-WAIT Holy Water (Album Version) — Soundgarden | last aired 2026-12-30 22:30 | normal pick from 2027-01-01 10:30 | request now
+OK   Holy Water (Album Version) — Soundgarden | last aired 2026-12-30 22:30 | normal pick now | request now
 WAIT Home At Last — Steely Dan | last aired 2027-01-01 04:39 | normal pick from 2027-01-03 04:39 | request from 2027-01-03 04:39
 WAIT Homeward Bound — Simon & Garfunkel | last aired 2026-12-31 00:54 | normal pick from 2027-01-01 12:54 | request now
 OK   Honesty (Album Version) — Billy Joel | last aired 2026-12-08 00:31 | normal pick now | request now
