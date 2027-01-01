@@ -1,4 +1,4 @@
-Track status, song titles filed under RI (built Thu Dec 31, 6:45 PM PST (02:45 UTC Fri)). Times in UTC.
+Track status, song titles filed under RI (built Thu Dec 31, 6:55 PM PST (02:55 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Richter: Shadow Journal — Tilda Swinton | last aired 2026-12-31 07:17 | normal pick from 2027-01-01 19:17 | request from 2027-01-01 03:17
@@ -18,5 +18,5 @@ OK   River — Herbie Hancock | last aired 2026-12-23 14:57 | normal pick now | 
 WAIT River — Joni Mitchell | last aired 2026-12-31 09:50 | normal pick from 2027-01-03 09:50 | request from 2027-01-03 09:50
 WAIT Riviera Paradise — Stevie Ray Vaughan & Double Trouble | last aired 2026-12-31 14:47 | normal pick from 2027-01-02 02:47 | request from 2027-01-01 10:47
 OK   The Rite of Spring (1913 Version) - Le Sacre du Printemps (The Rite of Spring): Les augures printaniers (Danses des adolescentes) [The Augurs of Spring (Dance of the Young Girls)] (1913 Version) — Leonard Bernstein | last aired 2026-11-10 02:39 | normal pick now | request now
-WAIT The River — Bruce Springsteen | last aired 2026-12-30 14:48 | normal pick from 2027-01-01 02:48 | request now
+OK   The River — Bruce Springsteen | last aired 2026-12-30 14:48 | normal pick now | request now
 WAIT The River of Dreams (Album Version) — Billy Joel | last aired 2026-12-30 14:14 | normal pick from 2027-01-01 14:14 | request from 2027-01-01 14:14
