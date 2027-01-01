@@ -1,4 +1,4 @@
-Track status, artists filed under DI (built Fri Jan 1, 7:05 AM PST (15:05 UTC)). Times in UTC.
+Track status, artists filed under DI (built Fri Jan 1, 7:15 AM PST (15:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Diana Krall — A Case Of You (Live) | last aired 2026-12-23 20:04 | normal pick now | request now
@@ -7,7 +7,7 @@ WAIT Diana Krall — How Deep Is The Ocean | last aired 2027-01-01 10:21 | norma
 OK   Diana Ross — I'm Coming Out | last aired 2026-12-27 04:28 | normal pick now | request now
 OK   Diana Ross — Muscles | last aired 2026-12-04 14:22 | normal pick now | request now
 OK   Die Fantastischen Vier — MfG - Mit freundlichen Grüßen (2022) | last aired 2026-11-22 20:39 | normal pick now | request now
-WAIT DIIV — Doused | last aired 2026-12-31 03:07 | normal pick from 2027-01-01 15:07 | request now
+OK   DIIV — Doused | last aired 2026-12-31 03:07 | normal pick now | request now
 OK   Dire Straits — Brothers in Arms | last aired 2026-12-28 05:23 | normal pick now | request now
 OK   Dire Straits — Money for Nothing | last aired 2026-12-30 18:35 | normal pick now | request now
 WAIT Dire Straits — Sultans of Swing | last aired 2027-01-01 13:52 | normal pick from 2027-01-03 01:52 | request from 2027-01-02 09:52
