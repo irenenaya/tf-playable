@@ -1,4 +1,4 @@
-Track status, artists filed under GO (built Fri Jan 1, 5:55 AM PST (13:55 UTC)). Times in UTC.
+Track status, artists filed under GO (built Fri Jan 1, 6:05 AM PST (14:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Go_A — SHUM | last aired 2026-12-28 23:50 | normal pick now | request now
@@ -12,7 +12,7 @@ WAIT Gorillaz — Damascus (feat. Omar Souleyman and Yasiin Bey) | last aired 20
 OK   Gorillaz — Empire Ants (feat. Little Dragon) | last aired 2026-12-03 13:37 | normal pick now | request now
 WAIT Gorillaz — Hong Kong | last aired 2027-01-01 04:49 | normal pick from 2027-01-02 16:49 | request from 2027-01-02 00:49
 WAIT Gorillaz — Orange County (feat. Bizarrap, Kara Jackson and Anoushka Shankar) | last aired 2026-12-31 18:29 | normal pick from 2027-01-02 06:29 | request from 2027-01-01 14:29
-WAIT Gorillaz — Pac-Man (feat. ScHoolboy Q) | last aired 2027-01-01 09:27 | normal pick from 2027-01-02 21:27 | request from 2027-01-02 05:27
+WAIT Gorillaz — Pac-Man (feat. ScHoolboy Q) | last aired 2027-01-01 09:28 | normal pick from 2027-01-02 21:28 | request from 2027-01-02 05:28
 OK   Gorillaz — Rock the House | last aired 2026-12-07 15:19 | normal pick now | request now
 OK   Gorillaz — Souk Eye | last aired 2026-12-01 00:41 | normal pick now | request now
 WAIT Gorillaz — The Empty Dream Machine (feat. Black Thought, Johnny Marr and Anoushka Shankar) | last aired 2026-12-31 19:36 | normal pick from 2027-01-02 07:36 | request from 2027-01-01 15:36
