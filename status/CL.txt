@@ -1,7 +1,7 @@
-Track status, artists filed under CL (built Fri Jan 1, 3:45 PM PST (23:45 UTC)). Times in UTC.
+Track status, artists filed under CL (built Fri Jan 1, 3:55 PM PST (23:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Claire Chevallier — Je te veux | last aired 2026-12-30 13:22 | normal pick now | request now
+WAIT Claire Chevallier — Je te veux | last aired 2027-01-01 23:51 | normal pick from 2027-01-03 23:51 | request from 2027-01-03 23:51
 OK   Clannad — Theme From Harry's Game | last aired 2026-12-29 00:51 | normal pick now | request now
 OK   Claude Debussy — Clair de Lune: I | last aired 2026-12-27 20:54 | normal pick now | request now
 OK   Claudio Constantini — Noctilune No. 1 (Bandoneon Solo) | last aired 2026-12-29 09:51 | normal pick now | request now
