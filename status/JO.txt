@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Thu Dec 31, 3:55 PM PST (23:55 UTC)). Times in UTC.
+Track status, artists filed under JO (built Thu Dec 31, 4:05 PM PST (00:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-26 05:41 | normal pick now | request now
@@ -28,7 +28,7 @@ OK   John Lee Hooker — Boom Boom | last aired 2026-12-06 01:13 | normal pick n
 WAIT John Lee Hooker — I Cover the Waterfront | last aired 2026-12-30 14:53 | normal pick from 2027-01-01 02:53 | request now
 WAIT John Lennon — Give Peace A Chance (Remastered 2010) | last aired 2026-12-31 20:38 | normal pick from 2027-01-02 08:38 | request from 2027-01-01 16:38
 OK   John Lennon — Happy Xmas (War Is Over) (Ultimate Mix) | last aired 2026-12-25 09:28 | normal pick now | request now
-WAIT John Lennon — Imagine (Remastered 2010) | last aired 2026-12-31 20:00 | normal pick from 2027-01-02 08:00 | request from 2027-01-01 16:00
+WAIT John Lennon — Imagine (Remastered 2010) | last aired 2026-12-31 20:01 | normal pick from 2027-01-02 08:01 | request from 2027-01-01 16:01
 OK   John Lennon — Instant Karma! (We All Shine On) (Ultimate Mix) | last aired 2026-12-07 06:24 | normal pick now | request now
 OK   John Lennon — Watching The Wheels (Remastered 2010) | last aired 2026-12-29 08:53 | normal pick now | request now
 OK   John Mayer — New Light | last aired 2026-12-28 19:13 | normal pick now | request now
@@ -59,5 +59,5 @@ WAIT Journey — Don't Stop Believin' (Album Version) | last aired 2026-12-31 16
 OK   Journey — Lights (Album Version) | last aired 2026-12-25 14:53 | normal pick now | request now
 OK   Joywave — In Clover | last aired 2026-12-03 01:59 | normal pick now | request now
 OK   Joywave — Rumors | last aired 2026-12-04 18:30 | normal pick now | request now
-WAIT João Gilberto — Chega de Saudade | last aired 2026-12-31 21:39 | normal pick from 2027-01-02 21:39 | request from 2027-01-02 21:39
+WAIT João Gilberto — Chega de Saudade | last aired 2026-12-31 21:40 | normal pick from 2027-01-02 21:40 | request from 2027-01-02 21:40
 OK   João Gilberto — Garota de Ipanema (Live) | last aired 2026-12-24 11:14 | normal pick now | request now

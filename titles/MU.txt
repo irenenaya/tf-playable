@@ -1,4 +1,4 @@
-Track status, song titles filed under MU (built Thu Dec 31, 3:55 PM PST (23:55 UTC)). Times in UTC.
+Track status, song titles filed under MU (built Thu Dec 31, 4:05 PM PST (00:05 UTC Fri)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Muchacha Ojos De Papel (Live) — Luis Alberto Spinetta | last aired 2026-12-25 04:31 | normal pick now | request now
@@ -7,4 +7,5 @@ OK   Murphy's Law (Album Version) — Róisín Murphy | last aired 2026-12-26 09
 OK   Muscles — Diana Ross | last aired 2026-12-04 14:22 | normal pick now | request now
 OK   Music for 18 Musicians - Pulses — Colin Currie | last aired 2026-12-27 17:49 | normal pick now | request now
 WAIT Music For A Found Harmonium — Penguin Cafe Orchestra | last aired 2026-12-30 13:55 | normal pick from 2027-01-01 13:55 | request from 2027-01-01 13:55
+WAIT Music for the Royal Fireworks, HWV 351 - Handel: Music for the Royal Fireworks, HWV 351: III. La Paix. Largo alla siciliana — Academy of St. Martin in the Fields | last aired 2026-12-31 22:58 | normal pick from 2027-01-02 10:58 | request from 2027-01-01 18:58
 OK   Music Sounds Better With You — Stardust | last aired 2026-12-30 01:25 | normal pick now | request now
