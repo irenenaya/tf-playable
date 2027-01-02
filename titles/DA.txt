@@ -1,4 +1,4 @@
-Track status, song titles filed under DA (built Fri Jan 1, 10:45 PM PST (06:45 UTC Sat)). Times in UTC.
+Track status, song titles filed under DA (built Fri Jan 1, 10:55 PM PST (06:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   D.A.N.C.E. — Justice | last aired 2026-12-27 04:33 | normal pick now | request now
@@ -8,7 +8,7 @@ OK   Damn Right, I've Got the Blues — Buddy Guy | last aired 2026-11-04 23:19 
 WAIT Dance Me to the End of Love — Leonard Cohen | last aired 2026-12-31 10:41 | normal pick from 2027-01-02 10:41 | request from 2027-01-02 10:41
 OK   Dance Of Death — Iron Maiden | last aired 2026-12-16 20:43 | normal pick now | request now
 OK   Dance The Pain Away — Haute & Freddy | last aired 2026-12-09 00:34 | normal pick now | request now
-WAIT Dancing Barefoot — Patti Smith Group | last aired 2026-12-31 18:54 | normal pick from 2027-01-02 06:54 | request now
+OK   Dancing Barefoot — Patti Smith Group | last aired 2026-12-31 18:54 | normal pick now | request now
 OK   Dancing in the Street (2002 Remaster) — David Bowie | last aired 2026-12-26 14:56 | normal pick now | request now
 OK   Dancing Lasha Tumbai — Verka Serduchka | last aired 2026-11-30 20:49 | normal pick now | request now
 OK   Dancing Queen — ABBA | last aired 2026-12-28 04:16 | normal pick now | request now
@@ -21,5 +21,5 @@ OK   Das Model — Kraftwerk | last aired 2026-12-30 18:04 | normal pick now | r
 OK   Day Dreaming (Album Version) — Aretha Franklin | last aired 2026-12-29 15:22 | normal pick now | request now
 OK   Daydream In Blue — I Monster | last aired 2026-12-24 23:39 | normal pick now | request now
 OK   daydreams — Hard Life | last aired 2026-12-07 08:18 | normal pick now | request now
-OK   Dayvan Cowboy — Boards of Canada | last aired 2026-12-29 11:01 | normal pick now | request now
+WAIT Dayvan Cowboy — Boards of Canada | last aired 2027-01-02 06:43 | normal pick from 2027-01-04 06:43 | request from 2027-01-04 06:43
 OK   The Dance — Dafuniks | last aired 2026-12-01 08:28 | normal pick now | request now
