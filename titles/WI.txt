@@ -1,4 +1,4 @@
-Track status, song titles filed under WI (built Fri Jan 1, 8:25 PM PST (04:25 UTC Sat)). Times in UTC.
+Track status, song titles filed under WI (built Fri Jan 1, 8:35 PM PST (04:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Wichita Lineman (Remastered 2001) — Glen Campbell | last aired 2026-12-30 16:15 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Window Seat — Erykah Badu | last aired 2026-12-28 13:58 | normal pick now
 OK   Windowlicker — Aphex Twin | last aired 2026-11-17 13:44 | normal pick now | request now
 OK   Wing — Patti Smith | last aired 2026-12-30 08:51 | normal pick now | request now
 WAIT Winter — Tori Amos | last aired 2027-01-01 02:10 | normal pick from 2027-01-03 02:10 | request from 2027-01-03 02:10
-OK   Wish You Were Here — Pink Floyd | last aired 2026-12-30 16:42 | normal pick now | request now
+WAIT Wish You Were Here — Pink Floyd | last aired 2027-01-02 04:31 | normal pick from 2027-01-04 04:31 | request from 2027-01-04 04:31
 OK   Wishmaster — Nightwish | last aired 2026-12-09 22:30 | normal pick now | request now
 OK   Witchoo — Durand Jones & The Indications | last aired 2026-12-26 17:33 | normal pick now | request now
 WAIT With A Little Help From My Friends (2017 Mix) — The Beatles | last aired 2027-01-01 14:40 | normal pick from 2027-01-03 02:40 | request from 2027-01-02 10:40
