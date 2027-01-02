@@ -1,4 +1,4 @@
-Track status, artists filed under LE (built Fri Jan 1, 7:55 PM PST (03:55 UTC Sat)). Times in UTC.
+Track status, artists filed under LE (built Fri Jan 1, 8:05 PM PST (04:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   LeAnn Rimes — Blue | last aired 2026-12-09 00:06 | normal pick now | request now
@@ -19,7 +19,7 @@ WAIT Leonard Cohen — Anthem | last aired 2026-12-31 22:51 | normal pick from 2
 OK   Leonard Cohen — Avalanche | last aired 2026-12-18 18:53 | normal pick now | request now
 WAIT Leonard Cohen — Bird on the Wire | last aired 2027-01-01 09:19 | normal pick from 2027-01-03 09:19 | request from 2027-01-03 09:19
 WAIT Leonard Cohen — Dance Me to the End of Love | last aired 2026-12-31 10:41 | normal pick from 2027-01-02 10:41 | request from 2027-01-02 10:41
-WAIT Leonard Cohen — Famous Blue Raincoat | last aired 2026-12-30 15:58 | normal pick from 2027-01-02 15:58 | request from 2027-01-02 15:58
+WAIT Leonard Cohen — Famous Blue Raincoat | last aired 2027-01-02 03:58 | normal pick from 2027-01-05 03:58 | request from 2027-01-05 03:58
 WAIT Leonard Cohen — Hallelujah | last aired 2027-01-01 18:01 | normal pick from 2027-01-03 18:01 | request from 2027-01-03 18:01
 OK   Leonard Cohen — So Long, Marianne | last aired 2026-12-30 16:55 | normal pick now | request now
 WAIT Leonard Cohen — Suzanne | last aired 2026-12-31 08:50 | normal pick from 2027-01-02 08:50 | request from 2027-01-02 08:50

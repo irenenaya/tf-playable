@@ -1,4 +1,4 @@
-Track status, artists filed under ME (built Fri Jan 1, 7:55 PM PST (03:55 UTC Sat)). Times in UTC.
+Track status, artists filed under ME (built Fri Jan 1, 8:05 PM PST (04:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Meat Beat Manifesto — Prime Audio Soup | last aired 2026-10-18 11:27 | normal pick now | request now
@@ -13,7 +13,7 @@ OK   Melody Gardot — Over The Rainbow (Live) | last aired 2026-12-31 08:23 | n
 OK   Melody Gardot — Perhaps You'll Wonder Why (The Paris Sessions) | last aired 2026-12-27 08:14 | normal pick now | request now
 OK   Melody Gardot — This Foolish Heart Could Love You | last aired 2026-12-29 01:58 | normal pick now | request now
 WAIT Melody Gardot — Worrisome Heart (Album Version) | last aired 2026-12-31 17:19 | normal pick from 2027-01-03 17:19 | request from 2027-01-03 17:19
-WAIT Men At Work — Down Under | last aired 2026-12-31 15:59 | normal pick from 2027-01-02 03:59 | request now
+OK   Men At Work — Down Under | last aired 2026-12-31 15:59 | normal pick now | request now
 OK   Men At Work — Overkill | last aired 2026-12-31 13:19 | normal pick now | request now
 WAIT Men I Trust — Show Me How | last aired 2027-01-01 04:35 | normal pick from 2027-01-02 16:35 | request now
 WAIT Mercedes Sosa — Gracias a la Vida (En Vivo NY) | last aired 2027-01-01 02:59 | normal pick from 2027-01-03 02:59 | request from 2027-01-03 02:59
