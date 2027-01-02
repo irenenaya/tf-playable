@@ -1,4 +1,4 @@
-Track status, song titles filed under GA (built Sat Jan 2, 3:55 AM PST (11:55 UTC)). Times in UTC.
+Track status, song titles filed under GA (built Sat Jan 2, 4:05 AM PST (12:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Gantz Graf — Autechre | last aired 2026-10-16 00:24 | normal pick now | request now
@@ -7,4 +7,4 @@ OK   Gasoline — The Weeknd | last aired 2026-12-08 19:38 | normal pick now | r
 OK   Gates Of Steiner - Steins;Gate OST — PianoDreams | last aired 2026-11-26 01:02 | normal pick now | request now
 OK   The Gambler — Hollie Col | last aired 2026-12-07 17:05 | normal pick now | request now
 OK   The Gambler — Kenny Rogers | last aired 2026-12-26 21:58 | normal pick now | request now
-OK   The Gardener — The Tallest Man On Earth | last aired 2026-12-28 14:09 | normal pick now | request now
+WAIT The Gardener — The Tallest Man On Earth | last aired 2027-01-02 11:57 | normal pick from 2027-01-03 23:57 | request from 2027-01-03 07:57
