@@ -1,4 +1,4 @@
-Track status, artists filed under BR (built Fri Jan 1, 8:35 PM PST (04:35 UTC Sat)). Times in UTC.
+Track status, artists filed under BR (built Fri Jan 1, 8:45 PM PST (04:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Brainstory — Mnemophobia | last aired 2026-12-01 18:27 | normal pick now | request now
@@ -10,7 +10,7 @@ WAIT Brian Eno — An Ending (Ascent) (Remastered 2019) | last aired 2027-01-01 
 WAIT Brian Eno — Capsule | last aired 2027-01-01 07:54 | normal pick from 2027-01-03 07:54 | request from 2027-01-03 07:54
 WAIT Brian Eno — Deep Blue Day (Remastered 2019) | last aired 2026-12-31 11:37 | normal pick from 2027-01-03 11:37 | request from 2027-01-03 11:37
 OK   Brian Eno — Fullness Of Wind (Variation On 'The Canon In D Major' By Johann Pachelbel) (Remastered 2004) | last aired 2026-12-30 18:44 | normal pick now | request now
-WAIT Brian Eno — Spinning Away | last aired 2026-12-31 16:37 | normal pick from 2027-01-02 04:37 | request now
+OK   Brian Eno — Spinning Away | last aired 2026-12-31 16:37 | normal pick now | request now
 WAIT Brian Eno — The Big Ship (2004 Remaster) | last aired 2026-12-31 09:23 | normal pick from 2027-01-02 09:23 | request from 2027-01-02 09:23
 OK   Brijean — Counting Sheep | last aired 2026-12-22 12:00 | normal pick now | request now
 OK   Bring Me The Horizon — Blessed with a Curse | last aired 2026-12-05 23:29 | normal pick now | request now
