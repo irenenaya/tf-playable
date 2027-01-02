@@ -1,10 +1,10 @@
-Track status, song titles filed under ON (built Fri Jan 1, 7:35 PM PST (03:35 UTC Sat)). Times in UTC.
+Track status, song titles filed under ON (built Fri Jan 1, 7:45 PM PST (03:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   On & On — Erykah Badu | last aired 2026-12-29 15:37 | normal pick now | request now
 OK   On My Own — Patti LaBelle | last aired 2026-12-03 22:57 | normal pick now | request now
 WAIT On the Nature of Daylight — Max Richter | last aired 2026-12-31 08:54 | normal pick from 2027-01-03 08:54 | request from 2027-01-03 08:54
-OK   On The Road Again — Canned Heat | last aired 2026-12-31 01:14 | normal pick now | request now
+WAIT On The Road Again — Canned Heat | last aired 2027-01-02 03:33 | normal pick from 2027-01-03 15:33 | request from 2027-01-02 23:33
 WAIT On the Road Again — Willie Nelson | last aired 2027-01-01 15:33 | normal pick from 2027-01-03 15:33 | request from 2027-01-03 15:33
 WAIT Once Upon a Time in the West (From "Once Upon a Time in the West") — Ennio Morricone | last aired 2027-01-02 00:32 | normal pick from 2027-01-04 00:32 | request from 2027-01-04 00:32
 OK   One (Remastered 2011) — U2 | last aired 2026-12-06 17:21 | normal pick now | request now

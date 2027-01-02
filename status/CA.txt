@@ -1,4 +1,4 @@
-Track status, artists filed under CA (built Fri Jan 1, 7:35 PM PST (03:35 UTC Sat)). Times in UTC.
+Track status, artists filed under CA (built Fri Jan 1, 7:45 PM PST (03:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Caetano Veloso — O Leãozinho (Ao Vivo) | last aired 2026-12-31 21:11 | normal pick from 2027-01-02 09:11 | request now
@@ -9,7 +9,7 @@ WAIT Caifanes — Afuera | last aired 2027-01-01 06:20 | normal pick from 2027-0
 OK   Caifanes — La Negra Tomasa (Bilongo - Version Tropical) | last aired 2026-12-30 22:04 | normal pick now | request now
 OK   Camille — Ta douleur | last aired 2026-12-31 06:27 | normal pick now | request now
 OK   Camille Thomas — Deux mélodies hébraïques, M. A22 - Ravel: Deux mélodies hébraïques, M. A22: I. Kaddisch (Transcr. by Richard Tognetti for Cello and Orchestra ) | last aired 2026-12-25 20:17 | normal pick now | request now
-OK   Canned Heat — On The Road Again | last aired 2026-12-31 01:14 | normal pick now | request now
+WAIT Canned Heat — On The Road Again | last aired 2027-01-02 03:33 | normal pick from 2027-01-03 15:33 | request from 2027-01-02 23:33
 OK   Carbon Based Lifeforms — Photosynthesis | last aired 2026-12-07 07:32 | normal pick now | request now
 OK   Cardiacs — Big Ship | last aired 2026-12-31 03:01 | normal pick now | request now
 WAIT Carlos Gardel — Por una Cabeza | last aired 2026-12-31 19:55 | normal pick from 2027-01-02 07:55 | request now
