@@ -1,4 +1,4 @@
-Track status, song titles filed under ST (built Fri Jan 1, 8:05 PM PST (04:05 UTC Sat)). Times in UTC.
+Track status, song titles filed under ST (built Fri Jan 1, 8:15 PM PST (04:15 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   S.T.A.Y. — Hans Zimmer | last aired 2026-12-27 03:53 | normal pick now | request now
@@ -34,7 +34,7 @@ OK   Stranger in Moscow — Michael Jackson | last aired 2026-12-29 04:33 | norm
 WAIT Stranger On The Shore — Acker Bilk | last aired 2027-01-01 10:09 | normal pick from 2027-01-02 22:09 | request from 2027-01-02 06:09
 OK   Stratosfear (Digital Remastered) — Tangerine Dream | last aired 2026-12-09 07:38 | normal pick now | request now
 OK   Strawberry Fields Forever — The Beatles | last aired 2026-12-29 17:46 | normal pick now | request now
-OK   Strawberry Letter 23 (Album Version) — The Brothers Johnson | last aired 2026-12-29 12:31 | normal pick now | request now
+WAIT Strawberry Letter 23 (Album Version) — The Brothers Johnson | last aired 2027-01-02 04:03 | normal pick from 2027-01-03 16:03 | request from 2027-01-03 00:03
 OK   Street Fighting Man — The Rolling Stones | last aired 2026-12-26 20:03 | normal pick now | request now
 OK   Street Lights — Josh Rouse | last aired 2026-12-29 01:43 | normal pick now | request now
 OK   Streets of Philadelphia (Single Edit) — Bruce Springsteen | last aired 2026-12-27 03:45 | normal pick now | request now
