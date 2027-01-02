@@ -1,8 +1,8 @@
-Track status, artists filed under PI (built Sat Jan 2, 1:15 AM PST (09:15 UTC)). Times in UTC.
+Track status, artists filed under PI (built Sat Jan 2, 1:25 AM PST (09:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   PianoDreams — Gates Of Steiner - Steins;Gate OST | last aired 2026-11-26 01:02 | normal pick now | request now
-OK   Pierre Monteux — The Fire Bird: IV. Infernal Dance of King Kastchei | last aired 2026-11-26 12:48 | normal pick now | request now
+WAIT Pierre Monteux — The Fire Bird: IV. Infernal Dance of King Kastchei | last aired 2027-01-02 09:15 | normal pick from 2027-01-03 21:15 | request from 2027-01-03 05:15
 OK   Pink Floyd — Another Brick in the Wall, Pt. 2 | last aired 2026-12-29 01:20 | normal pick now | request now
 WAIT Pink Floyd — Breathe (In the Air) | last aired 2027-01-01 14:47 | normal pick from 2027-01-03 02:47 | request from 2027-01-02 10:47
 OK   Pink Floyd — Comfortably Numb | last aired 2026-12-15 16:53 | normal pick now | request now

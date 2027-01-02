@@ -1,4 +1,4 @@
-Track status, artists filed under WH (built Sat Jan 2, 1:15 AM PST (09:15 UTC)). Times in UTC.
+Track status, artists filed under WH (built Sat Jan 2, 1:25 AM PST (09:25 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   The White Stripes — Seven Nation Army | last aired 2026-12-05 03:21 | normal pick now | request now
@@ -6,4 +6,4 @@ OK   Wham! — Last Christmas (Single Version) | last aired 2026-12-25 16:58 | n
 OK   Whitesnake — Still Of The Night (2018 Remaster) | last aired 2026-12-07 19:06 | normal pick now | request now
 OK   Whitney Houston — I Have Nothing | last aired 2026-12-24 18:57 | normal pick now | request now
 OK   Whitney Houston — I Wanna Dance with Somebody (Who Loves Me) | last aired 2026-12-27 04:16 | normal pick now | request now
-WAIT Whitney Houston — Saving All My Love for You | last aired 2027-01-01 13:20 | normal pick from 2027-01-03 01:20 | request from 2027-01-02 09:20
+WAIT Whitney Houston — Saving All My Love for You | last aired 2027-01-01 13:20 | normal pick from 2027-01-03 01:20 | request now
