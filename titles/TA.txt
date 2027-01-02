@@ -1,4 +1,4 @@
-Track status, song titles filed under TA (built Fri Jan 1, 11:45 PM PST (07:45 UTC Sat)). Times in UTC.
+Track status, song titles filed under TA (built Fri Jan 1, 11:55 PM PST (07:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Ta douleur — Camille | last aired 2026-12-31 06:27 | normal pick now | request now
@@ -16,6 +16,6 @@ WAIT Take On Me (MTV Unplugged) — A-Ha | last aired 2027-01-01 02:23 | normal 
 OK   Taken — Eluvium | last aired 2026-12-29 07:44 | normal pick now | request now
 OK   Takin' Care Of Business — Bachman-Turner Overdrive | last aired 2026-12-24 12:45 | normal pick now | request now
 OK   Talk — Coldplay | last aired 2026-12-15 01:58 | normal pick now | request now
-WAIT Tape Recorder — Hammock | last aired 2026-12-31 07:49 | normal pick from 2027-01-02 07:49 | request from 2027-01-02 07:49
+OK   Tape Recorder — Hammock | last aired 2026-12-31 07:49 | normal pick now | request now
 OK   Tashamanaletch — Alèmayèhu Eshèté | last aired 2026-12-31 12:35 | normal pick now | request now
 OK   Taste — Sabrina Carpenter | last aired 2026-12-09 04:40 | normal pick now | request now
