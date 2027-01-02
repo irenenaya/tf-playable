@@ -1,4 +1,4 @@
-Track status, artists filed under PE (built Fri Jan 1, 9:05 PM PST (05:05 UTC Sat)). Times in UTC.
+Track status, artists filed under PE (built Fri Jan 1, 9:15 PM PST (05:15 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Pearl Jam — Yellow Ledbetter | last aired 2026-12-29 17:10 | normal pick now | request now
@@ -6,7 +6,7 @@ OK   Pebe Sebert — City's Burning | last aired 2026-11-18 17:39 | normal pick 
 OK   Pedro Infante — Amorcito corazón | last aired 2026-12-31 02:21 | normal pick now | request now
 OK   Peeping Tom — Your Neighborhood Spaceman | last aired 2026-12-24 03:37 | normal pick now | request now
 OK   Peggy Gou — Starry Night | last aired 2026-12-29 04:10 | normal pick now | request now
-WAIT Peggy Lee — Black Coffee (Single Version) | last aired 2027-01-01 09:12 | normal pick from 2027-01-02 21:12 | request from 2027-01-02 05:12
+WAIT Peggy Lee — Black Coffee (Single Version) | last aired 2027-01-01 09:12 | normal pick from 2027-01-02 21:12 | request now
 OK   Pellek — Bohemian Rhapsody | last aired 2026-11-18 18:01 | normal pick now | request now
 OK   Penguin Cafe Orchestra — Music For A Found Harmonium | last aired 2026-12-30 13:55 | normal pick now | request now
 WAIT Penguin Cafe Orchestra — Perpetuum Mobile | last aired 2027-01-01 12:10 | normal pick from 2027-01-03 12:10 | request from 2027-01-03 12:10
