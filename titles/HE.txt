@@ -1,4 +1,4 @@
-Track status, song titles filed under HE (built Fri Jan 1, 6:55 PM PST (02:55 UTC Sat)). Times in UTC.
+Track status, song titles filed under HE (built Fri Jan 1, 7:05 PM PST (03:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT "Heroes" (2017 Remaster) — David Bowie | last aired 2027-01-01 00:48 | normal pick from 2027-01-03 00:48 | request from 2027-01-03 00:48
@@ -12,6 +12,7 @@ OK   Hearts On Fire — Hammerfall | last aired 2026-12-04 01:31 | normal pick n
 OK   Heat Waves (Stripped Back) — Glass Animals | last aired 2026-12-27 17:55 | normal pick now | request now
 OK   Heaven On Your Mind — Kygo | last aired 2026-12-17 15:40 | normal pick now | request now
 OK   Heaven Stood Still — Willy DeVille | last aired 2026-12-07 08:38 | normal pick now | request now
+WAIT Heebie Jeebies — Wynton Marsalis | last aired 2027-01-01 23:02 | normal pick from 2027-01-03 11:02 | request from 2027-01-02 19:02
 OK   Hell Is Round The Corner — Tricky | last aired 2026-12-31 00:14 | normal pick now | request now
 OK   Hell — Squirrel Nut Zippers | last aired 2026-12-05 12:48 | normal pick now | request now
 OK   Hella Good — Dorian Electra | last aired 2026-11-23 00:06 | normal pick now | request now
