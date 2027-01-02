@@ -1,4 +1,4 @@
-Track status, song titles filed under BL (built Sat Jan 2, 12:35 AM PST (08:35 UTC)). Times in UTC.
+Track status, song titles filed under BL (built Sat Jan 2, 12:45 AM PST (08:45 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Black Coffee (Single Version) — Peggy Lee | last aired 2027-01-01 09:12 | normal pick from 2027-01-02 21:12 | request now
@@ -26,7 +26,7 @@ WAIT Blue in Green — Miles Davis | last aired 2027-01-01 01:36 | normal pick f
 OK   Blue — LeAnn Rimes | last aired 2026-12-09 00:06 | normal pick now | request now
 OK   Blue Lips — Her's | last aired 2026-12-06 19:44 | normal pick now | request now
 OK   Blue Monday (2016 Remaster) — New Order | last aired 2026-12-28 15:08 | normal pick now | request now
-OK   Blue Moon Of Kentucky — Bill Monroe & His Blue Grass Boys | last aired 2026-12-23 23:07 | normal pick now | request now
+WAIT Blue Moon Of Kentucky — Bill Monroe & His Blue Grass Boys | last aired 2027-01-02 08:34 | normal pick from 2027-01-03 20:34 | request from 2027-01-03 04:34
 OK   Blue Room (Live) — The Orb | last aired 2026-12-30 09:49 | normal pick now | request now
 OK   Blue Velvet — Bobby Vinton | last aired 2026-12-24 23:36 | normal pick now | request now
 WAIT Bluebird — Beach House | last aired 2027-01-02 00:54 | normal pick from 2027-01-04 00:54 | request from 2027-01-04 00:54
