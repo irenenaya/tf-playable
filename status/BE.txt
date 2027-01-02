@@ -1,7 +1,7 @@
-Track status, artists filed under BE (built Fri Jan 1, 4:55 PM PST (00:55 UTC Sat)). Times in UTC.
+Track status, artists filed under BE (built Fri Jan 1, 5:05 PM PST (01:05 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
-OK   Beach House — Bluebird | last aired 2026-12-28 09:25 | normal pick now | request now
+WAIT Beach House — Bluebird | last aired 2027-01-02 00:53 | normal pick from 2027-01-04 00:53 | request from 2027-01-04 00:53
 WAIT Beach House — Space Song | last aired 2026-12-31 11:50 | normal pick from 2027-01-03 11:50 | request from 2027-01-03 11:50
 WAIT Bear McCreary — Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough] | last aired 2027-01-01 22:21 | normal pick from 2027-01-03 10:21 | request from 2027-01-02 18:21
 OK   Beastie Boys — Sabotage | last aired 2026-12-26 18:14 | normal pick now | request now
