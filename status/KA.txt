@@ -1,8 +1,8 @@
-Track status, artists filed under KA (built Fri Jan 1, 8:45 PM PST (04:45 UTC Sat)). Times in UTC.
+Track status, artists filed under KA (built Fri Jan 1, 8:55 PM PST (04:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Kacey Musgraves — Deeper Well | last aired 2026-12-17 22:27 | normal pick now | request now
-OK   Kali Uchis — For: You | last aired 2026-12-02 22:28 | normal pick now | request now
+WAIT Kali Uchis — For: You | last aired 2027-01-02 04:42 | normal pick from 2027-01-03 16:42 | request from 2027-01-03 00:42
 OK   Kali Uchis — telepatía | last aired 2026-12-08 15:03 | normal pick now | request now
 OK   KALUSH — Stefania (Kalush Orchestra) | last aired 2026-12-21 18:16 | normal pick now | request now
 OK   Kanye West — Devil In A New Dress (Album Version (Explicit)) | last aired 2026-12-12 15:36 | normal pick now | request now
