@@ -1,10 +1,10 @@
-Track status, song titles filed under JU (built Fri Jan 1, 10:15 PM PST (06:15 UTC Sat)). Times in UTC.
+Track status, song titles filed under JU (built Fri Jan 1, 10:35 PM PST (06:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Jump (2015 Remaster) — Van Halen | last aired 2026-12-31 16:43 | normal pick now | request now
 OK   Jump Jive An' Wail (Album Version) — The Brian Setzer Orchestra | last aired 2026-12-09 04:46 | normal pick now | request now
 OK   Jump, Jive, An' Wail (Remastered) — Louis Prima | last aired 2026-12-30 01:59 | normal pick now | request now
-OK   Just a Candle — Wax Tailor | last aired 2026-12-29 08:49 | normal pick now | request now
+WAIT Just a Candle — Wax Tailor | last aired 2027-01-02 06:12 | normal pick from 2027-01-03 18:12 | request from 2027-01-03 02:12
 OK   Just Asking (Day Theme I) — Max Specter | last aired 2026-11-21 04:06 | normal pick now | request now
 OK   Just Can't Get Enough — Depeche Mode | last aired 2026-12-28 03:35 | normal pick now | request now
 OK   Just Dance — Lady Gaga | last aired 2026-12-20 17:51 | normal pick now | request now
