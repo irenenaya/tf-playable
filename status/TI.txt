@@ -1,4 +1,4 @@
-Track status, artists filed under TI (built Sat Jan 2, 1:05 AM PST (09:05 UTC)). Times in UTC.
+Track status, artists filed under TI (built Sat Jan 2, 1:15 AM PST (09:15 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   TilaR — More Than A Friend | last aired 2026-12-03 06:16 | normal pick now | request now
@@ -16,4 +16,4 @@ OK   Tina Turner — The Best | last aired 2026-12-30 15:37 | normal pick now | 
 WAIT Tinariwen — Sastanàqqàm | last aired 2027-01-01 01:12 | normal pick from 2027-01-03 01:12 | request from 2027-01-03 01:12
 OK   Tinashe — Nasty | last aired 2026-12-03 12:17 | normal pick now | request now
 OK   Tiny Habits — Right In Front Of Me | last aired 2026-12-24 04:37 | normal pick now | request now
-OK   Tiny Tim — Tip Toe Thru' the Tulips with Me (Single Version) | last aired 2026-11-09 21:32 | normal pick now | request now
+WAIT Tiny Tim — Tip Toe Thru' the Tulips with Me (Single Version) | last aired 2027-01-02 09:05 | normal pick from 2027-01-03 21:05 | request from 2027-01-03 05:05
