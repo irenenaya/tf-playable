@@ -1,10 +1,10 @@
-Track status, artists filed under RO (built Fri Jan 1, 7:25 PM PST (03:25 UTC Sat)). Times in UTC.
+Track status, artists filed under RO (built Fri Jan 1, 7:35 PM PST (03:35 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Robbie Dupree — Steal Away | last aired 2026-12-05 01:23 | normal pick now | request now
 OK   Robbie Robertson — Coyote Dance | last aired 2026-12-31 05:27 | normal pick now | request now
 WAIT Robert Fripp — Here Comes The Flood (Exposure Fourth Edition: 2021 Stereo Mix) | last aired 2027-01-01 09:52 | normal pick from 2027-01-02 21:52 | request from 2027-01-02 05:52
-OK   Robert Johnson — Cross Road Blues | last aired 2026-12-30 17:51 | normal pick now | request now
+WAIT Robert Johnson — Cross Road Blues | last aired 2027-01-02 03:30 | normal pick from 2027-01-03 15:30 | request from 2027-01-02 23:30
 OK   Robert Plant — Please Read The Letter | last aired 2026-12-30 16:08 | normal pick now | request now
 OK   Roberta Flack — Killing Me Softly With His Song | last aired 2026-12-30 05:23 | normal pick now | request now
 WAIT Roberta Flack — The First Time Ever I Saw Your Face (2020 Remaster) | last aired 2027-01-02 01:19 | normal pick from 2027-01-04 01:19 | request from 2027-01-04 01:19
