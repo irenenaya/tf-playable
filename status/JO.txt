@@ -1,4 +1,4 @@
-Track status, artists filed under JO (built Sat Jan 2, 2:55 AM PST (10:55 UTC)). Times in UTC.
+Track status, artists filed under JO (built Sat Jan 2, 3:05 AM PST (11:05 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Joan Jett & The Blackhearts — I Love Rock 'N Roll | last aired 2026-12-26 05:41 | normal pick now | request now
@@ -36,7 +36,7 @@ OK   John McLaughlin — You Know, You Know (Album Version) | last aired 2026-12
 WAIT John Prine — Your Flag Decal Won't Get You into Heaven Anymore | last aired 2027-01-01 15:41 | normal pick from 2027-01-03 03:41 | request from 2027-01-02 11:41
 OK   John T. Williams — Anything Goes | last aired 2026-12-30 03:42 | normal pick now | request now
 OK   John Williams — Theme From Superman (Concert Version) | last aired 2026-12-30 03:08 | normal pick now | request now
-WAIT Johnny Cash — Folsom Prison Blues | last aired 2027-01-01 15:06 | normal pick from 2027-01-03 15:06 | request from 2027-01-03 15:06
+WAIT Johnny Cash — Folsom Prison Blues | last aired 2027-01-01 15:06 | normal pick from 2027-01-03 03:06 | request from 2027-01-02 11:06
 WAIT Johnny Cash — Hurt (Album Version) | last aired 2027-01-01 15:20 | normal pick from 2027-01-03 15:20 | request from 2027-01-03 15:20
 OK   Johnny Cash — Redemption Day (Album Version) | last aired 2026-12-27 23:30 | normal pick now | request now
 WAIT Johnny Cash — Ring of Fire | last aired 2027-01-01 21:14 | normal pick from 2027-01-03 21:14 | request from 2027-01-03 21:14
