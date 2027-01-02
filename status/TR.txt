@@ -1,4 +1,4 @@
-Track status, artists filed under TR (built Fri Jan 1, 4:05 PM PST (00:05 UTC Sat)). Times in UTC.
+Track status, artists filed under TR (built Fri Jan 1, 4:15 PM PST (00:15 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   T. Rex — Children Of The Revolution | last aired 2026-12-08 01:50 | normal pick now | request now
@@ -7,5 +7,5 @@ OK   The Tragically Hip — New Orleans Is Sinking | last aired 2026-12-24 12:08
 OK   Tracy Chapman — Fast Car (2015 Remaster) | last aired 2026-12-23 17:08 | normal pick now | request now
 WAIT Tracy Chapman — Fast Car (LP Version) | last aired 2027-01-01 13:11 | normal pick from 2027-01-03 13:11 | request from 2027-01-03 13:11
 WAIT Train — Drops of Jupiter (Tell Me) | last aired 2027-01-01 08:48 | normal pick from 2027-01-03 08:48 | request from 2027-01-03 08:48
-WAIT Tribal Seeds — In Your Eyes | last aired 2027-01-01 04:14 | normal pick from 2027-01-02 16:14 | request from 2027-01-02 00:14
-WAIT Tricky — Hell Is Round The Corner | last aired 2026-12-31 00:14 | normal pick from 2027-01-02 00:14 | request from 2027-01-02 00:14
+WAIT Tribal Seeds — In Your Eyes | last aired 2027-01-01 04:14 | normal pick from 2027-01-02 16:14 | request now
+OK   Tricky — Hell Is Round The Corner | last aired 2026-12-31 00:14 | normal pick now | request now
