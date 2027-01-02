@@ -1,4 +1,4 @@
-Track status, song titles filed under SA (built Fri Jan 1, 4:45 PM PST (00:45 UTC Sat)). Times in UTC.
+Track status, song titles filed under SA (built Fri Jan 1, 4:55 PM PST (00:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Sabotage — Beastie Boys | last aired 2026-12-26 18:14 | normal pick now | request now
@@ -21,7 +21,7 @@ OK   Santa Baby — Eartha Kitt | last aired 2026-12-25 09:32 | normal pick now 
 OK   Santa Baby — La Zarra | last aired 2026-12-25 13:02 | normal pick now | request now
 WAIT Santa María (del Buen Ayre) — Gotan Project | last aired 2027-01-01 03:23 | normal pick from 2027-01-03 03:23 | request from 2027-01-03 03:23
 OK   Sanvean - I Am Your Shadow — Lisa Gerrard | last aired 2026-12-31 05:15 | normal pick now | request now
-OK   Sara — Fleetwood Mac | last aired 2026-12-28 11:39 | normal pick now | request now
+WAIT Sara — Fleetwood Mac | last aired 2027-01-02 00:47 | normal pick from 2027-01-03 12:47 | request from 2027-01-02 20:47
 OK   Sarà perché ti amo — Ricchi E Poveri | last aired 2026-12-31 02:44 | normal pick now | request now
 WAIT Sastanàqqàm — Tinariwen | last aired 2027-01-01 01:12 | normal pick from 2027-01-03 01:12 | request from 2027-01-03 01:12
 OK   Satellite — Lena | last aired 2026-12-29 09:40 | normal pick now | request now

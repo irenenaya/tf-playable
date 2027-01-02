@@ -1,4 +1,4 @@
-Track status, artists filed under FL (built Fri Jan 1, 4:45 PM PST (00:45 UTC Sat)). Times in UTC.
+Track status, artists filed under FL (built Fri Jan 1, 4:55 PM PST (00:55 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Fleet Foxes — Helplessness Blues | last aired 2027-01-01 02:40 | normal pick from 2027-01-04 02:40 | request from 2027-01-04 02:40
@@ -9,7 +9,7 @@ WAIT Fleetwood Mac — Dreams (2001 Remaster) | last aired 2027-01-01 14:22 | no
 OK   Fleetwood Mac — Dreams (2004 Remaster) | last aired 2026-12-28 16:05 | normal pick now | request now
 WAIT Fleetwood Mac — Go Your Own Way (2004 Remaster) | last aired 2027-01-01 16:06 | normal pick from 2027-01-03 16:06 | request from 2027-01-03 16:06
 OK   Fleetwood Mac — I Know I'm Not Wrong | last aired 2026-12-23 17:51 | normal pick now | request now
-OK   Fleetwood Mac — Sara | last aired 2026-12-28 11:39 | normal pick now | request now
+WAIT Fleetwood Mac — Sara | last aired 2027-01-02 00:47 | normal pick from 2027-01-03 12:47 | request from 2027-01-02 20:47
 OK   Fleetwood Mac — That's All for Everyone | last aired 2026-12-30 00:04 | normal pick now | request now
 OK   Fleetwood Mac — The Ledge | last aired 2026-12-29 01:32 | normal pick now | request now
 OK   Fleetwood Mac — Tusk | last aired 2026-12-30 19:49 | normal pick now | request now
