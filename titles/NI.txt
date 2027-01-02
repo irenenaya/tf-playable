@@ -1,9 +1,9 @@
-Track status, song titles filed under NI (built Sat Jan 2, 12:45 AM PST (08:45 UTC)). Times in UTC.
+Track status, song titles filed under NI (built Sat Jan 2, 12:55 AM PST (08:55 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Nie vergessen — Glasperlenspiel | last aired 2026-12-03 18:56 | normal pick now | request now
 OK   Night and Day — Katharine McPhee | last aired 2026-12-17 01:54 | normal pick now | request now
-OK   Night Birds — Shakatak | last aired 2026-12-30 01:18 | normal pick now | request now
+WAIT Night Birds — Shakatak | last aired 2027-01-02 08:51 | normal pick from 2027-01-03 20:51 | request from 2027-01-03 04:51
 OK   Night Boat (2010 Remaster) — Duran Duran | last aired 2026-12-31 09:17 | normal pick now | request now
 OK   Night Fever (From "Saturday Night Fever" Soundtrack) — Bee Gees | last aired 2026-12-31 14:01 | normal pick now | request now
 WAIT Night Shift — Lucy Dacus | last aired 2027-01-02 08:07 | normal pick from 2027-01-03 20:07 | request from 2027-01-03 04:07
