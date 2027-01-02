@@ -1,4 +1,4 @@
-Track status, artists filed under KA (built Sat Jan 2, 1:25 AM PST (09:25 UTC)). Times in UTC.
+Track status, artists filed under KA (built Sat Jan 2, 1:35 AM PST (09:35 UTC)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Kacey Musgraves — Deeper Well | last aired 2026-12-17 22:27 | normal pick now | request now
@@ -11,7 +11,7 @@ OK   Kat Edmonson — All The Way | last aired 2026-12-31 04:27 | normal pick no
 OK   Kate Bush — Coffee Homeground | last aired 2026-12-30 11:02 | normal pick now | request now
 OK   Kate Bush — Delius (2018 Remaster) | last aired 2026-12-26 06:26 | normal pick now | request now
 OK   Kate Bush — Get Out Of My House (2018 Remaster) | last aired 2026-12-30 22:35 | normal pick now | request now
-WAIT Kate Bush — L'Amour Looks Something Like You (2018 Remaster) | last aired 2027-01-01 13:30 | normal pick from 2027-01-03 01:30 | request from 2027-01-02 09:30
+WAIT Kate Bush — L'Amour Looks Something Like You (2018 Remaster) | last aired 2027-01-01 13:30 | normal pick from 2027-01-03 01:30 | request now
 OK   Kate Bush — Suspended In Gaffa (2018 Remaster) | last aired 2026-12-27 01:29 | normal pick now | request now
 OK   Kate Bush — The Song Of Solomon (2018 Remaster) | last aired 2026-12-07 09:29 | normal pick now | request now
 WAIT Kate Bush — Under The Ivy | last aired 2027-01-01 18:22 | normal pick from 2027-01-03 18:22 | request from 2027-01-03 18:22
