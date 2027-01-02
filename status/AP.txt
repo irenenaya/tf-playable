@@ -1,9 +1,9 @@
-Track status, artists filed under AP (built Fri Jan 1, 11:15 PM PST (07:15 UTC Sat)). Times in UTC.
+Track status, artists filed under AP (built Fri Jan 1, 11:25 PM PST (07:25 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 WAIT Aphex Twin — Avril 14th | last aired 2027-01-02 07:12 | normal pick from 2027-01-03 19:12 | request from 2027-01-03 03:12
 OK   Aphex Twin — Flim | last aired 2026-12-06 10:46 | normal pick now | request now
 OK   Aphex Twin — Rhubarb Orc. 19.53 Rev | last aired 2026-12-28 07:35 | normal pick now | request now
 OK   Aphex Twin — Windowlicker | last aired 2026-11-17 13:44 | normal pick now | request now
-OK   Aphex Twin — Xtal | last aired 2026-12-29 11:37 | normal pick now | request now
+WAIT Aphex Twin — Xtal | last aired 2027-01-02 07:22 | normal pick from 2027-01-03 19:22 | request from 2027-01-03 03:22
 OK   Apo Hiking Society — When I Met You | last aired 2026-12-31 16:10 | normal pick now | request now
