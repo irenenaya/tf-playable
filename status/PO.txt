@@ -1,4 +1,4 @@
-Track status, artists filed under PO (built Fri Jan 1, 10:35 PM PST (06:35 UTC Sat)). Times in UTC.
+Track status, artists filed under PO (built Fri Jan 1, 10:45 PM PST (06:45 UTC Sat)). Times in UTC.
 OK = fine for a normal pick now. WAIT = not yet; see the times.
 
 OK   Polar Sun — Caribou | last aired 2026-12-03 03:18 | normal pick now | request now
@@ -14,6 +14,6 @@ OK   Post Malone — Chemical | last aired 2026-12-29 04:16 | normal pick now | 
 OK   Post Malone — Circles | last aired 2026-12-29 04:26 | normal pick now | request now
 OK   Powerwolf — Demons Are a Girl's Best Friend | last aired 2026-12-05 23:44 | normal pick now | request now
 WAIT The Police — Message In A Bottle (Remastered 2003) | last aired 2027-01-02 04:15 | normal pick from 2027-01-03 16:15 | request from 2027-01-03 00:15
-WAIT The Police — Roxanne (Remastered 2003) | last aired 2026-12-31 18:45 | normal pick from 2027-01-02 06:45 | request now
+OK   The Police — Roxanne (Remastered 2003) | last aired 2026-12-31 18:45 | normal pick now | request now
 OK   The Police — Walking On The Moon (Remastered 2003) | last aired 2026-12-30 12:26 | normal pick now | request now
 WAIT The Postal Service — Such Great Heights (Remastered) | last aired 2027-01-01 14:35 | normal pick from 2027-01-03 02:35 | request from 2027-01-02 10:35
